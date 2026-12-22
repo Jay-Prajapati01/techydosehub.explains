@@ -114,24 +114,24 @@ def v_hook(img, d, t, dur):
     k = back(seg(p, .06, .2))
     hl(img, (260, 385, 820, 475), YEL, 230); tx(d, (540, 430), "toh? CASH LINE!", int(62 * max(.3, k)), RED)
     # toll booth
-    rect_s(d, 830, 640, 1000, 940, INK, 8, 1, (255, 240, 190), 30)
-    d.rectangle([852, 690, 975, 790], fill=GLASS, outline=INK, width=4)
-    tx(d, (915, 670), "TOLL", 38, RED)
+    rect_s(d, 830, 520, 1000, 820, INK, 8, 1, (255, 240, 190), 30)
+    d.rectangle([852, 570, 975, 670], fill=GLASS, outline=INK, width=4)
+    tx(d, (915, 550), "TOLL", 38, RED)
     cash = (t * .9) % 1
     hx = 730 + 110 * math.sin(cash * math.pi)
-    d.rounded_rectangle([hx - 45, 730, hx + 45, 782], radius=8, fill=(150, 220, 160), outline=INK, width=4)
-    tx(d, (hx, 755), "cash", 30, INK, "mono")
+    d.rounded_rectangle([hx - 45, 610, hx + 45, 662], radius=8, fill=(150, 220, 160), outline=INK, width=4)
+    tx(d, (hx, 635), "cash", 30, INK, "mono")
     # queue that keeps growing: three rows
     creep = 10 * math.sin(t * 2.5)
     n = 2 + int(seg(p, .1, .8) * 9)
-    spots = [(x, gy) for gy in (940, 1150, 1360) for x in ((660, 410, 160) if gy != 1150 else (160, 410, 660, 910))]
+    spots = [(x, gy) for gy in (820, 1010, 1200) for x in ((680, 440, 200) if gy != 1010 else (200, 430, 660, 890))]
     for i, (x, gy) in enumerate(spots[:n]):
-        stroke(d, [(60, gy + 2), (1020 if gy != 940 else 800, gy + 2)], INK, 5, 1, 1.2, int(gy))
+        stroke(d, [(60, gy + 2), (1020 if gy != 820 else 800, gy + 2)], INK, 5, 1, 1.2, int(gy))
         sidecar(d, x + creep, CARCOL[i % 5], .5, gy, t, False)
         if i % 3 == 1: tx(d, (x - 30, gy - 155 - 8 * abs(math.sin(t * 6 + i))), "pooo!", 40, RED, "ink")
     if p > .66:
         k = back(seg(p, .66, .78))
-        pill(d, 540, 1410, "line khatam hi nahi!", int(54 * max(.3, k)), WHITE, RED)
+        pill(d, 540, 1320, "line khatam hi nahi!", int(54 * max(.3, k)), WHITE, RED)
 
 
 def v_question(img, d, t, dur):
@@ -280,8 +280,8 @@ def v_why(img, d, t, dur):
     for i, (lab, c, gy) in enumerate((("cash line", RED, 660), ("FASTag lane", GREEN, 920))):
         tx(d, (80, gy - 175), lab, 52, c, "ink", "lm")
         stroke(d, [(60, gy + 2), (1020, gy + 2)], INK, 7)
-        for j in range(4 if i == 0 else 2):
-            x = 850 - j * 225 if i == 0 else (-150 + j * 420 + t * 330) % 1300 - 100
+        for j in range(4 if i == 0 else 3):
+            x = 850 - j * 225 if i == 0 else (-150 + j * 390 + t * 330) % 1300 - 100
             if i == 0 or 120 < x < 960:
                 sidecar(d, x + (3 * math.sin(t * 3 + j) if i == 0 else 0), CARCOL[(j + i) % 5], .46, gy, 0 if i == 0 else t * 8, i == 1)
     for i, (s, x, at) in enumerate((("kam rukna", 235, .2), ("chhoti line", 540, .4), ("no cash", 845, .6))):
@@ -305,11 +305,11 @@ def v_why(img, d, t, dur):
 def v_payoff(img, d, t, dur):
     p = t / dur
     title(d, "FASTag ka formula", 80)
-    for i, (lab, c, y, at) in enumerate((("Reader ki wave", BLUE, 450, 0), ("+ Sticker ka ID", ORANGE, 610, .16),
-                                         ("+ Account se payment", GREEN, 770, .36))):
+    for i, (lab, c, y, at) in enumerate((("Reader ki wave", BLUE, 420, 0), ("+ Sticker ka ID", ORANGE, 560, .16),
+                                         ("+ Account se payment", GREEN, 700, .36))):
         k = back(seg(p, at, at + .13))
         if k <= .05: continue
-        rect_s(d, 540 - 380 * k, y - 62 * k, 540 + 380 * k, y + 62 * k, INK, 8, 1, WHITE, 100 + i)
+        rect_s(d, 540 - 380 * k, y - 56 * k, 540 + 380 * k, y + 56 * k, INK, 8, 1, WHITE, 100 + i)
         tx(d, (540, y), lab, int(56 * k), c)
     road(d)
     barrier(d, ease_io(seg(p, .68, .82)))

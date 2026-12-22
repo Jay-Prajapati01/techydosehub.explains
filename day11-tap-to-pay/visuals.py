@@ -125,7 +125,11 @@ def peel(img, d, box, t, amt):
         img.paste(face, (0, 0), mask)
     cut = clip_half(rect, c, False)
     if len(cut) > 2 and .01 < amt < .97:
-        flap = [(c - y, c - x) for x, y in cut]     # mirror across the fold line
+        # the lifted layer: a short curl sitting on the fold line
+        ax = max(x0, c - y1); bx = min(x1, c - y0)
+        A, B = (ax, c - ax), (bx, c - bx)
+        k = min(60.0, (bx - ax) / 3); j = k * .5
+        flap = [A, B, (B[0] - k - j, B[1] - k + j), (A[0] - k + j, A[1] - k - j)]
         d = ImageDraw.Draw(img)
         d.polygon([(x + 16, y + 18) for x, y in flap], fill=(120, 116, 104))
         d.polygon(flap, fill=(232, 228, 214))
@@ -181,7 +185,7 @@ def v_question(img, d, t, dur):
         tx(d, (x, 950), "battery: zero", 38, INK, "ink")
     if p > .5:
         for i in range(3):
-            tx(d, (440 + i * 100, 890 + 16 * math.sin(t * 6 + i * 1.4)), "?", int(110 * max(.3, popk(p, .5 + i * .08, .62 + i * .08))), BLUE, "mono")
+            tx(d, (535 + i * 90, 890 + 16 * math.sin(t * 6 + i * 1.4)), "?", int(110 * max(.3, popk(p, .5 + i * .08, .62 + i * .08))), BLUE, "mono")
 
 
 def v_xray(img, d, t, dur):
@@ -306,10 +310,10 @@ def v_bank(img, d, t, dur):
     if .5 <= p < .68:
         for i, s in enumerate(("code sahi?", "naya hai?", "paisa hai?")):
             if p > .5 + i * .05:
-                pill(d, 800, 830 + i * 95, s, 40, BLUE)
+                pill(d, 780, 830 + i * 95, s, 40, BLUE)
     if p >= .68:
         for i in range(3):
-            check_s(d, 715, 830 + i * 95, 30, GREEN, 12, seg(p, .68 + i * .03, .74 + i * .03))
+            check_s(d, 910, 830 + i * 95, 30, GREEN, 12, seg(p, .68 + i * .03, .74 + i * .03))
         k = popk(p, .74, .86)
         layer = Image.new("RGBA", (640, 190), (0, 0, 0, 0)); ld = ImageDraw.Draw(layer)
         ld.rounded_rectangle([6, 6, 633, 183], radius=30, fill=(225, 250, 230, 255), outline=GREEN + (255,), width=14)

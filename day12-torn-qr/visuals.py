@@ -94,7 +94,7 @@ def to_screen(x, y, cx, cy, s):
     return cx + (x - SIDE / 2) * s, cy + (y - SIDE / 2) * s
 
 
-def title(img, d, s, size=80, col=RED, y=300):
+def title(img, d, s, size=80, col=RED, y=328):
     while F(size).getlength(s) > 840: size -= 3
     tx(d, (540, y), s, size, col)
 
@@ -123,8 +123,8 @@ def corners(d, cx, cy, half, col=BLUE, L=80):
 # ------------------------------------------------------------------ scenes
 def v_hook(img, d, t, dur):
     p = t / dur
-    title(img, d, "QR code phaad diya!", 84, RED, 280)
-    cx, cy, s = 540, 820, 1.08
+    title(img, d, "QR code phaad diya!", 84, RED, 330)
+    cx, cy, s = 540, 790, 1.0
     ripped = p > .24
     if not ripped:
         put(img, card(), cx, cy, s)
@@ -134,7 +134,7 @@ def v_hook(img, d, t, dur):
     else:
         k = ease_io(seg(p, .24, .5))
         put(img, REST, cx, cy, s)
-        put(img, PIECE, cx + 40 * k, cy + 200 * k * k + 20 * k, s, -24 * k)
+        put(img, PIECE, cx + 40 * k, cy + 130 * k * k + 10 * k, s, -20 * k)
     d = ImageDraw.Draw(img)
     if .5 < p < .72:
         corners(d, cx, cy, 350)
@@ -143,8 +143,8 @@ def v_hook(img, d, t, dur):
         corners(d, cx, cy, 350, GREEN)
         k = back(seg(p, .72, .82))
         rect_s(d, 540 - 330 * k, 1310 - 85 * k, 540 + 330 * k, 1310 + 85 * k, INK, 8, 1, YEL, 22, 1.5)
-        tx(d, (505, 1310), "BEEP! Scan ho gaya", int(56 * max(.2, k)), INK)
-        check_s(d, 540 + 275 * k, 1305, 30 * k, GREEN, 14)
+        tx(d, (490, 1310), "BEEP! Scan ho gaya", int(56 * max(.2, k)), INK)
+        check_s(d, 540 + 285 * k, 1305, 24 * k, GREEN, 14)
 
 
 def v_question(img, d, t, dur):
@@ -215,13 +215,13 @@ def v_data(img, d, t, dur):
             n = j * 6 + i
             k = back(seg(p, .3 + n * .03, .4 + n * .03))
             if k <= .05: continue
-            x, y = 111 + i * w + w / 2, 1120 + j * w
+            x, y = 111 + i * w + w / 2, 1100 + j * w
             on = CELLS[(zx + i, zy + j)]
             h = 66 * k
             d.rectangle([x - h, y - h, x + h, y + h], fill=INK if on else WHITE, outline=INK, width=5)
             tx(d, (x, y), "1" if on else "0", int(72 * k), YEL if on else BLUE, "mono")
     if p > .78:
-        pill(d, 540, 1415, "asli message", 46, RED, YEL)
+        pill(d, 540, 1380, "asli message", 46, RED, YEL)
 
 
 def v_rs(img, d, t, dur):
@@ -316,7 +316,7 @@ def v_levels(img, d, t, dur):
         tx(d, (x, base + 85), lab, 54, INK, "mono")
     stroke(d, [(70, base), (1010, base)], INK, 9)
     if p > .75:
-        pill(d, 420, 640, "zyada safety = zyada dabbe", 40, INK, YEL)
+        pill(d, 400, 555, "zyada safety = zyada dabbe", 40, INK, YEL)
 
 
 def v_limit(img, d, t, dur):
@@ -386,10 +386,10 @@ def v_payoff(img, d, t, dur):
     if p > .56:
         k = back(seg(p, .56, .7))
         arrow_s(d, 540, 980, 540, 1045, INK, 10, 1, 110)
-        put(img, card(), 540, 1250, max(.1, .6 * k), 4 * math.sin(t * 3))
+        put(img, card(), 540, 1225, max(.1, .54 * k), 4 * math.sin(t * 3))
         d = ImageDraw.Draw(img)
-        tx(d, (190, 1250), "phata?", 54, RED)
-        tx(d, (890, 1250), "chalega!", 54, GREEN)
+        tx(d, (190, 1225), "phata?", 54, RED)
+        tx(d, (890, 1225), "chalega!", 54, GREEN)
         confetti(d, t - .56 * dur)
 
 
