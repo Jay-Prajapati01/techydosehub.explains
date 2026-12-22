@@ -1,0 +1,119 @@
+[
+ {
+  "id": 1,
+  "visual": "hook",
+  "zoom": "in",
+  "emphasis": [
+   "anjaan",
+   "naam"
+  ],
+  "text": "Raat ko anjaan number ne tumhara naam liya, par tumne number diya hi nahi!",
+  "tts": "रात को अनजान नंबर ने तुम्हारा नाम लिया, पर तुमने नंबर दिया ही नहीं!"
+ },
+ {
+  "id": 2,
+  "visual": "question",
+  "zoom": "out",
+  "emphasis": [
+   "pahuncha",
+   "kaise"
+  ],
+  "text": "Toh unke paas tumhara number pahuncha kaise?",
+  "tts": "तो उनके पास तुम्हारा नंबर पहुँचा कैसे?"
+ },
+ {
+  "id": 3,
+  "visual": "ident",
+  "zoom": "in",
+  "emphasis": [],
+  "text": "Aaj hai Day 7, hamari series Tech You Can Actually See ka!",
+  "tts": "आज है Day 7, हमारी series Tech You Can Actually See का!"
+ },
+ {
+  "id": 4,
+  "visual": "forms",
+  "zoom": "out",
+  "emphasis": [
+   "form",
+   "safar"
+  ],
+  "text": "Free app ya shop ke form mein number likhte ho, safar wahin se shuru.",
+  "tts": "Free app या शॉप के फ़ॉर्म में नंबर लिखते हो, सफ़र वहीं से शुरू."
+ },
+ {
+  "id": 5,
+  "visual": "broker",
+  "zoom": "in",
+  "emphasis": [
+   "list",
+   "broker"
+  ],
+  "text": "Phir koi company ye numbers ki list banakar bechti hai, jise data broker kehte hain.",
+  "tts": "फिर कोई company ये नंबर की list बनाकर बेचती है, जिसे data broker कहते हैं."
+ },
+ {
+  "id": 6,
+  "visual": "callcentre",
+  "zoom": "out",
+  "emphasis": [
+   "telemarketer",
+   "copy"
+  ],
+  "text": "Wo list telemarketer ke call centre tak pahunchti hai, aur number copy hota jaata hai.",
+  "tts": "वो list telemarketer के call centre तक पहुँचती है, और नंबर copy होता जाता है."
+ },
+ {
+  "id": 7,
+  "visual": "random",
+  "zoom": "in",
+  "emphasis": [
+   "random",
+   "dial"
+  ],
+  "text": "Kabhi computer khud random number dial karta hai. Jo lag gaya, wahi tumhara!",
+  "tts": "कभी computer खुद random नंबर dial करता है. जो लग गया, वही तुम्हारा!"
+ },
+ {
+  "id": 8,
+  "visual": "otp",
+  "zoom": "out",
+  "emphasis": [
+   "otp",
+   "mat"
+  ],
+  "text": "Sabse zaroori, OTP kisi ko mat batao, chahe wo bank ka naam le!",
+  "tts": "सबसे ज़रूरी, OTP किसी को मत बताओ, चाहे वो bank का नाम ले!"
+ },
+ {
+  "id": 9,
+  "visual": "shield",
+  "zoom": "in",
+  "emphasis": [
+   "spam",
+   "sochkar"
+  ],
+  "text": "Spam block on rakho, aur form mein number sochkar hi likho.",
+  "tts": "spam block on रखो, और form में नंबर सोचकर ही लिखो."
+ },
+ {
+  "id": 10,
+  "visual": "payoff",
+  "zoom": "out",
+  "emphasis": [
+   "yatra"
+  ],
+  "text": "Ek form, ek list, ek call. Yahi hai number ki poori yatra!",
+  "tts": "एक form, एक list, एक call. यही है नंबर की पूरी यात्रा!"
+ },
+ {
+  "id": 11,
+  "visual": "end",
+  "zoom": "in",
+  "emphasis": [
+   "autocorrect",
+   "follow"
+  ],
+  "text": "Kal dekhenge, keyboard autocorrect agla word kaise guess karta hai. Follow karna mat bhoolna!",
+  "tts": "कल देखेंगे, keyboard autocorrect अगला word कैसे guess करता है. फ़ॉलो करना मत भूलना!"
+ }
+]

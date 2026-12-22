@@ -1,0 +1,119 @@
+[
+ {
+  "id": 1,
+  "visual": "hook",
+  "zoom": "in",
+  "emphasis": [
+   "agla",
+   "keyboard"
+  ],
+  "text": "Main bolta hu, 'Main ghar ja...' agla word dimaag mein aaya? Keyboard ko bhi wahi pata hai!",
+  "tts": "मैं बोलता हूँ, 'मैं घर जा...' अगला word दिमाग में आया? Keyboard को भी वही पता है!"
+ },
+ {
+  "id": 2,
+  "visual": "question",
+  "zoom": "out",
+  "emphasis": [
+   "teen",
+   "sawaal"
+  ],
+  "text": "Teen sawaal: agla word, typo, aur phone mujhe jaanta kaise?",
+  "tts": "तीन सवाल: अगला word, typo, और फ़ोन मुझे जानता कैसे?"
+ },
+ {
+  "id": 3,
+  "visual": "ident",
+  "zoom": "in",
+  "emphasis": [],
+  "text": "Aaj hai Day 8, hamari series Tech You Can Actually See ka!",
+  "tts": "आज है Day 8, हमारी series Tech You Can Actually See का!"
+ },
+ {
+  "id": 4,
+  "visual": "corpus",
+  "zoom": "out",
+  "emphasis": [
+   "arabon",
+   "probability"
+  ],
+  "text": "Phone ne arabon sentences padhe hain. 'Main ghar' ke baad 'ja' sabse zyada aata hai.",
+  "tts": "फ़ोन ने अरबों sentences पढ़े हैं. 'मैं घर' के बाद 'जा' सबसे ज़्यादा आता है."
+ },
+ {
+  "id": 5,
+  "visual": "chips",
+  "zoom": "in",
+  "emphasis": [
+   "probability",
+   "teen"
+  ],
+  "text": "Har word ki probability banti hai. Top teen keyboard ke upar chips mein dikhte hain.",
+  "tts": "हर word की probability बनती है. Top तीन keyboard के ऊपर chips में दिखते हैं."
+ },
+ {
+  "id": 6,
+  "visual": "typo",
+  "zoom": "out",
+  "emphasis": [
+   "teh",
+   "dictionary"
+  ],
+  "text": "Ab typo! 'teh' likha, dictionary mein nahi mila, toh 'the' ban gaya.",
+  "tts": "अब typo! 'teh' लिखा, dictionary में नहीं मिला, तो 'the' बन गया."
+ },
+ {
+  "id": 7,
+  "visual": "keymap",
+  "zoom": "in",
+  "emphasis": [
+   "bagal",
+   "keys"
+  ],
+  "text": "Bagal ki key daba di? Phone keys ki doori naapta hai. 'r' aur 'e' paas hain!",
+  "tts": "बगल की key दबा दी? फ़ोन keys की दूरी नापता है. 'r' और 'e' पास हैं!"
+ },
+ {
+  "id": 8,
+  "visual": "learn",
+  "zoom": "out",
+  "emphasis": [
+   "slang",
+   "seekhta"
+  ],
+  "text": "Ye aapke phone par seekhta hai. Aapki slang, dost ke naam, sab yaad!",
+  "tts": "ये आपके फ़ोन पर सीखता है. आपकी slang, दोस्त के नाम, सब याद!"
+ },
+ {
+  "id": 9,
+  "visual": "why",
+  "zoom": "in",
+  "emphasis": [
+   "tez",
+   "galtiyan"
+  ],
+  "text": "Isse typing tez, galtiyan kam, aur sentence kuch tap mein ban jaata hai.",
+  "tts": "इससे typing तेज़, गलतियाँ कम, और sentence कुछ tap में बन जाता है."
+ },
+ {
+  "id": 10,
+  "visual": "payoff",
+  "zoom": "out",
+  "emphasis": [
+   "raaz"
+  ],
+  "text": "Bahut saara text, probability, aur aapki aadat. Yahi hai autocorrect ka raaz!",
+  "tts": "बहुत सारा text, probability, और आपकी आदत. यही है autocorrect का राज़!"
+ },
+ {
+  "id": 11,
+  "visual": "end",
+  "zoom": "in",
+  "emphasis": [
+   "shazam",
+   "follow"
+  ],
+  "text": "Kal dekhenge, Shazam gaana 5 second mein kaise pehchanta hai. Follow karna mat bhoolna!",
+  "tts": "कल देखेंगे, Shazam गाना 5 second में कैसे पहचानता है. फ़ॉलो करना मत भूलना!"
+ }
+]

@@ -1,0 +1,119 @@
+[
+ {
+  "id": 1,
+  "visual": "hook",
+  "zoom": "in",
+  "emphasis": [
+   "nahi",
+   "line"
+  ],
+  "text": "Socho, FASTag hota hi nahi! Har gaadi cash de, aur line khatam na ho.",
+  "tts": "सोचो, FASTag होता ही नहीं! हर गाड़ी cash दे, और line खत्म ना हो."
+ },
+ {
+  "id": 2,
+  "visual": "question",
+  "zoom": "out",
+  "emphasis": [
+   "bina",
+   "paise"
+  ],
+  "text": "Toh bina haath badhaye, gate paise kaise le leta hai?",
+  "tts": "तो बिना हाथ बढ़ाए, gate पैसे कैसे ले लेता है?"
+ },
+ {
+  "id": 3,
+  "visual": "ident",
+  "zoom": "in",
+  "emphasis": [],
+  "text": "Aaj hai Day 14, hamari series Tech You Can Actually See ka!",
+  "tts": "आज है Day 14, हमारी series Tech You Can Actually See का!"
+ },
+ {
+  "id": 4,
+  "visual": "sticker",
+  "zoom": "out",
+  "emphasis": [
+   "chip",
+   "battery"
+  ],
+  "text": "Windshield ke sticker mein chip aur antenna hai. Battery? Bilkul nahi!",
+  "tts": "Windshield के sticker में chip और antenna है. Battery? बिल्कुल नहीं!"
+ },
+ {
+  "id": 5,
+  "visual": "wave",
+  "zoom": "in",
+  "emphasis": [
+   "radio",
+   "power"
+  ],
+  "text": "Reader radio wave bhejta hai, aur usi se sticker ko power milti hai.",
+  "tts": "Reader radio wave भेजता है, और उसी से sticker को power मिलती है."
+ },
+ {
+  "id": 6,
+  "visual": "reply",
+  "zoom": "out",
+  "emphasis": [
+   "id"
+  ],
+  "text": "Jaagte hi sticker apna ID number wapas bhejta hai.",
+  "tts": "जागते ही sticker अपना ID number वापस भेजता है."
+ },
+ {
+  "id": 7,
+  "visual": "pay",
+  "zoom": "in",
+  "emphasis": [
+   "check",
+   "barrier"
+  ],
+  "text": "System us ID ka wallet check karta hai, paise katte hain, barrier upar!",
+  "tts": "System उस ID का wallet check करता है, पैसे कटते हैं, barrier ऊपर!"
+ },
+ {
+  "id": 8,
+  "visual": "blocked",
+  "zoom": "out",
+  "emphasis": [
+   "balance",
+   "blacklist"
+  ],
+  "text": "Par balance kam ho ya tag blacklist ho, toh gate ruk sakta hai.",
+  "tts": "पर balance कम हो या tag blacklist हो, तो gate रुक सकता है."
+ },
+ {
+  "id": 9,
+  "visual": "why",
+  "zoom": "in",
+  "emphasis": [
+   "fayda",
+   "cash"
+  ],
+  "text": "Fayda? Kam rukna, chhoti line, aur cash ka jhanjhat nahi.",
+  "tts": "फ़ायदा? कम रुकना, छोटी line, और cash का झंझट नहीं."
+ },
+ {
+  "id": 10,
+  "visual": "payoff",
+  "zoom": "out",
+  "emphasis": [
+   "wave",
+   "payment"
+  ],
+  "text": "Reader ki wave, sticker ka ID, account se payment. Bas, gate khula!",
+  "tts": "Reader की wave, sticker का ID, account से payment. बस, gate खुला!"
+ },
+ {
+  "id": 11,
+  "visual": "end",
+  "zoom": "in",
+  "emphasis": [
+   "atm",
+   "follow"
+  ],
+  "text": "Kal dekhenge, ATM aapke note kaise ginta hai. Follow karna mat bhoolna!",
+  "tts": "कल देखेंगे, ATM आपके note कैसे गिनता है. Follow करना मत भूलना!"
+ }
+]

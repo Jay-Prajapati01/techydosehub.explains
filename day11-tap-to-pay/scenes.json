@@ -1,0 +1,122 @@
+[
+ {
+  "id": 1,
+  "visual": "hook",
+  "zoom": "in",
+  "emphasis": [
+   "intezaar",
+   "tap"
+  ],
+  "text": "Pehle swipe, PIN, intezaar. Ab bas ek tap!",
+  "tts": "पहले swipe, PIN, इंतज़ार. अब बस एक tap!"
+ },
+ {
+  "id": 2,
+  "visual": "question",
+  "zoom": "out",
+  "emphasis": [
+   "battery",
+   "jawab"
+  ],
+  "text": "Na battery, na chhuna. Phir card jawab kaise deta hai?",
+  "tts": "ना battery, ना छूना. फिर card जवाब कैसे देता है?"
+ },
+ {
+  "id": 3,
+  "visual": "ident",
+  "zoom": "in",
+  "emphasis": [],
+  "text": "Aaj hai Day 11, hamari series Tech You Can Actually See ka!",
+  "tts": "आज है Day 11, हमारी series Tech You Can Actually See का!"
+ },
+ {
+  "id": 4,
+  "visual": "xray",
+  "zoom": "out",
+  "emphasis": [
+   "xray",
+   "coil",
+   "chip"
+  ],
+  "text": "X-ray lagao: andar hai taar ka coil aur ek chhoti chip.",
+  "tts": "X-ray लगाओ: अंदर है तार का coil और एक छोटी chip."
+ },
+ {
+  "id": 5,
+  "visual": "power",
+  "zoom": "in",
+  "emphasis": [
+   "field",
+   "current"
+  ],
+  "text": "Machine ka magnetic field coil mein current banata hai. Chip jaag gayi!",
+  "tts": "Machine का magnetic field coil में current बनाता है. Chip जाग गई!"
+ },
+ {
+  "id": 6,
+  "visual": "range",
+  "zoom": "out",
+  "emphasis": [
+   "nfc",
+   "centimetre"
+  ],
+  "text": "Yeh hai NFC. Range bas kuch centimetre, isliye paas lana padta hai.",
+  "tts": "यह है NFC. Range बस कुछ centimetre, इसलिए पास लाना पड़ता है."
+ },
+ {
+  "id": 7,
+  "visual": "code",
+  "zoom": "in",
+  "emphasis": [
+   "onetime",
+   "code"
+  ],
+  "text": "Chip banati hai ek one-time code, sirf isi payment ke liye.",
+  "tts": "Chip बनाती है एक one-time code, सिर्फ़ इसी payment के लिए."
+ },
+ {
+  "id": 8,
+  "visual": "bank",
+  "zoom": "out",
+  "emphasis": [
+   "bank",
+   "approved"
+  ],
+  "text": "Code bank tak jaata hai. Bank check karke bolta hai: approved!",
+  "tts": "Code bank तक जाता है. Bank check करके बोलता है: approved!"
+ },
+ {
+  "id": 9,
+  "visual": "why",
+  "zoom": "in",
+  "emphasis": [
+   "purana",
+   "pin"
+  ],
+  "text": "Purana code dobara nahi chalta. Chhoti payment par shayad PIN bhi na lage.",
+  "tts": "पुराना code दोबारा नहीं चलता. छोटी payment पर शायद PIN भी ना लगे."
+ },
+ {
+  "id": 10,
+  "visual": "payoff",
+  "zoom": "out",
+  "emphasis": [
+   "power",
+   "code",
+   "haan"
+  ],
+  "text": "Formula: field se power, chip se code, bank se haan!",
+  "tts": "Formula: field से power, chip से code, bank से हाँ!"
+ },
+ {
+  "id": 11,
+  "visual": "end",
+  "zoom": "in",
+  "emphasis": [
+   "phata",
+   "follow"
+  ],
+  "text": "Kal dekhenge, phata QR code bhi scan kaise hota hai. Follow karna mat bhoolna!",
+  "tts": "कल देखेंगे, फटा QR code भी scan कैसे होता है. Follow करना मत भूलना!"
+ }
+]

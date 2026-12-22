@@ -1,0 +1,119 @@
+[
+ {
+  "id": 1,
+  "visual": "hook",
+  "zoom": "in",
+  "emphasis": [
+   "haath",
+   "aankh"
+  ],
+  "text": "Phone par haath rakho, screen dim! Ye jadoo nahi, ek chhoti aankh hai!",
+  "tts": "फ़ोन पर हाथ रखो, स्क्रीन डिम! ये जादू नहीं, एक छोटी आँख है!"
+ },
+ {
+  "id": 2,
+  "visual": "question",
+  "zoom": "out",
+  "emphasis": [
+   "aankh",
+   "naapti"
+  ],
+  "text": "Toh ek chhoti si aankh roshni ko naapti kaise hai?",
+  "tts": "तो एक छोटी सी आँख रोशनी को नापती कैसे है?"
+ },
+ {
+  "id": 3,
+  "visual": "ident",
+  "zoom": "in",
+  "emphasis": [],
+  "text": "Aaj hai Day 3, hamari series Tech You Can Actually See ka!",
+  "tts": "आज है Day 3, हमारी series Tech You Can Actually See का!"
+ },
+ {
+  "id": 4,
+  "visual": "sensor",
+  "zoom": "out",
+  "emphasis": [
+   "sensor",
+   "camera"
+  ],
+  "text": "Screen ke upar, camera ke paas, ek light sensor chhupa hai. Ise ambient light sensor kehte hain.",
+  "tts": "स्क्रीन के ऊपर, कैमरा के पास, एक लाइट सेंसर छुपा है. इसे ambient light sensor कहते हैं."
+ },
+ {
+  "id": 5,
+  "visual": "photodiode",
+  "zoom": "in",
+  "emphasis": [
+   "photodiode",
+   "signal"
+  ],
+  "text": "Andar ek photodiode hai. Jitni zyada roshni girti hai, utna zyada bijli ka signal banta hai.",
+  "tts": "अंदर एक फ़ोटोडायोड है. जितनी ज़्यादा रोशनी गिरती है, उतना ज़्यादा बिजली का सिग्नल बनता है."
+ },
+ {
+  "id": 6,
+  "visual": "lux",
+  "zoom": "out",
+  "emphasis": [
+   "lux",
+   "dhoop"
+  ],
+  "text": "Ye signal lux mein naapa jaata hai. Andhera, kamra, dhoop, sabke alag number.",
+  "tts": "ये सिग्नल लक्स में नापा जाता है. अंधेरा, कमरा, धूप, सबके अलग नंबर."
+ },
+ {
+  "id": 7,
+  "visual": "curve",
+  "zoom": "in",
+  "emphasis": [
+   "curve",
+   "brightness"
+  ],
+  "text": "Phone ek curve se number ko brightness banata hai. Dhoop mein zyada, andhere mein kam.",
+  "tts": "फ़ोन एक curve से नंबर को brightness बनाता है. धूप में ज़्यादा, अंधेरे में कम."
+ },
+ {
+  "id": 8,
+  "visual": "why",
+  "zoom": "out",
+  "emphasis": [
+   "chubhti",
+   "dikhti"
+  ],
+  "text": "Andhere mein tez screen aankhon ko chubhti hai, aur dhoop mein dim screen dikhti hi nahi!",
+  "tts": "अंधेरे में तेज़ स्क्रीन आँखों को चुभती है, और धूप में डिम स्क्रीन दिखती ही नहीं!"
+ },
+ {
+  "id": 9,
+  "visual": "smooth",
+  "zoom": "in",
+  "emphasis": [
+   "dheere",
+   "jhilmilati"
+  ],
+  "text": "Isliye phone dheere dheere badalta hai, jhatke se nahi, warna screen jhilmilati rahegi.",
+  "tts": "इसलिए फ़ोन धीरे धीरे बदलता है, झटके से नहीं, वरना स्क्रीन झिलमिलाती रहेगी."
+ },
+ {
+  "id": 10,
+  "visual": "payoff",
+  "zoom": "out",
+  "emphasis": [
+   "raaz"
+  ],
+  "text": "Ek sensor, ek signal, ek curve. Yahi hai auto brightness ka raaz!",
+  "tts": "एक सेंसर, एक सिग्नल, एक curve. यही है auto brightness का राज़!"
+ },
+ {
+  "id": 11,
+  "visual": "end",
+  "zoom": "in",
+  "emphasis": [
+   "ungli",
+   "follow"
+  ],
+  "text": "Kal dekhenge, ungli lagate hi phone kaise khulta hai. Follow karna mat bhoolna!",
+  "tts": "कल देखेंगे, उंगली लगाते ही फ़ोन कैसे खुलता है. फ़ॉलो करना मत भूलना!"
+ }
+]

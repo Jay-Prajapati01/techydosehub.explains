@@ -1,0 +1,119 @@
+[
+ {
+  "id": 1,
+  "visual": "hook",
+  "zoom": "in",
+  "emphasis": [
+   "photo",
+   "points"
+  ],
+  "text": "Phone tumhari ungli ki photo kabhi save nahi karta! Sirf kuch points!",
+  "tts": "फ़ोन तुम्हारी उंगली की फ़ोटो कभी save नहीं करता! सिर्फ़ कुछ points!"
+ },
+ {
+  "id": 2,
+  "visual": "question",
+  "zoom": "out",
+  "emphasis": [
+   "photo",
+   "match"
+  ],
+  "text": "Photo nahi, toh phir match kis cheez se hota hai?",
+  "tts": "फ़ोटो नहीं, तो फिर match किस चीज़ से होता है?"
+ },
+ {
+  "id": 3,
+  "visual": "ident",
+  "zoom": "in",
+  "emphasis": [],
+  "text": "Aaj hai Day 4, hamari series Tech You Can Actually See ka!",
+  "tts": "आज है Day 4, हमारी series Tech You Can Actually See का!"
+ },
+ {
+  "id": 4,
+  "visual": "ridges",
+  "zoom": "out",
+  "emphasis": [
+   "lakeeren",
+   "ridges"
+  ],
+  "text": "Ungli par baareek lakeeren hoti hain, jinhe ridges kehte hain. Sabki alag!",
+  "tts": "उंगली पर बारीक लकीरें होती हैं, जिन्हें ridges कहते हैं. सबकी अलग!"
+ },
+ {
+  "id": 5,
+  "visual": "scan",
+  "zoom": "in",
+  "emphasis": [
+   "sensor",
+   "scan"
+  ],
+  "text": "Sensor in lakeeron ko scan karke ek chhoti si tasveer banata hai.",
+  "tts": "सेंसर इन लकीरों को scan करके एक छोटी सी तस्वीर बनाता है."
+ },
+ {
+  "id": 6,
+  "visual": "minutiae",
+  "zoom": "out",
+  "emphasis": [
+   "points",
+   "minutiae"
+  ],
+  "text": "Phir algorithm woh points dhoondhta hai jahan lakeer ruke ya do ho: minutiae!",
+  "tts": "फिर algorithm वो points ढूंढता है जहाँ लकीर रुके या दो हो: minutiae!"
+ },
+ {
+  "id": 7,
+  "visual": "template",
+  "zoom": "in",
+  "emphasis": [
+   "naksha",
+   "lock"
+  ],
+  "text": "Bas in points ka naksha bachta hai, jo secure chip mein lock rehta hai.",
+  "tts": "बस इन points का नक्शा बचता है, जो secure chip में lock रहता है."
+ },
+ {
+  "id": 8,
+  "visual": "match",
+  "zoom": "out",
+  "emphasis": [
+   "match",
+   "unlock"
+  ],
+  "text": "Ungli lagao, points milte hain, match score banta hai. Score kaafi, toh unlock!",
+  "tts": "उंगली लगाओ, points मिलते हैं, match score बनता है. Score काफ़ी, तो unlock!"
+ },
+ {
+  "id": 9,
+  "visual": "why",
+  "zoom": "in",
+  "emphasis": [
+   "photo",
+   "asli"
+  ],
+  "text": "Isliye ungli ki photo dikhane se phone nahi khulta. Asli ungli chahiye!",
+  "tts": "इसलिए उंगली की photo दिखाने से फ़ोन नहीं खुलता. असली उंगली चाहिए!"
+ },
+ {
+  "id": 10,
+  "visual": "payoff",
+  "zoom": "out",
+  "emphasis": [
+   "blink"
+  ],
+  "text": "Ridges, points, score. Bas teen step, aur phone khul gaya ek blink mein!",
+  "tts": "Ridges, points, score. बस तीन step, और फ़ोन खुल गया एक blink में!"
+ },
+ {
+  "id": 11,
+  "visual": "end",
+  "zoom": "in",
+  "emphasis": [
+   "andhere",
+   "follow"
+  ],
+  "text": "Kal dekhenge, face unlock andhere mein bhi kaise chalta hai. Follow karna mat bhoolna!",
+  "tts": "कल देखेंगे, face unlock अंधेरे में भी कैसे चलता है. फ़ॉलो करना मत भूलना!"
+ }
+]

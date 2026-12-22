@@ -1,0 +1,120 @@
+[
+ {
+  "id": 1,
+  "visual": "hook",
+  "zoom": "in",
+  "emphasis": [
+   "dot",
+   "jaldi"
+  ],
+  "text": "Order kiya, map kholi, aur ek chhota dot dekhte rahe: bhaiya jaldi aao!",
+  "tts": "ऑर्डर किया, मैप खोली, और एक छोटा डॉट देखते रहे: भैया जल्दी आओ!"
+ },
+ {
+  "id": 2,
+  "visual": "question",
+  "zoom": "out",
+  "emphasis": [
+   "location",
+   "kaise"
+  ],
+  "text": "Ek sawaal: rider ki location aap tak pahunchti kaise hai?",
+  "tts": "एक सवाल: राइडर की लोकेशन आप तक पहुँचती कैसे है?"
+ },
+ {
+  "id": 3,
+  "visual": "ident",
+  "zoom": "in",
+  "emphasis": [],
+  "text": "Aaj hai Day 6, hamari series Tech You Can Actually See ka!",
+  "tts": "आज है Day 6, हमारी series Tech You Can Actually See का!"
+ },
+ {
+  "id": 4,
+  "visual": "gps",
+  "zoom": "out",
+  "emphasis": [
+   "GPS",
+   "satellites"
+  ],
+  "text": "Rider ke phone ka GPS satellites se signal pakadkar apni location jaan leta hai.",
+  "tts": "राइडर के फ़ोन का GPS satellites से सिग्नल पकड़कर अपनी लोकेशन जान लेता है."
+ },
+ {
+  "id": 5,
+  "visual": "send",
+  "zoom": "in",
+  "emphasis": [
+   "server",
+   "second"
+  ],
+  "text": "Location har kuch second mein server ko jaati hai, phir aapke app tak.",
+  "tts": "लोकेशन हर कुछ second में server को जाती है, फिर आपके app तक."
+ },
+ {
+  "id": 6,
+  "visual": "jump",
+  "zoom": "out",
+  "emphasis": [
+   "jhatke",
+   "kood"
+  ],
+  "text": "Par update kuch second mein ek baar aata hai, toh dot jhatke se kood jaata.",
+  "tts": "पर update कुछ second में एक बार आता है, तो dot झटके से कूद जाता."
+ },
+ {
+  "id": 7,
+  "visual": "smooth",
+  "zoom": "in",
+  "emphasis": [
+   "dheere",
+   "interpolation"
+  ],
+  "text": "Isliye app do points ke beech dot ko dheere dheere sarkata hai. Isse kehte hain interpolation.",
+  "tts": "इसलिए app दो points के बीच dot को धीरे धीरे सरकाता है. इसे कहते हैं interpolation."
+ },
+ {
+  "id": 8,
+  "visual": "eta",
+  "zoom": "out",
+  "emphasis": [
+   "ETA",
+   "traffic"
+  ],
+  "text": "Raasta aur traffic dekhkar server ETA bhi nikaalta hai, jaise das minute.",
+  "tts": "रास्ता और traffic देखकर server ETA भी निकालता है, जैसे दस मिनट."
+ },
+ {
+  "id": 9,
+  "visual": "why",
+  "zoom": "in",
+  "emphasis": [
+   "call",
+   "darwaza"
+  ],
+  "text": "Isliye call kiye bina pata rehta hai, darwaza kab kholna hai.",
+  "tts": "इसलिए call किए बिना पता रहता है, दरवाज़ा कब खोलना है."
+ },
+ {
+  "id": 10,
+  "visual": "payoff",
+  "zoom": "out",
+  "emphasis": [
+   "GPS",
+   "raaz"
+  ],
+  "text": "GPS, server, smooth animation. Bas, itna hi hai dot ka raaz!",
+  "tts": "GPS, server, smooth animation. बस, इतना ही है dot का राज़!"
+ },
+ {
+  "id": 11,
+  "visual": "end",
+  "zoom": "in",
+  "emphasis": [
+   "spam",
+   "follow"
+  ],
+  "text": "Kal dekhenge, spam caller ke paas aapka number kaise aata hai. Follow karna mat bhoolna!",
+  "tts": "कल देखेंगे, spam caller के पास आपका number कैसे आता है. Follow करना मत भूलना!"
+ }
+]

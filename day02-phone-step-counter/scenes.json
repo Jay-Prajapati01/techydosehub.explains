@@ -1,0 +1,119 @@
+[
+ {
+  "id": 1,
+  "visual": "hook",
+  "zoom": "in",
+  "emphasis": [
+   "cheating",
+   "pakad"
+  ],
+  "text": "Phone hilao toh steps badhte hain, par pura nahi! Phone cheating pakad leta hai!",
+  "tts": "फ़ोन हिलाओ तो स्टेप्स बढ़ते हैं, पर पूरा नहीं! फ़ोन चीटिंग पकड़ लेता है!"
+ },
+ {
+  "id": 2,
+  "visual": "question",
+  "zoom": "out",
+  "emphasis": [
+   "asli",
+   "nakli"
+  ],
+  "text": "Toh phone asli chalna aur nakli hilna, alag kaise pehchanta hai?",
+  "tts": "तो फ़ोन असली चलना और नकली हिलना, अलग कैसे पहचानता है?"
+ },
+ {
+  "id": 3,
+  "visual": "ident",
+  "zoom": "in",
+  "emphasis": [],
+  "text": "Aaj hai Day 2, hamari series Tech You Can Actually See ka!",
+  "tts": "आज है Day 2, हमारी series Tech You Can Actually See का!"
+ },
+ {
+  "id": 4,
+  "visual": "accel",
+  "zoom": "out",
+  "emphasis": [
+   "sensor",
+   "accelerometer"
+  ],
+  "text": "Andar ek chhota sensor hai, accelerometer. Ye naapta hai phone kitna hil raha hai.",
+  "tts": "अंदर एक छोटा सेंसर है, एक्सेलेरोमीटर. ये नापता है फ़ोन कितना हिल रहा है."
+ },
+ {
+  "id": 5,
+  "visual": "mems",
+  "zoom": "in",
+  "emphasis": [
+   "weight",
+   "peeche"
+  ],
+  "text": "Ek nanha weight spring par latka hai. Phone hile, weight peeche rehta hai, wahi signal ban jaata hai.",
+  "tts": "एक नन्हा वेट स्प्रिंग पर लटका है. फ़ोन हिले, वेट पीछे रहता है, वही सिग्नल बन जाता है."
+ },
+ {
+  "id": 6,
+  "visual": "walk",
+  "zoom": "out",
+  "emphasis": [
+   "kadam",
+   "lahar"
+  ],
+  "text": "Chalte waqt har kadam par sharir upar neeche hota hai, aur sensor mein ek lahar ban jaati hai.",
+  "tts": "चलते वक़्त हर कदम पर शरीर ऊपर नीचे होता है, और सेंसर में एक लहर बन जाती है."
+ },
+ {
+  "id": 7,
+  "visual": "peaks",
+  "zoom": "in",
+  "emphasis": [
+   "choti",
+   "step"
+  ],
+  "text": "Har choti ek step. Choti aayi, ek step. Ek aur, do step!",
+  "tts": "हर चोटी एक स्टेप. चोटी आई, एक स्टेप. एक और, दो स्टेप!"
+ },
+ {
+  "id": 8,
+  "visual": "filter",
+  "zoom": "out",
+  "emphasis": [
+   "bikhri",
+   "taal"
+  ],
+  "text": "Hilane par lahar bekaar aur bikhri hoti hai. Algorithm sirf chalne ki sahi taal pakadta hai.",
+  "tts": "हिलाने पर लहर बेकार और बिखरी होती है. algorithm सिर्फ़ चलने की सही ताल पकड़ता है."
+ },
+ {
+  "id": 9,
+  "visual": "chip",
+  "zoom": "in",
+  "emphasis": [
+   "chip",
+   "chupchap"
+  ],
+  "text": "Screen band ho tab bhi, ek alag chhota chip chupchap ginta rehta hai.",
+  "tts": "स्क्रीन बंद हो तब भी, एक अलग छोटा चिप चुपचाप गिनता रहता है."
+ },
+ {
+  "id": 10,
+  "visual": "payoff",
+  "zoom": "out",
+  "emphasis": [
+   "raaz"
+  ],
+  "text": "Ek sensor, ek lahar, ek ginti. Yahi hai aapke saat hazaar steps ka raaz!",
+  "tts": "एक सेंसर, एक लहर, एक गिनती. यही है आपके सात हज़ार स्टेप्स का राज़!"
+ },
+ {
+  "id": 11,
+  "visual": "end",
+  "zoom": "in",
+  "emphasis": [
+   "dhoop",
+   "follow"
+  ],
+  "text": "Kal dekhenge, phone ko kaise pata ki bahar dhoop hai. Follow karna mat bhoolna!",
+  "tts": "कल देखेंगे, फ़ोन को कैसे पता कि बाहर धूप है. फ़ॉलो करना मत भूलना!"
+ }
+]

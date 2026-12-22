@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tech You Can Actually See - Topic list</title>
+<style>
+:root{--paper:#fbf6e9;--ink:#222;--muted:#6b675c;--line:#d9d2bd;--card:#fffdf6;--yel:#ffe45c;--red:#e8453c;--blue:#2f7de1;--green:#28aa64}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:"Segoe Print","Comic Sans MS","Segoe UI",sans-serif;background-image:radial-gradient(#e2dbc7 1.5px,transparent 1.5px);background-size:28px 28px}
+.wrap{max-width:1100px;margin:0 auto;padding:28px 20px 60px}
+h1{font-size:34px;margin:0 0 4px}
+h1 span{background:var(--yel);padding:0 8px}
+.sub{color:var(--muted);margin:0 0 18px;font-family:"Segoe UI",sans-serif}
+.bar{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin:0 0 18px;font-family:"Segoe UI",sans-serif}
+.chip{border:2px solid var(--ink);background:transparent;border-radius:20px;padding:6px 14px;cursor:pointer;font:inherit;font-size:14px}
+.chip.on{background:var(--ink);color:var(--paper)}
+input[type=search]{border:2px solid var(--ink);border-radius:8px;padding:7px 12px;font:inherit;font-size:14px;background:var(--card);min-width:220px}
+.stats{margin-left:auto;font-size:14px;color:var(--muted)}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(310px,1fr));gap:16px}
+.card{background:var(--card);border:2.5px solid var(--ink);border-radius:14px;padding:14px 16px;box-shadow:4px 4px 0 var(--ink)}
+.row{display:flex;justify-content:space-between;align-items:center;margin-bottom:6px}
+.day{font-size:14px;border:2px solid var(--ink);padding:0 8px;border-radius:4px;background:#fff}
+.pill{font-size:12px;padding:2px 10px;border-radius:12px;font-family:"Segoe UI",sans-serif;font-weight:600}
+.done{background:#d6f3e2;color:#14683c}.next{background:#d9e8fb;color:#1b4f99}.plan{background:#eee9d8;color:#6b675c}
+.title{font-size:19px;line-height:1.3;margin:6px 0 6px}
+.hook{color:var(--red);font-size:15px;margin:0 0 8px}
+.more{font-family:"Segoe UI",sans-serif;font-size:14px;line-height:1.55;border-top:2px dashed var(--line);margin-top:8px;padding-top:8px}
+.more b{background:var(--yel);padding:0 4px}
+.more p{margin:0 0 6px}
+.btns{display:flex;gap:8px;flex-wrap:wrap;margin-top:8px}
+.btn{border:2px solid var(--ink);background:#fff;border-radius:8px;padding:5px 10px;cursor:pointer;font-family:"Segoe UI",sans-serif;font-size:13px}
+.btn:hover{background:var(--yel)}
+.sec{margin:30px 0 12px;font-size:22px}
+.sec small{font-family:"Segoe UI",sans-serif;color:var(--muted);font-size:14px}
+.files{font-family:"Segoe UI",sans-serif;font-size:13px;color:var(--muted);margin-top:6px;word-break:break-all}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <h1>Tech You Can <span>Actually See</span></h1>
+  <p class="sub">Topic list for the series. Style: whiteboard sketch, Hinglish voice. Every video: hook claim, audience question, series intro, explanation, why it matters, payoff, tomorrow teaser.</p>
+  <div class="bar">
+    <button class="chip on" data-f="all">All</button>
+    <button class="chip" data-f="done">Done</button>
+    <button class="chip" data-f="next">Next</button>
+    <button class="chip" data-f="plan">Planned</button>
+    <input type="search" id="q" placeholder="Search topics">
+    <span class="stats" id="stats"></span>
+  </div>
+  <div class="grid" id="grid"></div>
+</div>
+<script>
+var TOPICS=[
+{d:"Day 1",s:"done",t:"How a barcode scanner reads prices in 0.1 seconds",h:"Barcode ke andar price hota hi nahi hai!",q:"Toh phir machine price kaise bata deti hai?",v:"Barcode drawn bar by bar, laser sweep, light bouncing to a sensor, 1s and 0s, database lookup, why prices live in the database.",f:"final outputs\\day01_barcode_scanner.mp4"},
+{d:"Day 2",s:"done",t:"How your phone counts your steps",h:"Phone jeb mein, screen band, phir bhi steps gin raha hai!",q:"Phone ko kaise pata chalta hai ki aap chal rahe ho?",v:"Walker with a live signal scope, accelerometer weight on springs, peaks become steps, shaking filtered out, low-power chip.",f:"final outputs\\day02_phone_step_counter.mp4"},
+{d:"Day 3",s:"done",t:"How auto-brightness knows it's sunny",h:"Phone apni brightness khud badal leta hai!",q:"Usko kaise pata ki bahar dhoop hai?",v:"Ambient light sensor behind the screen, light level to brightness curve, sun and shade animation, battery saving.",f:"final outputs\\day03_auto_brightness.mp4"},
+{d:"Day 4",s:"done",t:"How a fingerprint unlocks your phone in a blink",h:"Ungli lagayi aur phone khul gaya!",q:"Par phone aapki ungli pehchanta kaise hai?",v:"Ridges turned into a map of points, saved template, match score, why a photo of your finger fails.",f:"final outputs\\day04_fingerprint.mp4"},
+{d:"Day 5",s:"done",t:"How face unlock works in total darkness",h:"Andhere mein bhi face unlock chal jaata hai!",q:"Camera ko andhere mein chehra kaise dikhta hai?",v:"Thousands of invisible infrared dots, 3D depth map of your face, why a photo can't fool it.",f:"final outputs\\day05_face_unlock.mp4"},
+{d:"Day 6",s:"done",t:"How live order tracking works (Swiggy, Zomato)",h:"Wo chhota dot map pe khud chalta hai!",q:"Rider ki location aap tak kaise pahunchti hai?",v:"Rider phone pings GPS to the server, server pushes updates, map dot glides, ETA estimate.",f:"final outputs\\day06_live_tracking.mp4"},
+{d:"Day 7",s:"done",t:"How spam callers get your number",h:"Anjaan number aapko call kar raha hai!",q:"Unhe aapka number mila kahan se?",v:"Your number travelling from app to data list to telemarketer, random dialing, how to stay safe.",f:"final outputs\\day07_spam_calls.mp4"},
+{d:"Day 8",s:"done",t:"How autocorrect guesses your next word",h:"Keyboard ne wo word likh diya jo aap soch rahe the!",q:"Use pehle se kaise pata chalta hai?",v:"Typing patterns, word frequency, probability bubbles, learning your slang.",f:"final outputs\\day08_autocorrect.mp4"},
+{d:"Day 9",s:"done",t:"How Shazam names a song in 5 seconds",h:"5 second mein gaane ka naam bata deta hai!",q:"Millions gaano mein se ek kaise dhoondhta hai?",v:"Sound wave to a fingerprint of peaks, matching against millions of songs, noise tolerance.",f:"final outputs\\day09_shazam.mp4"},
+{d:"Day 10",s:"done",t:"How a traffic signal knows when to turn green",h:"Signal khud green ho jaata hai!",q:"Usko kaise pata ki gaadiyan kitni hain?",v:"Road sensor loops, timers, smart signals counting cars, emergency vehicle override.",f:"final outputs\\day10_traffic_signal.mp4"},
+{"d": "Day 11", "s": "next", "c": "Payments", "t": "How a tap card pays without touching", "h": "Card tap kiya aur payment ho gayi!", "q": "Bina chhue paisa kaise gaya?", "v": "Reader powers a tiny coil, encrypted token, bank approval."},
+{"d": "Day 12", "s": "plan", "c": "Payments", "t": "How a QR code still works when torn", "h": "QR code phata hua hai, phir bhi scan ho gaya!", "q": "Adha data gaya to padha kaise?", "v": "Three corner squares, data grid, error-correction blocks rebuilding missing parts."},
+{"d": "Day 13", "s": "plan", "c": "Payments", "t": "How the UPI soundbox speaks your payment", "h": "Dukaan ka dabba bol utha, paise mil gaye!", "q": "Usko kaise pata chala?", "v": "Payment server pushes a message to the box's SIM, box stitches the amount into speech."},
+{"d": "Day 14", "s": "plan", "c": "Payments", "t": "How FASTag opens a toll gate", "h": "Gaadi ruki bhi nahi aur toll kat gaya!", "q": "Sticker ne paisa kaise diya?", "v": "RFID sticker woken by the reader's radio wave, ID lookup, wallet debit, barrier lifts."},
+{"d": "Day 15", "s": "plan", "c": "Payments", "t": "How an ATM counts your notes", "h": "ATM kabhi 500 ka ek note zyada nahi deta!", "q": "Machine notes ginti kaise hai?", "v": "Rollers peel notes one by one, thickness and optical sensors, reject bin."},
+{"d": "Day 16", "s": "plan", "c": "Payments", "t": "How an OTP knows it is you", "h": "6 number aur account khul gaya!", "q": "Ye number banta aur milta kaise hai?", "v": "Random code, stored with a timer, sent by SMS, matched once, then expires."},
+{"d": "Day 17", "s": "plan", "c": "Payments", "t": "Chip card vs magnetic stripe", "h": "Card ki kaali patti copy ho sakti hai!", "q": "Phir chip kyun safe hai?", "v": "Stripe holds fixed data, chip makes a new code for every payment."},
+{"d": "Day 18", "s": "plan", "c": "Phone secrets", "t": "Why your screen turns off during a call", "h": "Phone kaan pe lagate hi screen band!", "q": "Usko kaise pata kaan paas hai?", "v": "Proximity sensor sends invisible light, reflection switches the screen off."},
+{"d": "Day 19", "s": "plan", "c": "Phone secrets", "t": "How your screen auto-rotates", "h": "Phone ghumaya, video bhi ghoom gaya!", "q": "Phone ko upar-neeche kaise pata?", "v": "Accelerometer feels gravity, axis values flip the layout."},
+{"d": "Day 20", "s": "plan", "c": "Phone secrets", "t": "How your phone compass finds north", "h": "Phone ko pata hai north kidhar hai!", "q": "Andar sui to hai hi nahi?", "v": "Magnetometer chip reads Earth's field, figure-8 calibration."},
+{"d": "Day 21", "s": "plan", "c": "Phone secrets", "t": "How battery percentage is guessed", "h": "20 percent dikha aur phone band!", "q": "Percentage sach mein naapi jaati hai?", "v": "Voltage, current counting, battery ageing, why the number jumps."},
+{"d": "Day 22", "s": "plan", "c": "Phone secrets", "t": "How fast charging does not cook the battery", "h": "30 minute mein aadha phone charge!", "q": "Itni jaldi kaise, aur phatta kyun nahi?", "v": "Charger and phone negotiate power, high speed early, slow taper at the end."},
+{"d": "Day 23", "s": "plan", "c": "Phone secrets", "t": "How wireless charging works with no wire", "h": "Bas rakha aur charging shuru!", "q": "Bijli hawa mein kaise gayi?", "v": "Current in one coil makes a changing magnetic field, second coil makes current."},
+{"d": "Day 24", "s": "plan", "c": "Phone secrets", "t": "What happens when you delete a photo", "h": "Delete kiya, par photo gayi nahi!", "q": "Toh phir kahan hai?", "v": "Space only marked free, data stays until overwritten, recycle bin and cloud copies."},
+{"d": "Day 25", "s": "plan", "c": "Phone secrets", "t": "What airplane mode really switches off", "h": "Ek button aur saare signal gayab!", "q": "Phone ke andar kya band hota hai?", "v": "Cellular, WiFi and Bluetooth radios, GPS still listening on many phones."},
+{"d": "Day 26", "s": "plan", "c": "Camera magic", "t": "How portrait mode blurs the background", "h": "Phone ka photo DSLR jaisa!", "q": "Usko kaise pata kaun aage hai?", "v": "Two cameras or AI build a depth map, far pixels get blurred."},
+{"d": "Day 27", "s": "plan", "c": "Camera magic", "t": "How night mode sees in the dark", "h": "Andhera tha, photo din jaisi aayi!", "q": "Extra roshni aayi kahan se?", "v": "Many frames captured, aligned and stacked, noise averaged away."},
+{"d": "Day 28", "s": "plan", "c": "Camera magic", "t": "How video calls swap your background", "h": "Peeche gandagi, call pe beach!", "q": "Phone ko kaise pata aap kahan khatam hote ho?", "v": "AI mask around the person, pixel by pixel, why hair flickers."},
+{"d": "Day 29", "s": "plan", "c": "Camera magic", "t": "How a 1 GB video becomes 50 MB", "h": "Video chhota ho gaya, quality wahi!", "q": "Baaki data gaya kahan?", "v": "Only changes between frames stored, blocks of similar colour."},
+{"d": "Day 30", "s": "plan", "c": "Camera magic", "t": "How face filters stick to your face", "h": "Kutte wale kaan hilte hi nahi!", "q": "Filter ko chehra kaise milta hai?", "v": "Face landmarks mesh, 3D mask moves with every point."},
+{"d": "Day 31", "s": "plan", "c": "Internet", "t": "Why YouTube goes blurry, then sharp", "h": "Video achanak dhundhla ho gaya!", "q": "YouTube ko net slow kaise pata?", "v": "Video cut into chunks in many qualities, player picks by speed."},
+{"d": "Day 32", "s": "plan", "c": "Internet", "t": "What incognito mode does not hide", "h": "Incognito khola, phir bhi sab dikh raha hai!", "q": "Kis kis ko?", "v": "Clears local history only; network, website and ISP can still see."},
+{"d": "Day 33", "s": "plan", "c": "Internet", "t": "Why ads follow you everywhere", "h": "Joote dekhe, ab har jagah joote!", "q": "Phone sun raha hai kya?", "v": "Cookies and ad IDs, interest profile, auction in milliseconds."},
+{"d": "Day 34", "s": "plan", "c": "Internet", "t": "How Reels knows what you like", "h": "Bas ek aur reel, do ghante gaye!", "q": "Algorithm ko aapka mood kaise pata?", "v": "Watch time, replays, skips, likes, ranking the next video."},
+{"d": "Day 35", "s": "plan", "c": "Internet", "t": "What 'I am not a robot' really checks", "h": "Ek tick se pata chal gaya aap insaan ho!", "q": "Ek click mein kya dekha?", "v": "Mouse movement, browser signals, risk score, picture test if unsure."},
+{"d": "Day 36", "s": "plan", "c": "Internet", "t": "How websites store your password safely", "h": "Website ko bhi aapka password nahi pata!", "q": "Phir login check kaise karti hai?", "v": "Password turned into a one-way hash with salt, hashes compared."},
+{"d": "Day 37", "s": "plan", "c": "Internet", "t": "How end-to-end encryption locks a chat", "h": "Server ke paas message hai, padh nahi sakta!", "q": "Taala kiske paas hai?", "v": "Public and private keys, lock travels, key never leaves the phone."},
+{"d": "Day 38", "s": "plan", "c": "Maps and travel", "t": "How Google Maps knows the road is jammed", "h": "Laal line dikhi, aage sach mein jam!", "q": "Maps ko kisne bataya?", "v": "Speeds from many phones averaged per road, colour by speed."},
+{"d": "Day 39", "s": "plan", "c": "Maps and travel", "t": "How cab surge price is decided", "h": "Baarish aayi aur kiraya double!", "q": "Price kaun badhata hai?", "v": "Demand and supply in map zones, price multiplier balances both."},
+{"d": "Day 40", "s": "plan", "c": "Maps and travel", "t": "How your call survives a moving train", "h": "Train 100 ki speed pe, call chalu!", "q": "Tower badla, call kati kyun nahi?", "v": "Phone measures nearby towers, network hands the call over."},
+{"d": "Day 41", "s": "plan", "c": "Maps and travel", "t": "How a car key unlocks only your car", "h": "Button dabaya, sirf aapki gaadi boli!", "q": "Signal copy kyun nahi hota?", "v": "Rolling code changes each press, car keeps the same sequence."},
+{"d": "Day 42", "s": "plan", "c": "Maps and travel", "t": "How airbags decide to open", "h": "Takkar hui aur palak jhapakte airbag!", "q": "Gaadi ko kaise pata ye crash hai?", "v": "Crash sensor reads sudden slowdown, controller fires a gas inflator."},
+{"d": "Day 43", "s": "plan", "c": "Maps and travel", "t": "How parking sensors beep faster", "h": "Deewar paas aayi, beep tez!", "q": "Gaadi ko doori kaise pata?", "v": "Ultrasonic pulse, echo time gives distance, beep rate rises."},
+{"d": "Day 44", "s": "plan", "c": "Maps and travel", "t": "How rain-sensing wipers work", "h": "Boond giri, wiper khud chalu!", "q": "Sheeshe ko paani kaise dikha?", "v": "Infrared bounces inside the glass, drops let light leak out."},
+{"d": "Day 45", "s": "plan", "c": "Home gadgets", "t": "How a microwave heats food, not the plate", "h": "Khana garam, plate kam garam!", "q": "Bina aag ke garmi kahan se?", "v": "Microwaves keep flipping water molecules, friction-like heating."},
+{"d": "Day 46", "s": "plan", "c": "Home gadgets", "t": "How an induction stove stays cool", "h": "Chulha thanda, doodh ubal raha hai!", "q": "Aag ke bina kaise?", "v": "Magnetic field creates swirling currents in the pan itself."},
+{"d": "Day 47", "s": "plan", "c": "Home gadgets", "t": "How a TV remote talks to the TV", "h": "Remote ki light aapko dikhti nahi!", "q": "Camera se dekho, kyun chamakti hai?", "v": "Infrared LED blinks a code, TV sensor decodes it."},
+{"d": "Day 48", "s": "plan", "c": "Home gadgets", "t": "How an inverter AC saves power", "h": "AC chalu hai, par bijli kam!", "q": "Band-chalu kiye bina kaise?", "v": "Compressor speed varies instead of switching on and off."},
+{"d": "Day 49", "s": "plan", "c": "Home gadgets", "t": "How noise-cancelling earbuds make silence", "h": "Earbuds lagaye, duniya mute!", "q": "Aawaz se aawaz kaise mitti?", "v": "Mic hears noise, speaker plays the opposite wave, waves cancel."},
+{"d": "Day 50", "s": "plan", "c": "Home gadgets", "t": "How a smoke alarm smells fire", "h": "Dhuan hua aur siren baja!", "q": "Bina naak ke kaise pata?", "v": "Smoke particles scatter light onto a sensor inside the chamber."},
+{"d": "Day 51", "s": "plan", "c": "Home gadgets", "t": "How a digital weighing scale reads grams", "h": "Ek chammach chini, turant weight!", "q": "Andar kaunsa tarazu hai?", "v": "Metal bends slightly, strain gauge resistance changes, chip converts."},
+{"d": "Day 52", "s": "plan", "c": "Public places", "t": "How a mall door knows you are coming", "h": "Paas gaye aur darwaza khul gaya!", "q": "Kisne dekha aapko?", "v": "Motion sensor on top sends waves or reads body heat."},
+{"d": "Day 53", "s": "plan", "c": "Public places", "t": "How a lift decides whom to pick first", "h": "Aapne button pehle dabaya, lift kahin aur gayi!", "q": "Lift sochti kaise hai?", "v": "Keeps one direction, queues stops, group controller picks the best lift."},
+{"d": "Day 54", "s": "plan", "c": "Public places", "t": "How a hotel key card opens only your room", "h": "Card swipe aur sirf aapka room khula!", "q": "Check-out ke baad band kaise?", "v": "Code written at the desk with dates, lock checks and expires it."},
+{"d": "Day 55", "s": "plan", "c": "Public places", "t": "How a no-touch thermometer reads fever", "h": "Chhua bhi nahi, temperature bata diya!", "q": "Door se garmi kaise naapi?", "v": "Forehead gives off infrared, sensor converts it to degrees."},
+{"d": "Day 56", "s": "plan", "c": "Health", "t": "How a smartwatch measures your heartbeat", "h": "Ghadi ko dil ki dhadkan dikhti hai!", "q": "Bina chhue pulse kaise?", "v": "Green LED, blood absorbs light, sensor reads the pulse wave."},
+{"d": "Day 57", "s": "plan", "c": "Health", "t": "How a clip on your finger reads oxygen", "h": "Ungli pe clip, khoon mein oxygen pata!", "q": "Bina sui ke kaise?", "v": "Red and infrared light absorbed differently by oxygen-rich blood."},
+{"d": "Day 58", "s": "plan", "c": "Apps", "t": "How WhatsApp shows the blue tick", "h": "Blue tick aa gaya!", "q": "Usko kaise pata aapne padha?", "v": "Read receipt travels back through the server."},
+{"d": "Day 59", "s": "plan", "c": "Apps", "t": "How caller ID apps know a stranger's name", "h": "Number naya, naam pehle se likha!", "q": "App ko kisne bataya?", "v": "Uploaded contact books and spam reports build a name database."},
+{"d": "Day 60", "s": "plan", "c": "Home gadgets", "t": "How a power bank knows when to stop charging", "h": "Phone full hote hi charging ruk jaati hai!", "q": "Power bank ko kaise pata?", "v": "Charge controller, voltage and current taper, protection circuit."}
+];
+var LAB={done:"Done",next:"Next up",plan:"Planned"};
+var state={f:"all",q:""};
+function esc(s){return String(s).replace(/[&<>"]/g,function(c){return {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]})}
+function card(x){
+  var el=document.createElement("div");el.className="card";
+  el.innerHTML='<div class="row"><span class="day">'+esc(x.d)+(x.c?' &middot; '+esc(x.c):'')+'</span><span class="pill '+x.s+'">'+LAB[x.s]+'</span></div>'+
+  '<div class="title">'+esc(x.t)+'</div><div class="hook">Hook: '+esc(x.h)+'</div>'+
+  '<div class="more"><p><b>Question:</b> '+esc(x.q)+'</p><p><b>What we draw:</b> '+esc(x.v)+'</p>'+(x.f?'<div class="files">File: '+esc(x.f)+'</div>':'')+'</div>'+
+  '<div class="btns"><button class="btn">Copy request for Claude</button></div>';
+  el.querySelector(".btn").onclick=function(){
+    var txt="Make the video for "+x.d+": "+x.t+". Same locked whiteboard style, Hinglish voice. Order: hook claim, audience question, series intro, explanation, why it matters, payoff, tomorrow teaser.";
+    var b=this;
+    function ok(){b.textContent="Copied";setTimeout(function(){b.textContent="Copy request for Claude"},1500)}
+    if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(txt).then(ok,function(){prompt("Copy this:",txt)})}else{prompt("Copy this:",txt)}
+  };
+  return el;
+}
+function match(x){
+  if(state.f!=="all"&&x.s!==state.f)return false;
+  var q=state.q.toLowerCase();
+  return !q||(x.t+" "+x.h+" "+x.q+" "+x.v+" "+x.d+" "+(x.c||"")).toLowerCase().indexOf(q)>=0;
+}
+function render(){
+  var g=document.getElementById("grid");g.innerHTML="";
+  var n=0;TOPICS.forEach(function(x){if(match(x)){g.appendChild(card(x));n++}});
+  var done=TOPICS.filter(function(x){return x.s==="done"}).length;
+  document.getElementById("stats").textContent=done+" of "+TOPICS.length+" videos done, showing "+n;
+}
+Array.prototype.forEach.call(document.querySelectorAll(".chip"),function(c){
+  c.onclick=function(){state.f=c.dataset.f;Array.prototype.forEach.call(document.querySelectorAll(".chip"),function(o){o.className="chip"});c.className="chip on";render()}
+});
+document.getElementById("q").oninput=function(){state.q=this.value;render()};
+render();
+</script>
+</body>
+</html>

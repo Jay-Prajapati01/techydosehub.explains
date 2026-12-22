@@ -1,0 +1,119 @@
+[
+ {
+  "id": 1,
+  "visual": "hook",
+  "zoom": "in",
+  "emphasis": [
+   "khaali",
+   "galat"
+  ],
+  "text": "Khaali sadak, laal light. Signal aapko dekh raha hai? Shayad aap galat ho!",
+  "tts": "खाली सड़क, लाल light. Signal आपको देख रहा है? शायद आप गलत हो!"
+ },
+ {
+  "id": 2,
+  "visual": "question",
+  "zoom": "out",
+  "emphasis": [
+   "ghadi",
+   "gaadiyan"
+  ],
+  "text": "Toh green ka faisla kiska: ghadi ka, ya gaadiyon ka?",
+  "tts": "तो green का फैसला किसका: घड़ी का, या गाड़ियों का?"
+ },
+ {
+  "id": 3,
+  "visual": "ident",
+  "zoom": "in",
+  "emphasis": [],
+  "text": "Aaj hai Day 10, hamari series Tech You Can Actually See ka!",
+  "tts": "आज है Day 10, हमारी series Tech You Can Actually See का!"
+ },
+ {
+  "id": 4,
+  "visual": "fixed",
+  "zoom": "out",
+  "emphasis": [
+   "fixed",
+   "timer"
+  ],
+  "text": "India mein kai signals fixed timer par chalte hain. Road khaali ho, phir bhi!",
+  "tts": "India में कई signals fixed timer पर चलते हैं. Road खाली हो, फिर भी!"
+ },
+ {
+  "id": 5,
+  "visual": "loop",
+  "zoom": "in",
+  "emphasis": [
+   "loop",
+   "gaadi"
+  ],
+  "text": "Smart signal ki sadak mein taar ka loop dabaa hota hai. Gaadi aayi, pata chala!",
+  "tts": "Smart signal की सड़क में तार का loop दबा होता है. गाड़ी आई, पता चला!"
+ },
+ {
+  "id": 6,
+  "visual": "eyes",
+  "zoom": "out",
+  "emphasis": [
+   "camera",
+   "radar"
+  ],
+  "text": "Kahin camera ya radar bhi gaadiyan ginte hain.",
+  "tts": "कहीं camera या radar भी गाड़ियाँ गिनते हैं."
+ },
+ {
+  "id": 7,
+  "visual": "brain",
+  "zoom": "in",
+  "emphasis": [
+   "lamba",
+   "chhota"
+  ],
+  "text": "Phir controller sochta hai. Lambi line, toh green lamba. Kam gaadi, toh chhota.",
+  "tts": "फिर controller सोचता है. लंबी line, तो green लंबा. कम गाड़ी, तो छोटा."
+ },
+ {
+  "id": 8,
+  "visual": "ambulance",
+  "zoom": "out",
+  "emphasis": [
+   "ambulance",
+   "kuch"
+  ],
+  "text": "Aur kuch systems ambulance ko pehle raasta dete hain. Sab nahi!",
+  "tts": "और कुछ systems ambulance को पहले रास्ता देते हैं. सब नहीं!"
+ },
+ {
+  "id": 9,
+  "visual": "why",
+  "zoom": "in",
+  "emphasis": [
+   "intezaar",
+   "fuel"
+  ],
+  "text": "Fayda? Bekaar intezaar kam, aur fuel ki bachat.",
+  "tts": "फ़ायदा? बेकार इंतज़ार कम, और fuel की बचत."
+ },
+ {
+  "id": 10,
+  "visual": "payoff",
+  "zoom": "out",
+  "emphasis": [
+   "green"
+  ],
+  "text": "Sensor gine, controller soche, tab green mile. Yahi hai smart signal!",
+  "tts": "Sensor गिने, controller सोचे, तब green मिले. यही है smart signal!"
+ },
+ {
+  "id": 11,
+  "visual": "end",
+  "zoom": "in",
+  "emphasis": [
+   "card",
+   "follow"
+  ],
+  "text": "Kal dekhenge, card tap karte hi payment kaise ho jaati hai. Follow karna mat bhoolna!",
+  "tts": "कल देखेंगे, card tap करते ही payment कैसे हो जाती है. Follow करना मत भूलना!"
+ }
+]

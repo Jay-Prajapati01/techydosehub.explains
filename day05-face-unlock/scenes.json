@@ -1,0 +1,117 @@
+[
+ {
+  "id": 1,
+  "visual": "hook",
+  "zoom": "in",
+  "emphasis": [
+   "pehchan",
+   "aankhein"
+  ],
+  "text": "Lights band karo, aankhein band karo... phone phir bhi tumhe pehchan lega!",
+  "tts": "लाइट्स बंद करो, आँखें बंद करो... फ़ोन फिर भी तुम्हें पहचान लेगा!"
+ },
+ {
+  "id": 2,
+  "visual": "question",
+  "zoom": "out",
+  "emphasis": [
+   "andhere",
+   "dekhta"
+  ],
+  "text": "Sochke batao: andhere mein phone dekhta kaise hai?",
+  "tts": "सोचके बताओ: अँधेरे में फ़ोन देखता कैसे है?"
+ },
+ {
+  "id": 3,
+  "visual": "ident",
+  "zoom": "in",
+  "emphasis": [],
+  "text": "Aaj hai Day 5, hamari series Tech You Can Actually See ka!",
+  "tts": "आज है Day 5, हमारी series Tech You Can Actually See का!"
+ },
+ {
+  "id": 4,
+  "visual": "infrared",
+  "zoom": "out",
+  "emphasis": [
+   "infrared",
+   "aankhein"
+  ],
+  "text": "Phone ek infrared roshni bhejta hai, jo hamari aankhein dekh hi nahi sakti.",
+  "tts": "फ़ोन एक infrared रोशनी भेजता है, जो हमारी आँखें देख ही नहीं सकती."
+ },
+ {
+  "id": 5,
+  "visual": "dots",
+  "zoom": "in",
+  "emphasis": [
+   "hazaaron",
+   "dots"
+  ],
+  "text": "Ek projector hazaaron chhote dots tumhare chehre par daalta hai.",
+  "tts": "एक projector हज़ारों छोटे dots तुम्हारे चेहरे पर डालता है."
+ },
+ {
+  "id": 6,
+  "visual": "shift",
+  "zoom": "out",
+  "emphasis": [
+   "naak",
+   "khisakte"
+  ],
+  "text": "IR camera dots dekhta hai. Naak paas hai, toh dots zyada khisakte hain.",
+  "tts": "IR camera dots देखता है. नाक पास है, तो dots ज़्यादा खिसकते हैं."
+ },
+ {
+  "id": 7,
+  "visual": "mesh",
+  "zoom": "in",
+  "emphasis": [
+   "depth",
+   "naksha"
+  ],
+  "text": "Isse ban jaata hai 3D depth map, chehre ka poora naksha.",
+  "tts": "इससे बन जाता है 3D depth map, चेहरे का पूरा नक्शा."
+ },
+ {
+  "id": 8,
+  "visual": "match",
+  "zoom": "out",
+  "emphasis": [
+   "secure",
+   "match"
+  ],
+  "text": "Ye map secure chip mein saved tumhare map se match hota hai.",
+  "tts": "ये map secure chip में saved तुम्हारे map से match होता है."
+ },
+ {
+  "id": 9,
+  "visual": "photo",
+  "zoom": "in",
+  "emphasis": [
+   "photo",
+   "flat"
+  ],
+  "text": "Photo ya screen flat hoti hai, depth zero, isliye unlock fail!",
+  "tts": "Photo या screen फ़्लैट होती है, depth zero, इसलिए unlock fail!"
+ },
+ {
+  "id": 10,
+  "visual": "payoff",
+  "zoom": "out",
+  "emphasis": [
+   "dots",
+   "raaz"
+  ],
+  "text": "Andhera ho ya ujala, dots ka naksha kaam karta hai. Yahi hai face unlock ka raaz!",
+  "tts": "अँधेरा हो या उजाला, dots का नक्शा काम करता है. यही है face unlock का राज़!"
+ },
+ {
+  "id": 11,
+  "visual": "end",
+  "zoom": "in",
+  "emphasis": [],
+  "text": "Kal dekhenge, Swiggy ka rider map par chalta kaise dikhta hai. Follow karna mat bhoolna!",
+  "tts": "कल देखेंगे, Swiggy का rider map पर चलता कैसे दिखता है. Follow करना मत भूलना!"
+ }
+]

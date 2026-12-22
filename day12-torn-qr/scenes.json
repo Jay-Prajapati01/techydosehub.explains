@@ -1,0 +1,127 @@
+[
+ {
+  "id": 1,
+  "visual": "hook",
+  "zoom": "in",
+  "emphasis": [
+   "faad",
+   "scan"
+  ],
+  "text": "Dekho, QR code ka tukda faad diya! Phir bhi, beep, scan ho gaya!",
+  "tts": "देखो, QR code का टुकड़ा फाड़ दिया! फिर भी, beep, scan हो गया!"
+ },
+ {
+  "id": 2,
+  "visual": "question",
+  "zoom": "out",
+  "emphasis": [
+   "gayab",
+   "kahan"
+  ],
+  "text": "Jo hissa gayab hai, uski jaankari phone laaya kahan se?",
+  "tts": "जो हिस्सा गायब है, उसकी जानकारी phone लाया कहाँ से?"
+ },
+ {
+  "id": 3,
+  "visual": "ident",
+  "zoom": "in",
+  "emphasis": [],
+  "text": "Aaj hai Day 12, hamari series Tech You Can Actually See ka!",
+  "tts": "आज है Day 12, हमारी series Tech You Can Actually See का!"
+ },
+ {
+  "id": 4,
+  "visual": "finders",
+  "zoom": "out",
+  "emphasis": [
+   "teen",
+   "seedha"
+  ],
+  "text": "Teen kone ke bade chaukor batate hain: code kahan hai, aur seedha kidhar hai.",
+  "tts": "तीन कोने के बड़े चौकोर बताते हैं: code कहाँ है, और सीधा किधर है."
+ },
+ {
+  "id": 5,
+  "visual": "data",
+  "zoom": "in",
+  "emphasis": [
+   "data"
+  ],
+  "text": "Baaki chhote kaale-safed dabbe hain data, yaani asli message.",
+  "tts": "बाकी छोटे काले-सफ़ेद डब्बे हैं data, यानी असली message."
+ },
+ {
+  "id": 6,
+  "visual": "rs",
+  "zoom": "out",
+  "emphasis": [
+   "extra",
+   "reed-solomon"
+  ],
+  "text": "Asli jaadu: saath mein extra hisaab bhi chhapa hai. Naam, Reed-Solomon.",
+  "tts": "असली जादू: साथ में extra हिसाब भी छपा है. नाम, Reed-Solomon."
+ },
+ {
+  "id": 7,
+  "visual": "rebuild",
+  "zoom": "in",
+  "emphasis": [
+   "wapas"
+  ],
+  "text": "Kuch dabbe gayab? Scanner usi hisaab se unhe wapas bana leta hai!",
+  "tts": "कुछ डब्बे गायब? Scanner उसी हिसाब से उन्हें वापस बना लेता है!"
+ },
+ {
+  "id": 8,
+  "visual": "levels",
+  "zoom": "out",
+  "emphasis": [
+   "saat",
+   "tees"
+  ],
+  "text": "Level ke hisaab se, lagbhag saat se tees percent tak nuksaan sambhal jaata hai.",
+  "tts": "Level के हिसाब से, लगभग सात से तीस percent तक नुकसान संभल जाता है."
+ },
+ {
+  "id": 9,
+  "visual": "limit",
+  "zoom": "in",
+  "emphasis": [
+   "zyada",
+   "fail"
+  ],
+  "text": "Par zyada phata, ya kone ke chaukor gaye, toh fail ho sakta hai!",
+  "tts": "पर ज़्यादा फटा, या कोने के चौकोर गए, तो fail हो सकता है!"
+ },
+ {
+  "id": 10,
+  "visual": "why",
+  "zoom": "out",
+  "emphasis": [
+   "ghisa"
+  ],
+  "text": "Isiliye dukaan ka ghisa ya daag wala sticker bhi aksar chal jaata hai.",
+  "tts": "इसीलिए दुकान का घिसा या दाग वाला sticker भी अक्सर चल जाता है."
+ },
+ {
+  "id": 11,
+  "visual": "payoff",
+  "zoom": "in",
+  "emphasis": [
+   "taaqat"
+  ],
+  "text": "Teen kone, data, extra hisaab. QR ki taaqat!",
+  "tts": "तीन कोने, data, extra हिसाब. QR की ताक़त!"
+ },
+ {
+  "id": 12,
+  "visual": "end",
+  "zoom": "out",
+  "emphasis": [
+   "soundbox",
+   "follow"
+  ],
+  "text": "Kal dekhenge, UPI soundbox payment kaise bolta hai. Follow karna mat bhoolna!",
+  "tts": "कल देखेंगे, UPI soundbox payment कैसे बोलता है. Follow करना मत भूलना!"
+ }
+]

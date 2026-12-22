@@ -1,0 +1,57 @@
+[
+ {
+  "word": "Photo",
+  "start": 0.0,
+  "end": 0.36
+ },
+ {
+  "word": "\u092f\u093e",
+  "start": 0.441,
+  "end": 0.534
+ },
+ {
+  "word": "screen",
+  "start": 0.592,
+  "end": 0.859
+ },
+ {
+  "word": "\u092b\u093c\u094d\u0932\u0948\u091f",
+  "start": 0.917,
+  "end": 1.138
+ },
+ {
+  "word": "\u0939\u094b\u0924\u0940",
+  "start": 1.184,
+  "end": 1.416
+ },
+ {
+  "word": "\u0939\u0948,",
+  "start": 1.474,
+  "end": 1.614
+ },
+ {
+  "word": "depth",
+  "start": 1.66,
+  "end": 1.904
+ },
+ {
+  "word": "zero,",
+  "start": 1.985,
+  "end": 2.426
+ },
+ {
+  "word": "\u0907\u0938\u0932\u093f\u090f",
+  "start": 2.635,
+  "end": 3.007
+ },
+ {
+  "word": "unlock",
+  "start": 3.088,
+  "end": 3.483
+ },
+ {
+  "word": "fail!",
+  "start": 3.553,
+  "end": 4.18
+ }
+]

@@ -1,0 +1,126 @@
+[
+ {
+  "id": 1,
+  "visual": "hook",
+  "zoom": "in",
+  "emphasis": [
+   "ruko",
+   "price",
+   "nahi"
+  ],
+  "text": "Ruko ruko! Barcode ke andar price hota hi nahi hai. Haan, sach mein!",
+  "tts": "रुको रुको! बारकोड के अंदर प्राइस होता ही नहीं है. हाँ, सच में!"
+ },
+ {
+  "id": 2,
+  "visual": "question",
+  "zoom": "in",
+  "emphasis": [
+   "toh",
+   "kaise",
+   "second"
+  ],
+  "text": "Toh phir machine sirf ek second ke dasvein hisse mein price kaise bata deti hai?",
+  "tts": "तो फिर मशीन सिर्फ़ एक सेकंड के दसवें हिस्से में प्राइस कैसे बता देती है?"
+ },
+ {
+  "id": 3,
+  "visual": "ident",
+  "zoom": "in",
+  "emphasis": [],
+  "text": "Aaj hai Day 1, hamari series Tech You Can Actually See ka!",
+  "tts": "आज है Day 1, हमारी series Tech You Can Actually See का!"
+ },
+ {
+  "id": 4,
+  "visual": "number",
+  "zoom": "out",
+  "emphasis": [
+   "number",
+   "bas"
+  ],
+  "text": "Barcode sirf ek number hai. Kaali patti, safed jagah, bas itna hi.",
+  "tts": "बारकोड सिर्फ़ एक नंबर है. काली पट्टी, सफ़ेद जगह, बस इतना ही."
+ },
+ {
+  "id": 5,
+  "visual": "laser",
+  "zoom": "in",
+  "emphasis": [
+   "laal",
+   "laser",
+   "sau"
+  ],
+  "text": "Scanner ek laal laser ghumata hai, ek second mein sau sau baar.",
+  "tts": "स्कैनर एक लाल लेज़र घुमाता है, एक सेकंड में सौ सौ बार."
+ },
+ {
+  "id": 6,
+  "visual": "reflect",
+  "zoom": "in",
+  "emphasis": [
+   "soakh",
+   "wapas",
+   "sensor"
+  ],
+  "text": "Kaali patti light ko soakh leti hai, aur safed jagah light wapas sensor ko bhej deti hai.",
+  "tts": "काली पट्टी लाइट को सोख लेती है, और सफ़ेद जगह लाइट वापस सेंसर को भेज देती है."
+ },
+ {
+  "id": 7,
+  "visual": "bits",
+  "zoom": "out",
+  "emphasis": [
+   "one",
+   "zero",
+   "digits"
+  ],
+  "text": "Light aayi toh one, nahi aayi toh zero. Aise patti ban jaati hai ones aur zeros, phir digits.",
+  "tts": "लाइट आई तो वन, नहीं आई तो ज़ीरो. ऐसे पट्टी बन जाती है वन्स और ज़ीरोज़, फिर डिजिट्स."
+ },
+ {
+  "id": 8,
+  "visual": "flow",
+  "zoom": "in",
+  "emphasis": [
+   "database",
+   "price"
+  ],
+  "text": "Ye digits store ke database mein jaate hain, wahan product milta hai, aur price wapas aa jaata hai.",
+  "tts": "ये डिजिट्स स्टोर के डेटाबेस में जाते हैं, वहाँ प्रोडक्ट मिलता है, और प्राइस वापस आ जाता है."
+ },
+ {
+  "id": 9,
+  "visual": "why",
+  "zoom": "in",
+  "emphasis": [
+   "kyun",
+   "ek",
+   "har"
+  ],
+  "text": "Price barcode pe chhaapte kyun nahi? Kyunki price badalte rehte hain. Database mein ek baar badlo, aur har store mein update!",
+  "tts": "प्राइस बारकोड पे छापते क्यूँ नहीं? क्योंकि प्राइस बदलते रहते हैं. डेटाबेस में एक बार बदलो, और हर स्टोर में अपडेट!"
+ },
+ {
+  "id": 10,
+  "visual": "beep",
+  "zoom": "out",
+  "emphasis": [
+   "dasvaan",
+   "beep"
+  ],
+  "text": "Ye sab ek second ka dasvaan hissa. Beep!",
+  "tts": "ये सब एक सेकंड का दसवाँ हिस्सा. बीप!"
+ },
+ {
+  "id": 11,
+  "visual": "end",
+  "zoom": "in",
+  "emphasis": [
+   "steps",
+   "follow"
+  ],
+  "text": "Kal dekhenge, aapka phone steps kaise ginta hai. Follow karna mat bhoolna!",
+  "tts": "कल देखेंगे, आपका फ़ोन स्टेप्स कैसे गिनता है. फ़ॉलो करना मत भूलना!"
+ }
+]

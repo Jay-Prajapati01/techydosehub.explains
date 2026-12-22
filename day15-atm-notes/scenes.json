@@ -1,0 +1,125 @@
+[
+ {
+  "id": 1,
+  "visual": "hook",
+  "zoom": "in",
+  "emphasis": [
+   "extra"
+  ],
+  "text": "Poll time! ATM ne kabhi aapko ek extra note diya hai?",
+  "tts": "Poll time! ATM ने कभी आपको एक extra note दिया है?"
+ },
+ {
+  "id": 2,
+  "visual": "question",
+  "zoom": "out",
+  "emphasis": [
+   "bina",
+   "ginti"
+  ],
+  "text": "Bina aankhon ke, machine notes ki ginti kaise karti hai?",
+  "tts": "बिना आँखों के, machine notes की गिनती कैसे करती है?"
+ },
+ {
+  "id": 3,
+  "visual": "ident",
+  "zoom": "in",
+  "emphasis": [],
+  "text": "Aaj hai Day 15, hamari series Tech You Can Actually See ka!",
+  "tts": "आज है Day 15, हमारी series Tech You Can Actually See का!"
+ },
+ {
+  "id": 4,
+  "visual": "cassette",
+  "zoom": "out",
+  "emphasis": [
+   "cassettes"
+  ],
+  "text": "Andar cassettes hain. Har ek mein ek hi qeemat ke note.",
+  "tts": "अंदर cassettes हैं. हर एक में एक ही क़ीमत के note."
+ },
+ {
+  "id": 5,
+  "visual": "pick",
+  "zoom": "in",
+  "emphasis": [
+   "roller"
+  ],
+  "text": "Pick roller ghoomkar ek-ek note alag kheenchta hai.",
+  "tts": "Pick roller घूमकर एक-एक note अलग खींचता है."
+ },
+ {
+  "id": 6,
+  "visual": "gates",
+  "zoom": "out",
+  "emphasis": [
+   "sensor",
+   "motai"
+  ],
+  "text": "Phir sensor gate: motai naapo, aur roshni se jaancho.",
+  "tts": "फिर sensor gate: मोटाई नापो, और रोशनी से जाँचो."
+ },
+ {
+  "id": 7,
+  "visual": "spike",
+  "zoom": "in",
+  "emphasis": [
+   "chipke",
+   "double"
+  ],
+  "text": "Do note chipke? Graph achanak uchhla. Double pakda gaya!",
+  "tts": "दो note चिपके? Graph अचानक उछला. Double पकड़ा गया!"
+ },
+ {
+  "id": 8,
+  "visual": "reject",
+  "zoom": "out",
+  "emphasis": [
+   "reject"
+  ],
+  "text": "Aisa joda bahar nahi aata, seedha reject bin mein!",
+  "tts": "ऐसा जोड़ा बाहर नहीं आता, सीधा reject bin में!"
+ },
+ {
+  "id": 9,
+  "visual": "ledger",
+  "zoom": "in",
+  "emphasis": [
+   "ledger"
+  ],
+  "text": "Aakhir mein ginti ka ledger record se milaan hota hai.",
+  "tts": "आख़िर में गिनती का ledger record से मिलान होता है."
+ },
+ {
+  "id": 10,
+  "visual": "why",
+  "zoom": "out",
+  "emphasis": [
+   "rare",
+   "bank"
+  ],
+  "text": "Galti rare hai, par ho sakti hai. Gadbad lage toh bank ko batao.",
+  "tts": "गलती rare है, पर हो सकती है. गड़बड़ लगे तो bank को बताओ."
+ },
+ {
+  "id": 11,
+  "visual": "payoff",
+  "zoom": "in",
+  "emphasis": [
+   "ginti"
+  ],
+  "text": "Cassette, roller, aur sensor. Yahi hai ATM ki ginti!",
+  "tts": "Cassette, roller, और sensor. यही है ATM की गिनती!"
+ },
+ {
+  "id": 12,
+  "visual": "end",
+  "zoom": "out",
+  "emphasis": [
+   "otp",
+   "follow"
+  ],
+  "text": "Kal dekhenge, OTP ko kaise pata ki aap hi ho. Follow karna mat bhoolna!",
+  "tts": "कल देखेंगे, OTP को कैसे पता कि आप ही हो. Follow करना मत भूलना!"
+ }
+]

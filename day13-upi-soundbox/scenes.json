@@ -1,0 +1,116 @@
+[
+ {
+  "id": 1,
+  "visual": "hook",
+  "zoom": "in",
+  "emphasis": [
+   "suno",
+   "dabba"
+  ],
+  "text": "Suno! Paanch sau rupaye mile! Dukaan ka dabba bol pada.",
+  "tts": "सुनो! पाँच सौ रुपये मिले! दुकान का डब्बा बोल पड़ा."
+ },
+ {
+  "id": 2,
+  "visual": "question",
+  "zoom": "out",
+  "emphasis": [
+   "kaan",
+   "kisne"
+  ],
+  "text": "Paisa aapke phone se gaya, toh dabbe ke kaan kisne bhare?",
+  "tts": "पैसा आपके phone से गया, तो डब्बे के कान किसने भरे?"
+ },
+ {
+  "id": 3,
+  "visual": "ident",
+  "zoom": "in",
+  "emphasis": [],
+  "text": "Aaj hai Day 13, hamari series Tech You Can Actually See ka!",
+  "tts": "आज है Day 13, हमारी series Tech You Can Actually See का!"
+ },
+ {
+  "id": 4,
+  "visual": "approve",
+  "zoom": "out",
+  "emphasis": [
+   "pin",
+   "haan"
+  ],
+  "text": "Pehle aap UPI app mein PIN daalkar haan bolte ho.",
+  "tts": "पहले आप UPI app में PIN डालकर हाँ बोलते हो."
+ },
+ {
+  "id": 5,
+  "visual": "bank",
+  "zoom": "in",
+  "emphasis": [
+   "bank"
+  ],
+  "text": "Phir bank paisa aapke khate se dukaandaar tak pahunchate hain.",
+  "tts": "फिर bank पैसा आपके खाते से दुकानदार तक पहुँचाते हैं."
+ },
+ {
+  "id": 6,
+  "visual": "server",
+  "zoom": "out",
+  "emphasis": [
+   "server"
+  ],
+  "text": "Payment company ka server dekhta hai: paisa pahunch gaya!",
+  "tts": "Payment company का server देखता है: पैसा पहुँच गया!"
+ },
+ {
+  "id": 7,
+  "visual": "push",
+  "zoom": "in",
+  "emphasis": [
+   "sandesh",
+   "sim"
+  ],
+  "text": "Server dabbe ko sandesh bhejta hai, uske apne SIM ya network se.",
+  "tts": "Server डब्बे को संदेश भेजता है, उसके अपने SIM या network से."
+ },
+ {
+  "id": 8,
+  "visual": "stitch",
+  "zoom": "out",
+  "emphasis": [
+   "tukde"
+  ],
+  "text": "Dabba awaaz ke tukde jodta hai: paanch sau, rupaye, mile!",
+  "tts": "डब्बा आवाज़ के टुकड़े जोड़ता है: पाँच सौ, रुपये, मिले!"
+ },
+ {
+  "id": 9,
+  "visual": "why",
+  "zoom": "in",
+  "emphasis": [
+   "savdhaan",
+   "nakli"
+  ],
+  "text": "Savdhaan! Screenshot nakli ho sakta hai. Bharosa sirf dabbe ya app par.",
+  "tts": "सावधान! Screenshot नकली हो सकता है. भरोसा सिर्फ़ डब्बे या app पर."
+ },
+ {
+  "id": 10,
+  "visual": "payoff",
+  "zoom": "out",
+  "emphasis": [
+   "relay"
+  ],
+  "text": "Phone se bank, bank se server, server se dabba. Poori relay!",
+  "tts": "Phone से bank, bank से server, server से डब्बा. पूरी relay!"
+ },
+ {
+  "id": 11,
+  "visual": "end",
+  "zoom": "in",
+  "emphasis": [
+   "fastag",
+   "follow"
+  ],
+  "text": "Kal dekhenge, FASTag se toll gate kaise khulta hai. Follow karna mat bhoolna!",
+  "tts": "कल देखेंगे, FASTag से toll gate कैसे खुलता है. Follow करना मत भूलना!"
+ }
+]

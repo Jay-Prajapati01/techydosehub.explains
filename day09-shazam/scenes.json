@@ -1,0 +1,130 @@
+[
+ {
+  "id": 1,
+  "visual": "hook",
+  "zoom": "in",
+  "emphasis": [
+   "karodon",
+   "5",
+   "sahi"
+  ],
+  "text": "Karodon gaane, aur shor bhara sirf 5 second. Phone phir bhi sahi naam bata deta hai!",
+  "tts": "करोड़ों गाने, और शोर भरा सिर्फ़ 5 second. फ़ोन फिर भी सही नाम बता देता है!"
+ },
+ {
+  "id": 2,
+  "visual": "question",
+  "zoom": "out",
+  "emphasis": [
+   "guess",
+   "poora"
+  ],
+  "text": "Guess karo: phone poora gaana milata hai, ya kuch aur?",
+  "tts": "Guess करो: फ़ोन पूरा गाना मिलाता है, या कुछ और?"
+ },
+ {
+  "id": 3,
+  "visual": "ident",
+  "zoom": "in",
+  "emphasis": [],
+  "text": "Aaj hai Day 9, hamari series Tech You Can Actually See ka!",
+  "tts": "आज है Day 9, हमारी series Tech You Can Actually See का!"
+ },
+ {
+  "id": 4,
+  "visual": "record",
+  "zoom": "out",
+  "emphasis": [
+   "record",
+   "shor"
+  ],
+  "text": "Pehle phone kuch second record karta hai, gaana aur shor, dono.",
+  "tts": "पहले फ़ोन कुछ second record करता है, गाना और शोर, दोनों."
+ },
+ {
+  "id": 5,
+  "visual": "spectro",
+  "zoom": "in",
+  "emphasis": [
+   "tasveer",
+   "frequency"
+  ],
+  "text": "Phir awaaz ki tasveer banti hai: aage time, upar frequency.",
+  "tts": "फिर आवाज़ की तस्वीर बनती है: आगे time, ऊपर frequency."
+ },
+ {
+  "id": 6,
+  "visual": "stars",
+  "zoom": "out",
+  "emphasis": [
+   "tez",
+   "taare"
+  ],
+  "text": "Ab sirf sabse tez points bachte hain, jaise taare. Baaki hata do!",
+  "tts": "अब सिर्फ़ सबसे तेज़ points बचते हैं, जैसे तारे. बाकी हटा दो!"
+ },
+ {
+  "id": 7,
+  "visual": "pairs",
+  "zoom": "in",
+  "emphasis": [
+   "jodi",
+   "hash"
+  ],
+  "text": "Do taaron ki jodi aur beech ka time: ban gaya ek hash.",
+  "tts": "दो तारों की जोड़ी और बीच का time: बन गया एक hash."
+ },
+ {
+  "id": 8,
+  "visual": "index",
+  "zoom": "out",
+  "emphasis": [
+   "index"
+  ],
+  "text": "Ye hash ek vishal index mein jhat se dhoondhe jaate hain.",
+  "tts": "ये hash एक विशाल index में झट से ढूँढे जाते हैं."
+ },
+ {
+  "id": 9,
+  "visual": "beep",
+  "zoom": "in",
+  "emphasis": [
+   "time",
+   "lock"
+  ],
+  "text": "Sahi gaane mein bahut saare matches ek hi time gap par milte hain. Lock!",
+  "tts": "सही गाने में बहुत सारे matches एक ही time gap पर मिलते हैं. Lock!"
+ },
+ {
+  "id": 10,
+  "visual": "noise",
+  "zoom": "out",
+  "emphasis": [
+   "shor",
+   "bach"
+  ],
+  "text": "Aur shor? Tez taare aksar shor mein bhi bach jaate hain.",
+  "tts": "और शोर? तेज़ तारे अक्सर शोर में भी बच जाते हैं."
+ },
+ {
+  "id": 11,
+  "visual": "payoff",
+  "zoom": "in",
+  "emphasis": [
+   "jaadu"
+  ],
+  "text": "Tasveer, taare, aur time ka milaan. Yahi hai Shazam ka jaadu!",
+  "tts": "तस्वीर, तारे, और time का मिलान. यही है Shazam का जादू!"
+ },
+ {
+  "id": 12,
+  "visual": "end",
+  "zoom": "out",
+  "emphasis": [
+   "green",
+   "follow"
+  ],
+  "text": "Kal dekhenge, traffic signal ko kaise pata ki kab green karna hai. Follow karna mat bhoolna!",
+  "tts": "कल देखेंगे, traffic signal को कैसे पता कि कब green करना है. फ़ॉलो करना मत भूलना!"
+ }
+]
