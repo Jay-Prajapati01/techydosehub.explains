@@ -212,4 +212,4 @@ Parallel work: several agents can build different days at the same time (each in
 - Each new video should look better than the last.
 
 ## Status (2026-12-22)
-Days 1 to 27 are finished with the Liam voice and collected in `final outputs`. Next: Day 28 (video call background swap). Check the ElevenLabs balance before generating voice (about 3,500 left on 2026-12-22). `_template/voice_free.py` is an unused no-key fallback voice (edge-tts); it does not match Liam.
+Days 1 to 34 are finished with the Liam voice and collected in `final outputs`. Next: Day 35 (what the "I am not a robot" check does). Check the ElevenLabs balance before generating voice (1080 credits left on 2026-12-22, resets 2027-01-21).

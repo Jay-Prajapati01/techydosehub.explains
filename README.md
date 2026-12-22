@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/videos_ready-27-28aa64?style=for-the-badge" alt="27 videos ready">
+  <img src="https://img.shields.io/badge/videos_ready-34-28aa64?style=for-the-badge" alt="34 videos ready">
   <img src="https://img.shields.io/badge/planned-60_days-2f7de1?style=for-the-badge" alt="60 days planned">
   <img src="https://img.shields.io/badge/format-9%3A16_Reels%2FShorts-e8453c?style=for-the-badge" alt="9:16">
   <img src="https://img.shields.io/badge/language-Hinglish-ffe45c?style=for-the-badge" alt="Hinglish">
@@ -48,6 +48,13 @@
 | 25 | ✈️ Airplane mode | Fuse-box switches | [▶ watch](final%20outputs/day25_airplane_mode.mp4) |
 | 26 | 🖼️ Portrait mode | Depth layers flying apart | [▶ watch](final%20outputs/day26_portrait_mode.mp4) |
 | 27 | 🌙 Night mode | Live frame stacking | [▶ watch](final%20outputs/day27_night_mode.mp4) |
+| 28 | 🏖️ Video call backgrounds | Live mask layers | [▶ watch](final%20outputs/day28_video_background.mp4) |
+| 29 | 🗜️ Video compression | Frame subtraction | [▶ watch](final%20outputs/day29_video_compression.mp4) |
+| 30 | 🐶 Face filters | Turning face mesh | [▶ watch](final%20outputs/day30_face_filters.mp4) |
+| 31 | 📶 Blurry then sharp video | Network speed graph | [▶ watch](final%20outputs/day31_adaptive_streaming.mp4) |
+| 32 | 🕶️ Incognito mode | Roaming x-ray lens | [▶ watch](final%20outputs/day32_incognito.mp4) |
+| 33 | 🎯 Ads that follow you | Slow-motion ad auction | [▶ watch](final%20outputs/day33_ads_follow.mp4) |
+| 34 | 🎬 Reels ranking | Card race | [▶ watch](final%20outputs/day34_reels_ranking.mp4) |
 
 The full 60-day plan is in [`series_topics.html`](series_topics.html). Download it and open it in a browser to search and filter.
 

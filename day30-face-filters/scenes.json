@@ -1,0 +1,114 @@
+[
+ {
+  "id": 1,
+  "visual": "hook",
+  "zoom": "in",
+  "emphasis": [
+   "chashma",
+   "kaan",
+   "mooch"
+  ],
+  "text": "Chashma! Kutte ke kaan! Badi mooch! Teeno chipak gaye!",
+  "tts": "चश्मा! कुत्ते के कान! बड़ी मूँछ! तीनों चिपक गए!"
+ },
+ {
+  "id": 2,
+  "visual": "question",
+  "zoom": "out",
+  "emphasis": [
+   "sticker"
+  ],
+  "text": "Sar ghumao, phir bhi sticker girta kyun nahi?",
+  "tts": "सर घुमाओ, फिर भी sticker गिरता क्यों नहीं?"
+ },
+ {
+  "id": 3,
+  "visual": "ident",
+  "zoom": "in",
+  "emphasis": [],
+  "text": "Aaj hai Day 30, hamari series Tech You Can Actually See ka!",
+  "tts": "आज है Day 30, हमारी series Tech You Can Actually See का!"
+ },
+ {
+  "id": 4,
+  "visual": "detect",
+  "zoom": "out",
+  "emphasis": [
+   "chehra"
+  ],
+  "text": "Pehle phone dhoondta hai: chehra kahan hai?",
+  "tts": "पहले phone ढूँढता है: चेहरा कहाँ है?"
+ },
+ {
+  "id": 5,
+  "visual": "points",
+  "zoom": "in",
+  "emphasis": [
+   "nishaan"
+  ],
+  "text": "Phir aankh, naak, hont par nishaan lagata hai.",
+  "tts": "फिर आँख, नाक, होंठ पर निशान लगाता है."
+ },
+ {
+  "id": 6,
+  "visual": "mesh",
+  "zoom": "out",
+  "emphasis": [
+   "jaal"
+  ],
+  "text": "Nishaan jodkar chehre ka jaal ban jaata hai.",
+  "tts": "निशान जोड़कर चेहरे का जाल बन जाता है."
+ },
+ {
+  "id": 7,
+  "visual": "stick",
+  "zoom": "in",
+  "emphasis": [
+   "baandh"
+  ],
+  "text": "Har sticker kuch nishaano se baandh diya jaata hai.",
+  "tts": "हर sticker कुछ निशानों से बाँध दिया जाता है."
+ },
+ {
+  "id": 8,
+  "visual": "frames",
+  "zoom": "out",
+  "emphasis": [
+   "frame",
+   "dobara"
+  ],
+  "text": "Har naye frame mein yahi kaam dobara!",
+  "tts": "हर नये frame में यही काम दोबारा!"
+ },
+ {
+  "id": 9,
+  "visual": "cover",
+  "zoom": "in",
+  "emphasis": [
+   "gayab"
+  ],
+  "text": "Chehra dhak lo? Nishaan gaye, filter bhi gayab!",
+  "tts": "चेहरा ढक लो? निशान गए, filter भी गायब!"
+ },
+ {
+  "id": 10,
+  "visual": "payoff",
+  "zoom": "out",
+  "emphasis": [
+   "jaadu"
+  ],
+  "text": "Dhoondo, nishaan, jaal, chipkao. Yahi hai jaadu!",
+  "tts": "ढूँढो, निशान, जाल, चिपकाओ. यही है जादू!"
+ },
+ {
+  "id": 11,
+  "visual": "end",
+  "zoom": "in",
+  "emphasis": [
+   "dhundhla",
+   "follow"
+  ],
+  "text": "Kal dekhenge, YouTube dhundhla phir saaf kyun. Follow karna!",
+  "tts": "कल देखेंगे, YouTube धुंधला फिर साफ़ क्यों. Follow करना!"
+ }
+]

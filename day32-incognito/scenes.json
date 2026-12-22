@@ -1,0 +1,111 @@
+[
+ {
+  "id": 1,
+  "visual": "hook",
+  "zoom": "in",
+  "emphasis": [
+   "teen"
+  ],
+  "text": "Incognito on? Phir bhi teen log dekh sakte hain!",
+  "tts": "Incognito on? फिर भी तीन लोग देख सकते हैं!"
+ },
+ {
+  "id": 2,
+  "visual": "question",
+  "zoom": "out",
+  "emphasis": [
+   "kisse"
+  ],
+  "text": "Toh yeh chhupata kya hai, aur kisse?",
+  "tts": "तो यह छुपाता क्या है, और किससे?"
+ },
+ {
+  "id": 3,
+  "visual": "ident",
+  "zoom": "in",
+  "emphasis": [],
+  "text": "Aaj hai Day 32, hamari series Tech You Can Actually See ka!",
+  "tts": "आज है Day 32, हमारी series Tech You Can Actually See का!"
+ },
+ {
+  "id": 4,
+  "visual": "clean",
+  "zoom": "out",
+  "emphasis": [
+   "saaf"
+  ],
+  "text": "Tab band, toh history aur cookies phone se saaf.",
+  "tts": "Tab बंद, तो history और cookies phone से साफ़."
+ },
+ {
+  "id": 5,
+  "visual": "website",
+  "zoom": "in",
+  "emphasis": [
+   "website"
+  ],
+  "text": "Par website ko visit dikhti hai.",
+  "tts": "पर website को visit दिखती है."
+ },
+ {
+  "id": 6,
+  "visual": "network",
+  "zoom": "out",
+  "emphasis": [
+   "network"
+  ],
+  "text": "Office ya school network ko site dikh sakti hai.",
+  "tts": "Office या school network को site दिख सकती है."
+ },
+ {
+  "id": 7,
+  "visual": "isp",
+  "zoom": "in",
+  "emphasis": [
+   "internet"
+  ],
+  "text": "Aur internet company ko bhi.",
+  "tts": "और internet company को भी."
+ },
+ {
+  "id": 8,
+  "visual": "stay",
+  "zoom": "out",
+  "emphasis": [
+   "downloads"
+  ],
+  "text": "Downloads aur bookmarks wahin rehte hain.",
+  "tts": "Downloads और bookmarks वहीं रहते हैं."
+ },
+ {
+  "id": 9,
+  "visual": "login",
+  "zoom": "in",
+  "emphasis": [
+   "login"
+  ],
+  "text": "Login kiya, toh site pehchan legi.",
+  "tts": "Login किया, तो site पहचान लेगी."
+ },
+ {
+  "id": 10,
+  "visual": "payoff",
+  "zoom": "out",
+  "emphasis": [
+   "safai"
+  ],
+  "text": "Yeh bas phone ki safai hai, invisibility nahi!",
+  "tts": "यह बस phone की सफ़ाई है, invisibility नहीं!"
+ },
+ {
+  "id": 11,
+  "visual": "end",
+  "zoom": "in",
+  "emphasis": [
+   "ads",
+   "follow"
+  ],
+  "text": "Kal: ads peecha kyun karte hain? Follow karo!",
+  "tts": "कल: ads पीछा क्यों करते हैं? Follow करो!"
+ }
+]

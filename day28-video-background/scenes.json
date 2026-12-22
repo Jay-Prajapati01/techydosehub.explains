@@ -1,0 +1,111 @@
+[
+ {
+  "id": 1,
+  "visual": "hook",
+  "zoom": "in",
+  "emphasis": [
+   "kamra",
+   "beach"
+  ],
+  "text": "Arre! Kamra gayab, peeche seedha beach?",
+  "tts": "अरे! कमरा गायब, पीछे सीधा beach?"
+ },
+ {
+  "id": 2,
+  "visual": "question",
+  "zoom": "out",
+  "emphasis": [
+   "deewar"
+  ],
+  "text": "Phone ko kaise pata, tum kaun, deewar kaun?",
+  "tts": "Phone को कैसे पता, तुम कौन, दीवार कौन?"
+ },
+ {
+  "id": 3,
+  "visual": "ident",
+  "zoom": "in",
+  "emphasis": [],
+  "text": "Aaj hai Day 28, hamari series Tech You Can Actually See ka!",
+  "tts": "आज है Day 28, हमारी series Tech You Can Actually See का!"
+ },
+ {
+  "id": 4,
+  "visual": "pixels",
+  "zoom": "out",
+  "emphasis": [
+   "pixels"
+  ],
+  "text": "Video bas chhote pixels ka jaal hai.",
+  "tts": "Video बस छोटे pixels का जाल है."
+ },
+ {
+  "id": 5,
+  "visual": "guess",
+  "zoom": "in",
+  "emphasis": [
+   "andaaza"
+  ],
+  "text": "AI har pixel par andaaza lagata hai: insaan?",
+  "tts": "AI हर pixel पर अंदाज़ा लगाता है: इंसान?"
+ },
+ {
+  "id": 6,
+  "visual": "mask",
+  "zoom": "out",
+  "emphasis": [
+   "mask"
+  ],
+  "text": "Isse banta hai ek mask, tumhari parchhai.",
+  "tts": "इससे बनता है एक mask, तुम्हारी परछाई."
+ },
+ {
+  "id": 7,
+  "visual": "layers",
+  "zoom": "in",
+  "emphasis": [
+   "background"
+  ],
+  "text": "Mask ke andar tum, bahar naya background.",
+  "tts": "Mask के अंदर तुम, बाहर नया background."
+ },
+ {
+  "id": 8,
+  "visual": "hair",
+  "zoom": "out",
+  "emphasis": [
+   "baal"
+  ],
+  "text": "Baal bahut patle, isliye kinare kaanpte hain.",
+  "tts": "बाल बहुत पतले, इसलिए किनारे काँपते हैं."
+ },
+ {
+  "id": 9,
+  "visual": "tips",
+  "zoom": "in",
+  "emphasis": [
+   "roshni"
+  ],
+  "text": "Achhi roshni aur saada peeche, behtar cut.",
+  "tts": "अच्छी रोशनी और सादा पीछे, बेहतर cut."
+ },
+ {
+  "id": 10,
+  "visual": "payoff",
+  "zoom": "out",
+  "emphasis": [
+   "mask"
+  ],
+  "text": "Pixel pehchano, mask banao, baaki badlo!",
+  "tts": "Pixel पहचानो, mask बनाओ, बाकी बदलो!"
+ },
+ {
+  "id": 11,
+  "visual": "end",
+  "zoom": "in",
+  "emphasis": [
+   "follow"
+  ],
+  "text": "Kal dekhenge video compression. Follow karna!",
+  "tts": "कल देखेंगे video compression. Follow करना!"
+ }
+]

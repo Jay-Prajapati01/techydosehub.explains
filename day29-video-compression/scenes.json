@@ -1,0 +1,111 @@
+[
+ {
+  "id": 1,
+  "visual": "hook",
+  "zoom": "in",
+  "emphasis": [
+   "badi",
+   "chhote"
+  ],
+  "text": "Itni badi file, itne chhote dabbe mein?",
+  "tts": "इतनी बड़ी file, इतने छोटे डब्बे में?"
+ },
+ {
+  "id": 2,
+  "visual": "question",
+  "zoom": "out",
+  "emphasis": [
+   "kata"
+  ],
+  "text": "1 GB sikud ke 50 MB... kya kata?",
+  "tts": "1 GB सिकुड़ के 50 MB... क्या कटा?"
+ },
+ {
+  "id": 3,
+  "visual": "ident",
+  "zoom": "in",
+  "emphasis": [],
+  "text": "Aaj hai Day 29, hamari series Tech You Can Actually See ka!",
+  "tts": "आज है Day 29, हमारी series Tech You Can Actually See का!"
+ },
+ {
+  "id": 4,
+  "visual": "strip",
+  "zoom": "out",
+  "emphasis": [
+   "photos"
+  ],
+  "text": "Video asal mein hazaaron photos ki line hai.",
+  "tts": "Video असल में हज़ारों photos की line है."
+ },
+ {
+  "id": 5,
+  "visual": "diff",
+  "zoom": "in",
+  "emphasis": [
+   "thoda"
+  ],
+  "text": "Agli photo mein thoda hi badalta hai.",
+  "tts": "अगली photo में थोड़ा ही बदलता है."
+ },
+ {
+  "id": 6,
+  "visual": "keys",
+  "zoom": "out",
+  "emphasis": [
+   "badlaav"
+  ],
+  "text": "Poori photo kabhi kabhi, baaki sirf badlaav.",
+  "tts": "पूरी photo कभी कभी, बाकी सिर्फ़ बदलाव."
+ },
+ {
+  "id": 7,
+  "visual": "blocks",
+  "zoom": "in",
+  "emphasis": [
+   "block"
+  ],
+  "text": "Same block mila? Bas likho, kahan khiska.",
+  "tts": "Same block मिला? बस लिखो, कहाँ खिसका."
+ },
+ {
+  "id": 8,
+  "visual": "lossy",
+  "zoom": "out",
+  "emphasis": [
+   "phenk"
+  ],
+  "text": "Aankh ko na dikhe, woh detail phenk do.",
+  "tts": "आँख को न दिखे, वो detail फेंक दो."
+ },
+ {
+  "id": 9,
+  "visual": "net",
+  "zoom": "in",
+  "emphasis": [
+   "dabbe"
+  ],
+  "text": "Isliye slow net par dabbe dikhte hain.",
+  "tts": "इसलिए slow net पर डब्बे दिखते हैं."
+ },
+ {
+  "id": 10,
+  "visual": "payoff",
+  "zoom": "out",
+  "emphasis": [
+   "chhoti"
+  ],
+  "text": "Key frame, badlaav, thoda kachra bahar. File chhoti!",
+  "tts": "Key frame, बदलाव, थोड़ा कचरा बाहर. File छोटी!"
+ },
+ {
+  "id": 11,
+  "visual": "end",
+  "zoom": "in",
+  "emphasis": [
+   "follow"
+  ],
+  "text": "Kal dekhenge face filters. Follow karna!",
+  "tts": "कल देखेंगे face filters. Follow करना!"
+ }
+]

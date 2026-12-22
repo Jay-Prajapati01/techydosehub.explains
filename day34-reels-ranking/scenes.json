@@ -1,0 +1,114 @@
+[
+ {
+  "id": 1,
+  "visual": "hook",
+  "zoom": "in",
+  "emphasis": [
+   "shart",
+   "rok"
+  ],
+  "text": "Shart lagao, agli reel aapko rok legi!",
+  "tts": "शर्त लगाओ, अगली reel आपको रोक लेगी!"
+ },
+ {
+  "id": 2,
+  "visual": "question",
+  "zoom": "out",
+  "emphasis": [
+   "yahi"
+  ],
+  "text": "Crore videos mein se yahi kyun chuni?",
+  "tts": "करोड़ videos में से यही क्यों चुनी?"
+ },
+ {
+  "id": 3,
+  "visual": "ident",
+  "zoom": "in",
+  "emphasis": [],
+  "text": "Aaj hai Day 34, hamari series Tech You Can Actually See ka!",
+  "tts": "आज है Day 34, हमारी series Tech You Can Actually See का!"
+ },
+ {
+  "id": 4,
+  "visual": "watch",
+  "zoom": "out",
+  "emphasis": [
+   "der"
+  ],
+  "text": "App dekhta hai, aapne kitni der dekha.",
+  "tts": "App देखता है, आपने कितनी देर देखा."
+ },
+ {
+  "id": 5,
+  "visual": "replay",
+  "zoom": "in",
+  "emphasis": [
+   "dobara",
+   "strong"
+  ],
+  "text": "Dobara chalaya? Strong signal!",
+  "tts": "दोबारा चलाया? Strong signal!"
+ },
+ {
+  "id": 6,
+  "visual": "skip",
+  "zoom": "out",
+  "emphasis": [
+   "skip"
+  ],
+  "text": "Turant skip? Matlab, kam pasand.",
+  "tts": "तुरंत skip? मतलब, कम पसंद."
+ },
+ {
+  "id": 7,
+  "visual": "likes",
+  "zoom": "in",
+  "emphasis": [
+   "like",
+   "share"
+  ],
+  "text": "Like aur share bhi gine jaate hain.",
+  "tts": "Like और share भी गिने जाते हैं."
+ },
+ {
+  "id": 8,
+  "visual": "rank",
+  "zoom": "out",
+  "emphasis": [
+   "score"
+  ],
+  "text": "Phir har agli video ko score milta hai.",
+  "tts": "फिर हर अगली video को score मिलता है."
+ },
+ {
+  "id": 9,
+  "visual": "secret",
+  "zoom": "in",
+  "emphasis": [
+   "public"
+  ],
+  "text": "Poora formula public nahi, yeh mota idea hai.",
+  "tts": "पूरा formula public नहीं, यह मोटा idea है."
+ },
+ {
+  "id": 10,
+  "visual": "payoff",
+  "zoom": "out",
+  "emphasis": [
+   "vote"
+  ],
+  "text": "Toh aapka dekhna hi aapka vote hai!",
+  "tts": "तो आपका देखना ही आपका vote है!"
+ },
+ {
+  "id": 11,
+  "visual": "end",
+  "zoom": "in",
+  "emphasis": [
+   "robot",
+   "follow"
+  ],
+  "text": "Kal: 'I am not a robot' check. Follow karo!",
+  "tts": "कल: 'I am not a robot' check. Follow करो!"
+ }
+]

@@ -1,0 +1,114 @@
+[
+ {
+  "id": 1,
+  "visual": "hook",
+  "zoom": "in",
+  "emphasis": [
+   "bhaago",
+   "peecha"
+  ],
+  "text": "Bhaago! Joote aapka peecha kar rahe hain!",
+  "tts": "भागो! जूते आपका पीछा कर रहे हैं!"
+ },
+ {
+  "id": 2,
+  "visual": "question",
+  "zoom": "out",
+  "emphasis": [
+   "kaise"
+  ],
+  "text": "Ek baar dekhe, phir har app mein kaise?",
+  "tts": "एक बार देखे, फिर हर app में कैसे?"
+ },
+ {
+  "id": 3,
+  "visual": "ident",
+  "zoom": "in",
+  "emphasis": [],
+  "text": "Aaj hai Day 33, hamari series Tech You Can Actually See ka!",
+  "tts": "आज है Day 33, हमारी series Tech You Can Actually See का!"
+ },
+ {
+  "id": 4,
+  "visual": "ids",
+  "zoom": "out",
+  "emphasis": [
+   "cookies",
+   "id"
+  ],
+  "text": "Websites cookies rakhti hain, apps ek ad ID.",
+  "tts": "Websites cookies रखती हैं, apps एक ad ID."
+ },
+ {
+  "id": 5,
+  "visual": "profile",
+  "zoom": "in",
+  "emphasis": [
+   "andaaza"
+  ],
+  "text": "Isse aapki pasand ka andaaza banta hai.",
+  "tts": "इससे आपकी पसंद का अंदाज़ा बनता है."
+ },
+ {
+  "id": 6,
+  "visual": "auction",
+  "zoom": "out",
+  "emphasis": [
+   "neelami"
+  ],
+  "text": "Page khulte hi, ad ki neelami!",
+  "tts": "Page खुलते ही, ad की नीलामी!"
+ },
+ {
+  "id": 7,
+  "visual": "scrub",
+  "zoom": "in",
+  "emphasis": [
+   "milliseconds"
+  ],
+  "text": "Milliseconds mein aksar sabse badi boli jeetti hai.",
+  "tts": "Milliseconds में अक्सर सबसे बड़ी बोली जीतती है."
+ },
+ {
+  "id": 8,
+  "visual": "follow",
+  "zoom": "out",
+  "emphasis": [
+   "joota"
+  ],
+  "text": "Aur wahi joota phir saamne!",
+  "tts": "और वही जूता फिर सामने!"
+ },
+ {
+  "id": 9,
+  "visual": "reset",
+  "zoom": "in",
+  "emphasis": [
+   "reset",
+   "delete"
+  ],
+  "text": "Rokna hai? Ad ID reset ya delete karo.",
+  "tts": "रोकना है? Ad ID reset या delete करो."
+ },
+ {
+  "id": 10,
+  "visual": "payoff",
+  "zoom": "out",
+  "emphasis": [
+   "kam"
+  ],
+  "text": "Tracking limit karo. Ads aayenge, par kam peecha.",
+  "tts": "Tracking limit करो. Ads आएंगे, पर कम पीछा."
+ },
+ {
+  "id": 11,
+  "visual": "end",
+  "zoom": "in",
+  "emphasis": [
+   "reels",
+   "follow"
+  ],
+  "text": "Kal: Reels aapki pasand kaise jaanta hai? Follow!",
+  "tts": "कल: Reels आपकी पसंद कैसे जानता है? Follow!"
+ }
+]

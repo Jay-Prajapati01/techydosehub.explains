@@ -1,0 +1,114 @@
+[
+ {
+  "id": 1,
+  "visual": "hook",
+  "zoom": "in",
+  "emphasis": [
+   "dhundhla",
+   "saaf"
+  ],
+  "text": "Pehle dhundhla, phir ekdum saaf. Video wahi hai!",
+  "tts": "पहले धुंधला, फिर एकदम साफ़. Video वही है!"
+ },
+ {
+  "id": 2,
+  "visual": "question",
+  "zoom": "out",
+  "emphasis": [
+   "kaun"
+  ],
+  "text": "Beech mein picture badalne wala kaun tha?",
+  "tts": "बीच में picture बदलने वाला कौन था?"
+ },
+ {
+  "id": 3,
+  "visual": "ident",
+  "zoom": "in",
+  "emphasis": [],
+  "text": "Aaj hai Day 31, hamari series Tech You Can Actually See ka!",
+  "tts": "आज है Day 31, हमारी series Tech You Can Actually See का!"
+ },
+ {
+  "id": 4,
+  "visual": "cut",
+  "zoom": "out",
+  "emphasis": [
+   "tukdon"
+  ],
+  "text": "Video ek lambi file nahi, chhote tukdon mein kata hai.",
+  "tts": "Video एक लंबी file नहीं, छोटे टुकड़ों में कटा है."
+ },
+ {
+  "id": 5,
+  "visual": "shelf",
+  "zoom": "in",
+  "emphasis": [
+   "quality"
+  ],
+  "text": "Har tukda kai quality mein pehle se tayaar.",
+  "tts": "हर टुकड़ा कई quality में पहले से तैयार."
+ },
+ {
+  "id": 6,
+  "visual": "speed",
+  "zoom": "out",
+  "emphasis": [
+   "speed"
+  ],
+  "text": "Player har waqt aapki internet speed naapta hai.",
+  "tts": "Player हर वक़्त आपकी internet speed नापता है."
+ },
+ {
+  "id": 7,
+  "visual": "pick",
+  "zoom": "in",
+  "emphasis": [
+   "tez",
+   "dheema"
+  ],
+  "text": "Net tez? Bhaari tukda. Net dheema? Halka tukda.",
+  "tts": "Net तेज़? भारी टुकड़ा. Net धीमा? हल्का टुकड़ा."
+ },
+ {
+  "id": 8,
+  "visual": "buffer",
+  "zoom": "out",
+  "emphasis": [
+   "jama"
+  ],
+  "text": "Aage ke tukde pehle hi jama hote rehte hain.",
+  "tts": "आगे के टुकड़े पहले ही जमा होते रहते हैं."
+ },
+ {
+  "id": 9,
+  "visual": "why",
+  "zoom": "in",
+  "emphasis": [
+   "dhundhla"
+  ],
+  "text": "Isliye video rukta kam hai, bas dhundhla hota hai.",
+  "tts": "इसलिए video रुकता कम है, बस धुंधला होता है."
+ },
+ {
+  "id": 10,
+  "visual": "payoff",
+  "zoom": "out",
+  "emphasis": [
+   "adaptive",
+   "streaming"
+  ],
+  "text": "Tukde, kai quality, smart chunaav. Yahi adaptive streaming!",
+  "tts": "टुकड़े, कई quality, smart चुनाव. यही adaptive streaming!"
+ },
+ {
+  "id": 11,
+  "visual": "end",
+  "zoom": "in",
+  "emphasis": [
+   "incognito",
+   "follow"
+  ],
+  "text": "Kal dekhenge, incognito mode sach mein kya chhupata hai. Follow karna!",
+  "tts": "कल देखेंगे, incognito mode सच में क्या छुपाता है. Follow करना!"
+ }
+]
