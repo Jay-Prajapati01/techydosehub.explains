@@ -211,5 +211,5 @@ Parallel work: several agents can build different days at the same time (each in
 - Final mp4 per day, ready to upload, saved in that day's own folder.
 - Each new video should look better than the last.
 
-## Pending voice (as of 2026-12-22)
-ElevenLabs quota ran out. Day 14 is finished. Days 11, 12, 13, 15 have visuals and a `_PREVIEW_no_voice.mp4` only. Missing audio: Day 11 all scenes; Day 12 scenes 1, 6, 11, 12; Day 13 scenes 8-11; Day 15 all scenes. When credits are back, in each folder run `python voice.py`, then `python render.py`, confirm total < 60s, check frames, delete preview/sfx/video_only, copy to `final outputs`.
+## Status (2026-12-22)
+Days 1 to 15 are finished with the Liam voice and collected in `final outputs`. Next: Day 16 (how an OTP knows it is you). `_template/voice_free.py` is an unused no-key fallback voice (edge-tts); it does not match Liam.

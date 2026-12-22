@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/videos_ready-11-28aa64?style=for-the-badge" alt="11 videos ready">
+  <img src="https://img.shields.io/badge/videos_ready-15-28aa64?style=for-the-badge" alt="15 videos ready">
   <img src="https://img.shields.io/badge/planned-60_days-2f7de1?style=for-the-badge" alt="60 days planned">
   <img src="https://img.shields.io/badge/format-9%3A16_Reels%2FShorts-e8453c?style=for-the-badge" alt="9:16">
   <img src="https://img.shields.io/badge/language-Hinglish-ffe45c?style=for-the-badge" alt="Hinglish">
@@ -31,11 +31,11 @@
 | 8 | ⌨️ Autocorrect | Live typing and probability bars | [▶ watch](final%20outputs/day08_autocorrect.mp4) |
 | 9 | 🎵 Shazam | Spectrogram constellation | [▶ watch](final%20outputs/day09_shazam.mp4) |
 | 10 | 🚦 Traffic signal | Top-down junction with road sensors | [▶ watch](final%20outputs/day10_traffic_signal.mp4) |
-| 11 | 💳 Tap-to-pay | X-ray peel to the antenna coil | 🔇 needs voice |
-| 12 | 🔳 Torn QR code | Blocks rebuild tile by tile | 🔇 needs voice |
-| 13 | 🔊 UPI soundbox | Relay-race timeline | 🔇 needs voice |
+| 11 | 💳 Tap-to-pay | X-ray peel to the antenna coil | [▶ watch](final%20outputs/day11_tap_to_pay.mp4) |
+| 12 | 🔳 Torn QR code | Blocks rebuild tile by tile | [▶ watch](final%20outputs/day12_torn_qr.mp4) |
+| 13 | 🔊 UPI soundbox | Relay-race timeline | [▶ watch](final%20outputs/day13_upi_soundbox.mp4) |
 | 14 | 🚗 FASTag | Slow-motion time scrubber | [▶ watch](final%20outputs/day14_fastag.mp4) |
-| 15 | 🏧 ATM note counting | Cutaway rollers and sensors | 🔇 needs voice |
+| 15 | 🏧 ATM note counting | Cutaway rollers and sensors | [▶ watch](final%20outputs/day15_atm_notes.mp4) |
 
 The full 60-day plan is in [`series_topics.html`](series_topics.html). Download it and open it in a browser to search and filter.
 

@@ -1,0 +1,62 @@
+[
+ {
+  "word": "Machine",
+  "start": 0.0,
+  "end": 0.372
+ },
+ {
+  "word": "\u0915\u093e",
+  "start": 0.406,
+  "end": 0.488
+ },
+ {
+  "word": "magnetic",
+  "start": 0.557,
+  "end": 0.929
+ },
+ {
+  "word": "field",
+  "start": 0.987,
+  "end": 1.173
+ },
+ {
+  "word": "coil",
+  "start": 1.219,
+  "end": 1.393
+ },
+ {
+  "word": "\u092e\u0947\u0902",
+  "start": 1.451,
+  "end": 1.533
+ },
+ {
+  "word": "current",
+  "start": 1.567,
+  "end": 1.823
+ },
+ {
+  "word": "\u092c\u0928\u093e\u0924\u093e",
+  "start": 1.881,
+  "end": 2.194
+ },
+ {
+  "word": "\u0939\u0948.",
+  "start": 2.252,
+  "end": 2.426
+ },
+ {
+  "word": "Chip",
+  "start": 2.752,
+  "end": 2.984
+ },
+ {
+  "word": "\u091c\u093e\u0917",
+  "start": 3.053,
+  "end": 3.297
+ },
+ {
+  "word": "\u0917\u0908!",
+  "start": 3.332,
+  "end": 3.855
+ }
+]
