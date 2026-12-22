@@ -1,0 +1,113 @@
+[
+ {
+  "id": 1,
+  "visual": "hook",
+  "zoom": "in",
+  "emphasis": [
+   "kaali",
+   "photo"
+  ],
+  "text": "Screen kaali hai? Ruko, photo abhi nikal rahi hai!",
+  "tts": "Screen काली है? रुको, photo अभी निकल रही है!"
+ },
+ {
+  "id": 2,
+  "visual": "question",
+  "zoom": "out",
+  "emphasis": [
+   "andhere"
+  ],
+  "text": "Aankh haar gayi, phone ne andhere mein kaise dekha?",
+  "tts": "आँख हार गई, phone ने अंधेरे में कैसे देखा?"
+ },
+ {
+  "id": 3,
+  "visual": "ident",
+  "zoom": "in",
+  "emphasis": [],
+  "text": "Aaj hai Day 27, hamari series Tech You Can Actually See ka!",
+  "tts": "आज है Day 27, हमारी series Tech You Can Actually See का!"
+ },
+ {
+  "id": 4,
+  "visual": "noise",
+  "zoom": "out",
+  "emphasis": [
+   "roshni",
+   "daane"
+  ],
+  "text": "Andhere mein roshni kam, toh photo mein daane aate hain.",
+  "tts": "अंधेरे में रोशनी कम, तो photo में दाने आते हैं."
+ },
+ {
+  "id": 5,
+  "visual": "burst",
+  "zoom": "in",
+  "emphasis": [
+   "kai"
+  ],
+  "text": "Isliye phone ek nahi, kai photos leta hai.",
+  "tts": "इसलिए phone एक नहीं, कई photos लेता है."
+ },
+ {
+  "id": 6,
+  "visual": "align",
+  "zoom": "out",
+  "emphasis": [
+   "hilta"
+  ],
+  "text": "Haath hilta hai, toh pehle sabko seedha milata hai.",
+  "tts": "हाथ हिलता है, तो पहले सबको सीधा मिलाता है."
+ },
+ {
+  "id": 7,
+  "visual": "stack",
+  "zoom": "in",
+  "emphasis": [
+   "average"
+  ],
+  "text": "Phir average! Daane katte hain, asli tasveer bachti hai.",
+  "tts": "फिर average! दाने कटते हैं, असली तस्वीर बचती है."
+ },
+ {
+  "id": 8,
+  "visual": "bright",
+  "zoom": "out",
+  "emphasis": [
+   "brightness"
+  ],
+  "text": "Ab brightness badhao, aur chhupe rang dikh jaate hain.",
+  "tts": "अब brightness बढ़ाओ, और छुपे रंग दिख जाते हैं."
+ },
+ {
+  "id": 9,
+  "visual": "hold",
+  "zoom": "in",
+  "emphasis": [
+   "sthir"
+  ],
+  "text": "Isliye phone sthir pakdo, warna photo dhundhli hogi.",
+  "tts": "इसलिए phone स्थिर पकड़ो, वरना photo धुंधली होगी."
+ },
+ {
+  "id": 10,
+  "visual": "payoff",
+  "zoom": "out",
+  "emphasis": [
+   "andhera"
+  ],
+  "text": "Kai photos, seedha milao, average karo. Andhera haar gaya!",
+  "tts": "कई photos, सीधा मिलाओ, average करो. अंधेरा हार गया!"
+ },
+ {
+  "id": 11,
+  "visual": "end",
+  "zoom": "in",
+  "emphasis": [
+   "background",
+   "follow"
+  ],
+  "text": "Kal dekhenge, video call background kaise badalti hai. Follow zaroor karna!",
+  "tts": "कल देखेंगे, video call background कैसे बदलती है. Follow ज़रूर करना!"
+ }
+]

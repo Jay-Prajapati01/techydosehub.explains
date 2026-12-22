@@ -1,0 +1,112 @@
+[
+ {
+  "id": 1,
+  "visual": "hook",
+  "zoom": "in",
+  "emphasis": [
+   "crime",
+   "gayab"
+  ],
+  "text": "Crime scene! Aapne photo delete ki, par woh gayab nahi hui!",
+  "tts": "Crime scene! आपने photo delete की, पर वो गायब नहीं हुई!"
+ },
+ {
+  "id": 2,
+  "visual": "question",
+  "zoom": "out",
+  "emphasis": [
+   "saboot"
+  ],
+  "text": "Toh asli sawaal: yeh saboot chhupa kahan hai?",
+  "tts": "तो असली सवाल: यह सबूत छुपा कहाँ है?"
+ },
+ {
+  "id": 3,
+  "visual": "ident",
+  "zoom": "in",
+  "emphasis": [],
+  "text": "Aaj hai Day 24, hamari series Tech You Can Actually See ka!",
+  "tts": "आज है Day 24, हमारी series Tech You Can Actually See का!"
+ },
+ {
+  "id": 4,
+  "visual": "bin",
+  "zoom": "out",
+  "emphasis": [
+   "bin"
+  ],
+  "text": "Pehle woh Recently Deleted bin mein kuch din rukti hai.",
+  "tts": "पहले वो Recently Deleted bin में कुछ दिन रुकती है."
+ },
+ {
+  "id": 5,
+  "visual": "free",
+  "zoom": "in",
+  "emphasis": [
+   "free"
+  ],
+  "text": "Bin se bhi hati? Toh jagah bas free mark hoti hai.",
+  "tts": "Bin से भी हटी? तो जगह बस free mark होती है."
+ },
+ {
+  "id": 6,
+  "visual": "overwrite",
+  "zoom": "out",
+  "emphasis": [
+   "overwrite"
+  ],
+  "text": "Naya data likhne tak, purana data reh sakta hai.",
+  "tts": "नया data लिखने तक, पुराना data रह सकता है."
+ },
+ {
+  "id": 7,
+  "visual": "lock",
+  "zoom": "in",
+  "emphasis": [
+   "encryption"
+  ],
+  "text": "Par naye phones mein encryption aur cleanup se wapsi aksar namumkin.",
+  "tts": "पर नए phones में encryption और cleanup से वापसी अक्सर नामुमकिन."
+ },
+ {
+  "id": 8,
+  "visual": "cloud",
+  "zoom": "out",
+  "emphasis": [
+   "cloud"
+  ],
+  "text": "Cloud mein copy alag se bach sakti hai.",
+  "tts": "Cloud में copy अलग से बच सकती है."
+ },
+ {
+  "id": 9,
+  "visual": "sell",
+  "zoom": "in",
+  "emphasis": [
+   "reset"
+  ],
+  "text": "Phone bechna hai? Pehle encryption check, phir factory reset karo.",
+  "tts": "Phone बेचना है? पहले encryption check, फिर factory reset करो."
+ },
+ {
+  "id": 10,
+  "visual": "payoff",
+  "zoom": "out",
+  "emphasis": [
+   "gayab"
+  ],
+  "text": "Bin, phir free jagah, phir overwrite. Tab asli gayab!",
+  "tts": "Bin, फिर free जगह, फिर overwrite. तब असली गायब!"
+ },
+ {
+  "id": 11,
+  "visual": "end",
+  "zoom": "in",
+  "emphasis": [
+   "airplane",
+   "follow"
+  ],
+  "text": "Kal dekhenge, airplane mode kya band karta hai. Follow karna mat bhoolna!",
+  "tts": "कल देखेंगे, airplane mode क्या बंद करता है. Follow करना मत भूलना!"
+ }
+]

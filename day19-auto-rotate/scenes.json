@@ -1,0 +1,115 @@
+[
+ {
+  "id": 1,
+  "visual": "hook",
+  "zoom": "in",
+  "emphasis": [
+   "ruko",
+   "ghoom"
+  ],
+  "text": "Ruko! Phone ghumaya, aur poori duniya ghoom gayi!",
+  "tts": "रुको! Phone घुमाया, और पूरी दुनिया घूम गई!"
+ },
+ {
+  "id": 2,
+  "visual": "question",
+  "zoom": "out",
+  "emphasis": [
+   "neeche"
+  ],
+  "text": "Par screen ko kaise pata, neeche kidhar hai?",
+  "tts": "पर screen को कैसे पता, नीचे किधर है?"
+ },
+ {
+  "id": 3,
+  "visual": "ident",
+  "zoom": "in",
+  "emphasis": [],
+  "text": "Aaj hai Day 19, hamari series Tech You Can Actually See ka!",
+  "tts": "आज है Day 19, हमारी series Tech You Can Actually See का!"
+ },
+ {
+  "id": 4,
+  "visual": "chip",
+  "zoom": "out",
+  "emphasis": [
+   "accelerometer"
+  ],
+  "text": "Phone ke andar ek nanha chip hai: accelerometer.",
+  "tts": "Phone के अंदर एक नन्हा chip है: accelerometer."
+ },
+ {
+  "id": 5,
+  "visual": "spring",
+  "zoom": "in",
+  "emphasis": [
+   "gravity"
+  ],
+  "text": "Usme spring pe latka wazan, gravity se neeche khinchta hai.",
+  "tts": "उसमें spring पे लटका वज़न, gravity से नीचे खिंचता है."
+ },
+ {
+  "id": 6,
+  "visual": "axes",
+  "zoom": "out",
+  "emphasis": [
+   "x",
+   "y"
+  ],
+  "text": "Chip bas do number padhta hai: X aur Y.",
+  "tts": "Chip बस दो number पढ़ता है: X और Y."
+ },
+ {
+  "id": 7,
+  "visual": "portrait",
+  "zoom": "in",
+  "emphasis": [
+   "seedha",
+   "bada"
+  ],
+  "text": "Phone seedha? Y bada. Toh screen khadi rehti hai.",
+  "tts": "Phone सीधा? Y बड़ा. तो screen खड़ी रहती है."
+ },
+ {
+  "id": 8,
+  "visual": "landscape",
+  "zoom": "out",
+  "emphasis": [
+   "ghoom"
+  ],
+  "text": "Phone aada kiya? X bada. Screen bhi ghoom jaati hai!",
+  "tts": "Phone आड़ा किया? X बड़ा. Screen भी घूम जाती है!"
+ },
+ {
+  "id": 9,
+  "visual": "flat",
+  "zoom": "in",
+  "emphasis": [
+   "zero",
+   "confuse"
+  ],
+  "text": "Table pe leta do? X, Y lagbhag zero. Phone confuse!",
+  "tts": "Table पे लेटा दो? X, Y लगभग zero. Phone confuse!"
+ },
+ {
+  "id": 10,
+  "visual": "payoff",
+  "zoom": "out",
+  "emphasis": [
+   "gravity"
+  ],
+  "text": "Gravity, phir X aur Y, aur sahi screen!",
+  "tts": "Gravity, फिर X और Y, और सही screen!"
+ },
+ {
+  "id": 11,
+  "visual": "end",
+  "zoom": "in",
+  "emphasis": [
+   "north",
+   "follow"
+  ],
+  "text": "Kal dekhenge, phone compass north kaise dhoondhta hai. Follow karna mat bhoolna!",
+  "tts": "कल देखेंगे, phone compass north कैसे ढूंढता है. Follow करना मत भूलना!"
+ }
+]

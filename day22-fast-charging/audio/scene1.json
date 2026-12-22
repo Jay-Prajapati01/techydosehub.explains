@@ -1,0 +1,52 @@
+[
+ {
+  "word": "\u092a\u093e\u0901\u091a",
+  "start": 0.0,
+  "end": 0.255
+ },
+ {
+  "word": "minute",
+  "start": 0.325,
+  "end": 0.511
+ },
+ {
+  "word": "\u092c\u091a\u0947!",
+  "start": 0.534,
+  "end": 0.929
+ },
+ {
+  "word": "Phone",
+  "start": 1.103,
+  "end": 1.405
+ },
+ {
+  "word": "\u090f\u0915",
+  "start": 1.474,
+  "end": 1.614
+ },
+ {
+  "word": "percent",
+  "start": 1.672,
+  "end": 1.997
+ },
+ {
+  "word": "\u092a\u0947.",
+  "start": 2.043,
+  "end": 2.276
+ },
+ {
+  "word": "Ready,",
+  "start": 2.554,
+  "end": 2.914
+ },
+ {
+  "word": "set,",
+  "start": 2.995,
+  "end": 3.344
+ },
+ {
+  "word": "charge!",
+  "start": 3.437,
+  "end": 4.133
+ }
+]

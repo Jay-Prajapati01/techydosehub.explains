@@ -1,0 +1,117 @@
+[
+ {
+  "id": 1,
+  "visual": "hook",
+  "zoom": "in",
+  "emphasis": [
+   "kho",
+   "north"
+  ],
+  "text": "Ghane jungle mein kho gaye, internet zero. North kidhar?",
+  "tts": "घने जंगल में खो गए, internet zero. North किधर?"
+ },
+ {
+  "id": 2,
+  "visual": "question",
+  "zoom": "out",
+  "emphasis": [
+   "sui",
+   "disha"
+  ],
+  "text": "Phone mein koi sui nahi, phir disha kaise pakadta hai?",
+  "tts": "फ़ोन में कोई सुई नहीं, फिर दिशा कैसे पकड़ता है?"
+ },
+ {
+  "id": 3,
+  "visual": "ident",
+  "zoom": "in",
+  "emphasis": [],
+  "text": "Aaj hai Day 20, hamari series Tech You Can Actually See ka!",
+  "tts": "आज है Day 20, हमारी series Tech You Can Actually See का!"
+ },
+ {
+  "id": 4,
+  "visual": "sensor",
+  "zoom": "out",
+  "emphasis": [
+   "magnetometer"
+  ],
+  "text": "Andar magnetometer naam ka sensor magnetic field naapta hai.",
+  "tts": "अंदर magnetometer नाम का sensor magnetic field नापता है."
+ },
+ {
+  "id": 5,
+  "visual": "earth",
+  "zoom": "in",
+  "emphasis": [
+   "dharti",
+   "magnet"
+  ],
+  "text": "Aur dharti khud ek halke, bade magnet jaisi hai.",
+  "tts": "और धरती खुद एक हल्के, बड़े magnet जैसी है."
+ },
+ {
+  "id": 6,
+  "visual": "truenorth",
+  "zoom": "out",
+  "emphasis": [
+   "alag"
+  ],
+  "text": "Par magnetic north, asli north se thoda alag hai.",
+  "tts": "पर magnetic north, असली north से थोड़ा अलग है."
+ },
+ {
+  "id": 7,
+  "visual": "magnet",
+  "zoom": "in",
+  "emphasis": [
+   "magnet",
+   "bhatak"
+  ],
+  "text": "Paas mein magnet ya loha ho, toh reading bhatak jaati!",
+  "tts": "पास में magnet या लोहा हो, तो reading भटक जाती!"
+ },
+ {
+  "id": 8,
+  "visual": "eight",
+  "zoom": "out",
+  "emphasis": [
+   "aath",
+   "calibrate"
+  ],
+  "text": "Tab phone se hawa mein aath banao, calibrate ho jayega.",
+  "tts": "तब phone से हवा में आठ बनाओ, calibrate हो जाएगा."
+ },
+ {
+  "id": 9,
+  "visual": "why",
+  "zoom": "in",
+  "emphasis": [
+   "bina",
+   "internet"
+  ],
+  "text": "Fayda? Compass bina internet ke bhi chalta hai.",
+  "tts": "फ़ायदा? Compass बिना internet के भी चलता है."
+ },
+ {
+  "id": 10,
+  "visual": "payoff",
+  "zoom": "out",
+  "emphasis": [
+   "north"
+  ],
+  "text": "Dharti ka field, sensor, aur hisaab. Mil gaya north!",
+  "tts": "धरती का field, sensor, और हिसाब. मिल गया north!"
+ },
+ {
+  "id": 11,
+  "visual": "end",
+  "zoom": "in",
+  "emphasis": [
+   "battery",
+   "follow"
+  ],
+  "text": "Kal dekhenge, battery percentage kaise pata chalta hai. Follow karna mat bhoolna!",
+  "tts": "कल देखेंगे, battery percentage कैसे पता चलता है. Follow करना मत भूलना!"
+ }
+]

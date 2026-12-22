@@ -1,0 +1,112 @@
+[
+ {
+  "id": 1,
+  "visual": "hook",
+  "zoom": "in",
+  "emphasis": [
+   "sach",
+   "jhooth"
+  ],
+  "text": "Sach ya jhooth? Airplane mode: Wi-Fi band! Bluetooth band! GPS band!",
+  "tts": "सच या झूठ? Airplane mode: Wi-Fi बंद! Bluetooth बंद! GPS बंद!"
+ },
+ {
+  "id": 2,
+  "visual": "question",
+  "zoom": "out",
+  "emphasis": [
+   "switch"
+  ],
+  "text": "Toh woh chhota plane asal mein kiska switch girata hai?",
+  "tts": "तो वो छोटा plane असल में किसका switch गिराता है?"
+ },
+ {
+  "id": 3,
+  "visual": "ident",
+  "zoom": "in",
+  "emphasis": [],
+  "text": "Aaj hai Day 25, hamari series Tech You Can Actually See ka!",
+  "tts": "आज है Day 25, हमारी series Tech You Can Actually See का!"
+ },
+ {
+  "id": 4,
+  "visual": "cell",
+  "zoom": "out",
+  "emphasis": [
+   "cellular"
+  ],
+  "text": "Sabse pehle cellular band. Yaani call, SMS, mobile data band.",
+  "tts": "सबसे पहले cellular बंद. यानी call, SMS, mobile data बंद."
+ },
+ {
+  "id": 5,
+  "visual": "radios",
+  "zoom": "in",
+  "emphasis": [
+   "band"
+  ],
+  "text": "Wi-Fi aur Bluetooth bhi aam taur par band ho jaate hain.",
+  "tts": "Wi-Fi और Bluetooth भी आम तौर पर बंद हो जाते हैं."
+ },
+ {
+  "id": 6,
+  "visual": "again",
+  "zoom": "out",
+  "emphasis": [
+   "dobara"
+  ],
+  "text": "Par aap dono ko dobara on kar sakte ho.",
+  "tts": "पर आप दोनों को दोबारा on कर सकते हो."
+ },
+ {
+  "id": 7,
+  "visual": "gps",
+  "zoom": "in",
+  "emphasis": [
+   "gps"
+  ],
+  "text": "GPS aksar chalta rehta hai, woh bas satellite ko sunta hai.",
+  "tts": "GPS अक्सर चलता रहता है, वो बस satellite को सुनता है."
+ },
+ {
+  "id": 8,
+  "visual": "varies",
+  "zoom": "out",
+  "emphasis": [
+   "alag"
+  ],
+  "text": "Dhyan rahe, har phone ka behaviour thoda alag hota hai.",
+  "tts": "ध्यान रहे, हर phone का behaviour थोड़ा अलग होता है."
+ },
+ {
+  "id": 9,
+  "visual": "flight",
+  "zoom": "in",
+  "emphasis": [
+   "crew"
+  ],
+  "text": "Flight mein hamesha crew ki baat maano, woh zaroori hai.",
+  "tts": "Flight में हमेशा crew की बात मानो, वो ज़रूरी है."
+ },
+ {
+  "id": 10,
+  "visual": "payoff",
+  "zoom": "out",
+  "emphasis": [
+   "marzi"
+  ],
+  "text": "Jawab: cellular band, Wi-Fi aapki marzi, GPS aksar chalu.",
+  "tts": "जवाब: cellular बंद, Wi-Fi आपकी मर्ज़ी, GPS अक्सर चालू."
+ },
+ {
+  "id": 11,
+  "visual": "end",
+  "zoom": "in",
+  "emphasis": [
+   "portrait",
+   "follow"
+  ],
+  "text": "Kal dekhenge, portrait mode background blur kaise karta hai. Follow karna mat bhoolna!",
+  "tts": "कल देखेंगे, portrait mode background blur कैसे करता है. Follow करना मत भूलना!"
+ }
+]

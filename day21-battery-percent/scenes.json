@@ -1,0 +1,115 @@
+[
+ {
+  "id": 1,
+  "visual": "hook",
+  "zoom": "in",
+  "emphasis": [
+   "myth",
+   "andaaza"
+  ],
+  "text": "Myth: 40 percent matlab pakka 40. Sach? Yeh andaaza hai!",
+  "tts": "Myth: 40 percent मतलब पक्का 40. सच? ये अंदाज़ा है!"
+ },
+ {
+  "id": 2,
+  "visual": "question",
+  "zoom": "out",
+  "emphasis": [
+   "andar",
+   "number"
+  ],
+  "text": "Battery ke andar jhaank nahi sakte, toh number aaya kahan se?",
+  "tts": "बैटरी के अंदर झाँक नहीं सकते, तो number आया कहाँ से?"
+ },
+ {
+  "id": 3,
+  "visual": "ident",
+  "zoom": "in",
+  "emphasis": [],
+  "text": "Aaj hai Day 21, hamari series Tech You Can Actually See ka!",
+  "tts": "आज है Day 21, हमारी series Tech You Can Actually See का!"
+ },
+ {
+  "id": 4,
+  "visual": "volt",
+  "zoom": "out",
+  "emphasis": [
+   "voltage"
+  ],
+  "text": "Pehla clue voltage: battery khaali hoti, toh voltage girta.",
+  "tts": "पहला clue voltage: battery खाली होती, तो voltage गिरता."
+ },
+ {
+  "id": 5,
+  "visual": "flat",
+  "zoom": "in",
+  "emphasis": [
+   "kam"
+  ],
+  "text": "Par beech mein voltage bahut kam badalta hai.",
+  "tts": "पर बीच में voltage बहुत कम बदलता है."
+ },
+ {
+  "id": 6,
+  "visual": "count",
+  "zoom": "out",
+  "emphasis": [
+   "chip",
+   "ginti"
+  ],
+  "text": "Isliye chip andar-bahar jaate current ki ginti bhi rakhti hai.",
+  "tts": "इसलिए chip अंदर-बाहर जाते current की गिनती भी रखती है."
+ },
+ {
+  "id": 7,
+  "visual": "age",
+  "zoom": "in",
+  "emphasis": [
+   "boodhi",
+   "chhota"
+  ],
+  "text": "Battery boodhi hui, toh tank chhota, par dikhega 100.",
+  "tts": "बैटरी बूढ़ी हुई, तो tank छोटा, पर दिखेगा 100."
+ },
+ {
+  "id": 8,
+  "visual": "cold",
+  "zoom": "out",
+  "emphasis": [
+   "thand"
+  ],
+  "text": "Aur thand mein number achanak tezi se gir sakta hai.",
+  "tts": "और ठंड में number अचानक तेज़ी से गिर सकता है."
+ },
+ {
+  "id": 9,
+  "visual": "jump",
+  "zoom": "in",
+  "emphasis": [
+   "health"
+  ],
+  "text": "Percent baar-baar kood raha hai? Battery health check karo.",
+  "tts": "Percent बार-बार कूद रहा है? Battery health check करो."
+ },
+ {
+  "id": 10,
+  "visual": "payoff",
+  "zoom": "out",
+  "emphasis": [
+   "andaaza"
+  ],
+  "text": "Voltage, current ki ginti, aur sudhaar. Yahi hai andaaza!",
+  "tts": "Voltage, current की गिनती, और सुधार. यही है अंदाज़ा!"
+ },
+ {
+  "id": 11,
+  "visual": "end",
+  "zoom": "in",
+  "emphasis": [
+   "fast",
+   "follow"
+  ],
+  "text": "Kal dekhenge, fast charging itni tez kaise hoti hai. Follow karna mat bhoolna!",
+  "tts": "कल देखेंगे, fast charging इतनी तेज़ कैसे होती है. Follow करना मत भूलना!"
+ }
+]

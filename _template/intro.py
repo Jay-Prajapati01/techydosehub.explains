@@ -66,6 +66,7 @@ def put_text(img, s, cy, size, color, scale=1.0, alpha=1.0, glow=None, letters=N
     if glow:
         g = Image.new("RGBA", (w, h), glow + (0,)); g.paste(Image.new("RGBA", (w, h), glow + (200,)), (0, 0), L.split()[3])
         L = Image.alpha_composite(g.filter(ImageFilter.GaussianBlur(14)), L)
+    scale = min(scale, max(1.0, W * 0.9 / w))  # keep big titles inside the frame
     if scale != 1.0: L = L.resize((max(1, int(w * scale)), max(1, int(h * scale))), Image.LANCZOS)
     if alpha < 1: L.putalpha(L.split()[3].point(lambda v: int(v * alpha)))
     img.paste(L.convert("RGB"), (int(540 - L.width / 2), int(cy - L.height / 2)), L.split()[3])

@@ -1,0 +1,115 @@
+[
+ {
+  "id": 1,
+  "visual": "hook",
+  "zoom": "in",
+  "emphasis": [
+   "slider",
+   "farak"
+  ],
+  "text": "Slider dekho! Dono photo mein farak pakda?",
+  "tts": "Slider देखो! दोनों photo में फ़र्क पकड़ा?"
+ },
+ {
+  "id": 2,
+  "visual": "question",
+  "zoom": "out",
+  "emphasis": [
+   "door"
+  ],
+  "text": "Phone ko kaise pata, peeche kya door hai?",
+  "tts": "Phone को कैसे पता, पीछे क्या दूर है?"
+ },
+ {
+  "id": 3,
+  "visual": "ident",
+  "zoom": "in",
+  "emphasis": [],
+  "text": "Aaj hai Day 26, hamari series Tech You Can Actually See ka!",
+  "tts": "आज है Day 26, हमारी series Tech You Can Actually See का!"
+ },
+ {
+  "id": 4,
+  "visual": "eyes",
+  "zoom": "out",
+  "emphasis": [
+   "do",
+   "aankhon"
+  ],
+  "text": "Kuch phone do camera se, aankhon jaisa dekhte hain.",
+  "tts": "कुछ phone दो camera से, आँखों जैसा देखते हैं."
+ },
+ {
+  "id": 5,
+  "visual": "shift",
+  "zoom": "in",
+  "emphasis": [
+   "paas",
+   "door"
+  ],
+  "text": "Paas ki cheez zyada khisakti hai, door wali kam.",
+  "tts": "पास की चीज़ ज़्यादा खिसकती है, दूर वाली कम."
+ },
+ {
+  "id": 6,
+  "visual": "ai",
+  "zoom": "out",
+  "emphasis": [
+   "ai"
+  ],
+  "text": "Ya phir AI pehchaanta hai, insaan kaunsa hissa hai.",
+  "tts": "या फिर AI पहचानता है, इंसान कौनसा हिस्सा है."
+ },
+ {
+  "id": 7,
+  "visual": "layers",
+  "zoom": "in",
+  "emphasis": [
+   "parton"
+  ],
+  "text": "Ab photo door aur paas ki parton mein banti hai.",
+  "tts": "अब photo दूर और पास की परतों में बँटती है."
+ },
+ {
+  "id": 8,
+  "visual": "blur",
+  "zoom": "out",
+  "emphasis": [
+   "blur"
+  ],
+  "text": "Jo parat jitni door, us par utna blur.",
+  "tts": "जो परत जितनी दूर, उस पर उतना blur."
+ },
+ {
+  "id": 9,
+  "visual": "fail",
+  "zoom": "in",
+  "emphasis": [
+   "baal",
+   "chashme"
+  ],
+  "text": "Par baal aur chashme ke kinare, kabhi galat katte hain!",
+  "tts": "पर बाल और चश्मे के किनारे, कभी गलत कटते हैं!"
+ },
+ {
+  "id": 10,
+  "visual": "payoff",
+  "zoom": "out",
+  "emphasis": [
+   "portrait"
+  ],
+  "text": "Doori samjho, peeche blur karo. Bas, portrait taiyaar!",
+  "tts": "दूरी समझो, पीछे blur करो. बस, portrait तैयार!"
+ },
+ {
+  "id": 11,
+  "visual": "end",
+  "zoom": "in",
+  "emphasis": [
+   "night",
+   "follow"
+  ],
+  "text": "Kal dekhenge, night mode andhere mein kaise dekhta hai. Follow zaroor karna!",
+  "tts": "कल देखेंगे, night mode अंधेरे में कैसे देखता है. Follow ज़रूर करना!"
+ }
+]

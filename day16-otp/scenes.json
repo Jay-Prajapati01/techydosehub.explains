@@ -1,0 +1,115 @@
+[
+ {
+  "id": 1,
+  "visual": "hook",
+  "zoom": "in",
+  "emphasis": [
+   "rahasya",
+   "aap"
+  ],
+  "text": "Ek rahasya! Chhe number daale, aur app maan gayi: yeh aap ho!",
+  "tts": "एक रहस्य! छह number डाले, और app मान गई: ये आप हो!"
+ },
+ {
+  "id": 2,
+  "visual": "question",
+  "zoom": "out",
+  "emphasis": [
+   "suraag",
+   "kaise"
+  ],
+  "text": "Suraag dhoondo: ek chhote code se pehchaan kaise hui?",
+  "tts": "सुराग ढूंढो: एक छोटे code से पहचान कैसे हुई?"
+ },
+ {
+  "id": 3,
+  "visual": "ident",
+  "zoom": "in",
+  "emphasis": [],
+  "text": "Aaj hai Day 16, hamari series Tech You Can Actually See ka!",
+  "tts": "आज है Day 16, हमारी series Tech You Can Actually See का!"
+ },
+ {
+  "id": 4,
+  "visual": "make",
+  "zoom": "out",
+  "emphasis": [
+   "random"
+  ],
+  "text": "Pehla suraag: server ek random code banata hai.",
+  "tts": "पहला सुराग: server एक random code बनाता है."
+ },
+ {
+  "id": 5,
+  "visual": "store",
+  "zoom": "in",
+  "emphasis": [
+   "timer"
+  ],
+  "text": "Use apne paas rakhta hai, saath mein expiry timer.",
+  "tts": "उसे अपने पास रखता है, साथ में expiry timer."
+ },
+ {
+  "id": 6,
+  "visual": "sms",
+  "zoom": "out",
+  "emphasis": [
+   "sms"
+  ],
+  "text": "Phir wahi code SMS se aapke number par.",
+  "tts": "फिर वही code SMS से आपके number पर."
+ },
+ {
+  "id": 7,
+  "visual": "match",
+  "zoom": "in",
+  "emphasis": [
+   "match"
+  ],
+  "text": "Aap type karo, server milaaye. Match? Darwaza khula!",
+  "tts": "आप type करो, server मिलाए. Match? दरवाज़ा खुला!"
+ },
+ {
+  "id": 8,
+  "visual": "expire",
+  "zoom": "out",
+  "emphasis": [
+   "bekaar"
+  ],
+  "text": "Ek baar use, ya time khatam, code bekaar.",
+  "tts": "एक बार use, या time ख़त्म, code बेकार."
+ },
+ {
+  "id": 9,
+  "visual": "warn",
+  "zoom": "in",
+  "emphasis": [
+   "kabhi",
+   "mat"
+  ],
+  "text": "OTP kabhi kisi ko mat batana, bank ban kar maange tab bhi!",
+  "tts": "OTP कभी किसी को मत बताना, bank बन कर माँगे तब भी!"
+ },
+ {
+  "id": 10,
+  "visual": "payoff",
+  "zoom": "out",
+  "emphasis": [
+   "solved",
+   "sim"
+  ],
+  "text": "Case solved! Saboot: aapka SIM aapke paas hai.",
+  "tts": "Case solved! सबूत: आपका SIM आपके पास है."
+ },
+ {
+  "id": 11,
+  "visual": "end",
+  "zoom": "in",
+  "emphasis": [
+   "chip",
+   "follow"
+  ],
+  "text": "Kal dekhenge, chip card versus kaali patti. Follow karna mat bhoolna!",
+  "tts": "कल देखेंगे, chip card versus काली पट्टी. Follow करना मत भूलना!"
+ }
+]

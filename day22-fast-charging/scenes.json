@@ -1,0 +1,115 @@
+[
+ {
+  "id": 1,
+  "visual": "hook",
+  "zoom": "in",
+  "emphasis": [
+   "minute",
+   "charge"
+  ],
+  "text": "Paanch minute bache! Phone ek percent pe. Ready, set, charge!",
+  "tts": "पाँच minute बचे! Phone एक percent पे. Ready, set, charge!"
+ },
+ {
+  "id": 2,
+  "visual": "question",
+  "zoom": "out",
+  "emphasis": [
+   "tez",
+   "pakti"
+  ],
+  "text": "Itni tez power, phir battery pakti kyun nahi?",
+  "tts": "इतनी तेज़ power, फिर battery पकती क्यों नहीं?"
+ },
+ {
+  "id": 3,
+  "visual": "ident",
+  "zoom": "in",
+  "emphasis": [],
+  "text": "Aaj hai Day 22, hamari series Tech You Can Actually See ka!",
+  "tts": "आज है Day 22, हमारी series Tech You Can Actually See का!"
+ },
+ {
+  "id": 4,
+  "visual": "talk",
+  "zoom": "out",
+  "emphasis": [
+   "baat"
+  ],
+  "text": "Pehle charger aur phone aapas mein baat karte hain.",
+  "tts": "पहले charger और phone आपस में बात करते हैं."
+ },
+ {
+  "id": 5,
+  "visual": "agree",
+  "zoom": "in",
+  "emphasis": [
+   "power"
+  ],
+  "text": "Phone batata hai, kitni power chalegi. Phir deal pakki.",
+  "tts": "Phone बताता है, कितनी power चलेगी. फिर deal पक्की."
+ },
+ {
+  "id": 6,
+  "visual": "fast",
+  "zoom": "out",
+  "emphasis": [
+   "full",
+   "speed"
+  ],
+  "text": "Battery khaali? Toh power full speed mein bharti hai.",
+  "tts": "Battery खाली? तो power full speed में भरती है."
+ },
+ {
+  "id": 7,
+  "visual": "taper",
+  "zoom": "in",
+  "emphasis": [
+   "dheemi"
+  ],
+  "text": "Full ke paas aate hi, speed dheemi.",
+  "tts": "Full के पास आते ही, speed धीमी."
+ },
+ {
+  "id": 8,
+  "visual": "temp",
+  "zoom": "out",
+  "emphasis": [
+   "temperature"
+  ],
+  "text": "Sensor har pal temperature par nazar rakhte hain.",
+  "tts": "Sensor हर पल temperature पर नज़र रखते हैं."
+ },
+ {
+  "id": 9,
+  "visual": "heat",
+  "zoom": "in",
+  "emphasis": [
+   "kam",
+   "zero"
+  ],
+  "text": "Garam hua? Power kam. Heat ghatti hai, zero nahi.",
+  "tts": "गरम हुआ? Power कम. Heat घटती है, zero नहीं."
+ },
+ {
+  "id": 10,
+  "visual": "payoff",
+  "zoom": "out",
+  "emphasis": [
+   "safe"
+  ],
+  "text": "Deal, tez shuruaat, dheema end. Yahi safe charging!",
+  "tts": "Deal, तेज़ शुरुआत, धीमा end. यही safe charging!"
+ },
+ {
+  "id": 11,
+  "visual": "end",
+  "zoom": "in",
+  "emphasis": [
+   "taar",
+   "follow"
+  ],
+  "text": "Kal dekhenge, bina taar charging. Follow karna mat bhoolna!",
+  "tts": "कल देखेंगे, बिना तार charging. Follow करना मत भूलना!"
+ }
+]

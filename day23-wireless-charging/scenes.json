@@ -1,0 +1,115 @@
+[
+ {
+  "id": 1,
+  "visual": "hook",
+  "zoom": "in",
+  "emphasis": [
+   "jaadu",
+   "charge"
+  ],
+  "text": "Jaadu dekho! Phone mein taar nahi, phir bhi charge!",
+  "tts": "जादू देखो! Phone में तार नहीं, फिर भी charge!"
+ },
+ {
+  "id": 2,
+  "visual": "question",
+  "zoom": "out",
+  "emphasis": [
+   "gap"
+  ],
+  "text": "Beech ka gap, bijli ne paar kaise kiya?",
+  "tts": "बीच का gap, बिजली ने पार कैसे किया?"
+ },
+ {
+  "id": 3,
+  "visual": "ident",
+  "zoom": "in",
+  "emphasis": [],
+  "text": "Aaj hai Day 23, hamari series Tech You Can Actually See ka!",
+  "tts": "आज है Day 23, हमारी series Tech You Can Actually See का!"
+ },
+ {
+  "id": 4,
+  "visual": "coil",
+  "zoom": "out",
+  "emphasis": [
+   "coil"
+  ],
+  "text": "Pad ke andar taar ka gol coil chhupa hai.",
+  "tts": "Pad के अंदर तार का गोल coil छुपा है."
+ },
+ {
+  "id": 5,
+  "visual": "ac",
+  "zoom": "in",
+  "emphasis": [
+   "aage",
+   "peeche"
+  ],
+  "text": "Usme current tezi se aage peeche daudta hai.",
+  "tts": "उसमें current तेज़ी से आगे पीछे दौड़ता है."
+ },
+ {
+  "id": 6,
+  "visual": "field",
+  "zoom": "out",
+  "emphasis": [
+   "magnetic"
+  ],
+  "text": "Isse ek badalta magnetic field banta hai.",
+  "tts": "इससे एक बदलता magnetic field बनता है."
+ },
+ {
+  "id": 7,
+  "visual": "induce",
+  "zoom": "in",
+  "emphasis": [
+   "current"
+  ],
+  "text": "Phone ka coil woh field pakadta hai, current paida!",
+  "tts": "Phone का coil वो field पकड़ता है, current पैदा!"
+ },
+ {
+  "id": 8,
+  "visual": "dc",
+  "zoom": "out",
+  "emphasis": [
+   "dc",
+   "battery"
+  ],
+  "text": "Circuit use DC banata hai, aur battery bharti hai.",
+  "tts": "Circuit उसे DC बनाता है, और battery भरती है."
+ },
+ {
+  "id": 9,
+  "visual": "align",
+  "zoom": "in",
+  "emphasis": [
+   "seedha",
+   "heat"
+  ],
+  "text": "Phone seedha rakho. Kuch energy heat bhi banti hai.",
+  "tts": "Phone सीधा रखो. कुछ energy heat भी बनती है."
+ },
+ {
+  "id": 10,
+  "visual": "payoff",
+  "zoom": "out",
+  "emphasis": [
+   "science"
+  ],
+  "text": "Coil, field, current. Jaadu nahi, science hai!",
+  "tts": "Coil, field, current. जादू नहीं, science है!"
+ },
+ {
+  "id": 11,
+  "visual": "end",
+  "zoom": "in",
+  "emphasis": [
+   "delete",
+   "follow"
+  ],
+  "text": "Kal dekhenge, delete photo kahaan jaati hai. Follow karna mat bhoolna!",
+  "tts": "कल देखेंगे, delete photo कहाँ जाती है. Follow करना मत भूलना!"
+ }
+]

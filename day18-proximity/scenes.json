@@ -1,0 +1,115 @@
+[
+ {
+  "id": 1,
+  "visual": "hook",
+  "zoom": "in",
+  "emphasis": [
+   "try",
+   "ungli"
+  ],
+  "text": "Abhi try karo! Call ke beech, ungli phone ke upar lao.",
+  "tts": "अभी try करो! Call के बीच, उंगली phone के ऊपर लाओ."
+ },
+ {
+  "id": 2,
+  "visual": "question",
+  "zoom": "out",
+  "emphasis": [
+   "band"
+  ],
+  "text": "Zyaadatar phones mein screen band! Bina aankh, pata kaise?",
+  "tts": "ज़्यादातर phones में screen बंद! बिना आँख, पता कैसे?"
+ },
+ {
+  "id": 3,
+  "visual": "ident",
+  "zoom": "in",
+  "emphasis": [],
+  "text": "Aaj hai Day 18, hamari series Tech You Can Actually See ka!",
+  "tts": "आज है Day 18, हमारी series Tech You Can Actually See का!"
+ },
+ {
+  "id": 4,
+  "visual": "sensor",
+  "zoom": "out",
+  "emphasis": [
+   "proximity",
+   "sensor"
+  ],
+  "text": "Upar, earpiece ke paas, chhupa hai proximity sensor.",
+  "tts": "ऊपर, earpiece के पास, छुपा है proximity sensor."
+ },
+ {
+  "id": 5,
+  "visual": "ir",
+  "zoom": "in",
+  "emphasis": [
+   "infrared"
+  ],
+  "text": "Woh aksar infrared light phenkta hai, jo dikhti nahi.",
+  "tts": "वो अक्सर infrared light फेंकता है, जो दिखती नहीं."
+ },
+ {
+  "id": 6,
+  "visual": "bounce",
+  "zoom": "out",
+  "emphasis": [
+   "wapas",
+   "paas"
+  ],
+  "text": "Kaan paas aaya? Light takra ke wapas. Matlab kuch paas!",
+  "tts": "कान पास आया? Light टकरा के वापस. मतलब कुछ पास!"
+ },
+ {
+  "id": 7,
+  "visual": "off",
+  "zoom": "in",
+  "emphasis": [
+   "band"
+  ],
+  "text": "Bas, screen band! Kaan hataya, screen wapas chalu.",
+  "tts": "बस, screen बंद! कान हटाया, screen वापस चालू."
+ },
+ {
+  "id": 8,
+  "visual": "other",
+  "zoom": "out",
+  "emphasis": [
+   "ultrasonic"
+  ],
+  "text": "Kuch phones ultrasonic sound ya doosre tareeke lagate hain.",
+  "tts": "कुछ phones ultrasonic sound या दूसरे तरीके लगाते हैं."
+ },
+ {
+  "id": 9,
+  "visual": "why",
+  "zoom": "in",
+  "emphasis": [
+   "fayda",
+   "battery"
+  ],
+  "text": "Fayda? Gaal se galat touch nahi, aur battery bachti hai.",
+  "tts": "फ़ायदा? गाल से गलत touch नहीं, और battery बचती है."
+ },
+ {
+  "id": 10,
+  "visual": "payoff",
+  "zoom": "out",
+  "emphasis": [
+   "off"
+  ],
+  "text": "Light bheji, takra ke lauti, screen off. Simple!",
+  "tts": "Light भेजी, टकरा के लौटी, screen off. Simple!"
+ },
+ {
+  "id": 11,
+  "visual": "end",
+  "zoom": "in",
+  "emphasis": [
+   "ghoomti",
+   "follow"
+  ],
+  "text": "Kal dekhenge, screen khud kaise ghoomti hai. Follow karna mat bhoolna!",
+  "tts": "कल देखेंगे, screen खुद कैसे घूमती है. Follow करना मत भूलना!"
+ }
+]

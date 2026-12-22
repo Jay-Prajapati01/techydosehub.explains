@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/videos_ready-15-28aa64?style=for-the-badge" alt="15 videos ready">
+  <img src="https://img.shields.io/badge/videos_ready-27-28aa64?style=for-the-badge" alt="27 videos ready">
   <img src="https://img.shields.io/badge/planned-60_days-2f7de1?style=for-the-badge" alt="60 days planned">
   <img src="https://img.shields.io/badge/format-9%3A16_Reels%2FShorts-e8453c?style=for-the-badge" alt="9:16">
   <img src="https://img.shields.io/badge/language-Hinglish-ffe45c?style=for-the-badge" alt="Hinglish">
@@ -36,6 +36,18 @@
 | 13 | 🔊 UPI soundbox | Relay-race timeline | [▶ watch](final%20outputs/day13_upi_soundbox.mp4) |
 | 14 | 🚗 FASTag | Slow-motion time scrubber | [▶ watch](final%20outputs/day14_fastag.mp4) |
 | 15 | 🏧 ATM note counting | Cutaway rollers and sensors | [▶ watch](final%20outputs/day15_atm_notes.mp4) |
+| 16 | 🔐 How an OTP knows it is you | Detective case board | [▶ watch](final%20outputs/day16_otp.mp4) |
+| 17 | 💳 Chip card vs magnetic stripe | Fighting-game arena | [▶ watch](final%20outputs/day17_chip_card.mp4) |
+| 18 | 📵 Screen off during a call | Split-screen head and phone | [▶ watch](final%20outputs/day18_proximity.mp4) |
+| 19 | 🔄 Auto-rotate | Tilting world with live X and Y | [▶ watch](final%20outputs/day19_auto_rotate.mp4) |
+| 20 | 🧭 Phone compass | Field of swinging needles | [▶ watch](final%20outputs/day20_compass.mp4) |
+| 21 | 🔋 Battery percentage | Water-tank battery | [▶ watch](final%20outputs/day21_battery_percent.mp4) |
+| 22 | ⚡ Fast charging | Liquid tank and thermometer | [▶ watch](final%20outputs/day22_fast_charging.mp4) |
+| 23 | 🧲 Wireless charging | Magnetic field loops | [▶ watch](final%20outputs/day23_wireless_charging.mp4) |
+| 24 | 🗑️ Deleted photos | Lens over storage blocks | [▶ watch](final%20outputs/day24_deleted_photos.mp4) |
+| 25 | ✈️ Airplane mode | Fuse-box switches | [▶ watch](final%20outputs/day25_airplane_mode.mp4) |
+| 26 | 🖼️ Portrait mode | Depth layers flying apart | [▶ watch](final%20outputs/day26_portrait_mode.mp4) |
+| 27 | 🌙 Night mode | Live frame stacking | [▶ watch](final%20outputs/day27_night_mode.mp4) |
 
 The full 60-day plan is in [`series_topics.html`](series_topics.html). Download it and open it in a browser to search and filter.
 

@@ -1,0 +1,114 @@
+[
+ {
+  "id": 1,
+  "visual": "hook",
+  "zoom": "in",
+  "emphasis": [
+   "muqabla",
+   "chip"
+  ],
+  "text": "Muqabla! Kaali patti versus sunehri chip. Jeetega kaun?",
+  "tts": "मुक़ाबला! काली पट्टी versus सुनहरी chip. जीतेगा कौन?"
+ },
+ {
+  "id": 2,
+  "visual": "question",
+  "zoom": "out",
+  "emphasis": [
+   "copy"
+  ],
+  "text": "Bell se pehle batao: copy karna kiska aasaan hai?",
+  "tts": "Bell से पहले बताओ: copy करना किसका आसान है?"
+ },
+ {
+  "id": 3,
+  "visual": "ident",
+  "zoom": "in",
+  "emphasis": [],
+  "text": "Aaj hai Day 17, hamari series Tech You Can Actually See ka!",
+  "tts": "आज है Day 17, हमारी series Tech You Can Actually See का!"
+ },
+ {
+  "id": 4,
+  "visual": "stripe",
+  "zoom": "out",
+  "emphasis": [
+   "badalta"
+  ],
+  "text": "Round ek: patti ka data kabhi badalta nahi.",
+  "tts": "Round एक: पट्टी का data कभी बदलता नहीं."
+ },
+ {
+  "id": 5,
+  "visual": "skim",
+  "zoom": "in",
+  "emphasis": [
+   "copy"
+  ],
+  "text": "Koi use copy kare, toh nakli card wahi bolega.",
+  "tts": "कोई उसे copy करे, तो नकली card वही बोलेगा."
+ },
+ {
+  "id": 6,
+  "visual": "chip",
+  "zoom": "out",
+  "emphasis": [
+   "computer"
+  ],
+  "text": "Round do: chip ek nanha computer hai, andar secret key.",
+  "tts": "Round दो: chip एक नन्हा computer है, अंदर secret key."
+ },
+ {
+  "id": 7,
+  "visual": "crypto",
+  "zoom": "in",
+  "emphasis": [
+   "naya",
+   "cryptogram"
+  ],
+  "text": "Har payment par naya code banta hai: cryptogram.",
+  "tts": "हर payment पर नया code बनता है: cryptogram."
+ },
+ {
+  "id": 8,
+  "visual": "bank",
+  "zoom": "out",
+  "emphasis": [
+   "reject"
+  ],
+  "text": "Bank check karta hai. Purana code dobara? Reject!",
+  "tts": "Bank check करता है. पुराना code दोबारा? Reject!"
+ },
+ {
+  "id": 9,
+  "visual": "warn",
+  "zoom": "in",
+  "emphasis": [
+   "pin"
+  ],
+  "text": "Par patti ab bhi ho sakti hai. PIN chhupao!",
+  "tts": "पर पट्टी अब भी हो सकती है. PIN छुपाओ!"
+ },
+ {
+  "id": 10,
+  "visual": "payoff",
+  "zoom": "out",
+  "emphasis": [
+   "naya",
+   "chip"
+  ],
+  "text": "Patti sirf dohraati hai, chip naya jawab deta hai. Chip jeeta!",
+  "tts": "पट्टी सिर्फ़ दोहराती है, chip नया जवाब देता है. Chip जीता!"
+ },
+ {
+  "id": 11,
+  "visual": "end",
+  "zoom": "in",
+  "emphasis": [
+   "screen",
+   "follow"
+  ],
+  "text": "Kal dekhenge, call par screen band kyun hoti hai. Follow karna mat bhoolna!",
+  "tts": "कल देखेंगे, call पर screen बंद क्यों होती है. Follow करना मत भूलना!"
+ }
+]
