@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 200" width="1200" height="200">
+<style>text{font-family:'Segoe Print','Comic Sans MS',cursive;font-weight:700;font-size:18px}.b{transform-box:fill-box;transform-origin:center;animation:p 7s ease infinite}@keyframes p{0%,14%,100%{transform:scale(1)}5%{transform:scale(1.13)}}.line{stroke-dasharray:10 10;animation:m 1s linear infinite}@keyframes m{to{stroke-dashoffset:-20}}.dot{animation:run 7s linear infinite}@keyframes run{from{transform:translateX(0)}to{transform:translateX(1060px)}}</style>
+<rect width="1200" height="200" rx="18" fill="#fbf6e9"/>
+<path class="line" d="M60 100H1140" stroke="#222" stroke-width="5" fill="none"/>
+<g class="b" style="animation-delay:0s"><rect x="19" y="62" width="150" height="76" rx="12" fill="#fff" stroke="#e8453c" stroke-width="5"/><text x="94" y="107" text-anchor="middle" fill="#e8453c">Hook</text></g>
+<g class="b" style="animation-delay:1s"><rect x="188" y="62" width="150" height="76" rx="12" fill="#fff" stroke="#2f7de1" stroke-width="5"/><text x="262" y="107" text-anchor="middle" fill="#2f7de1">Question</text></g>
+<g class="b" style="animation-delay:2s"><rect x="356" y="62" width="150" height="76" rx="12" fill="#fff" stroke="#222222" stroke-width="5"/><text x="431" y="107" text-anchor="middle" fill="#222222">Series intro</text></g>
+<g class="b" style="animation-delay:3s"><rect x="525" y="62" width="150" height="76" rx="12" fill="#fff" stroke="#28aa64" stroke-width="5"/><text x="600" y="107" text-anchor="middle" fill="#28aa64">Explain</text></g>
+<g class="b" style="animation-delay:4s"><rect x="694" y="62" width="150" height="76" rx="12" fill="#fff" stroke="#e8453c" stroke-width="5"/><text x="769" y="107" text-anchor="middle" fill="#e8453c">Why it matters</text></g>
+<g class="b" style="animation-delay:5s"><rect x="862" y="62" width="150" height="76" rx="12" fill="#fff" stroke="#2f7de1" stroke-width="5"/><text x="938" y="107" text-anchor="middle" fill="#2f7de1">Payoff</text></g>
+<g class="b" style="animation-delay:6s"><rect x="1031" y="62" width="150" height="76" rx="12" fill="#fff" stroke="#28aa64" stroke-width="5"/><text x="1106" y="107" text-anchor="middle" fill="#28aa64">Tomorrow</text></g>
+<circle class="dot" cx="70" cy="160" r="11" fill="#ffe45c" stroke="#222" stroke-width="4"/></svg>

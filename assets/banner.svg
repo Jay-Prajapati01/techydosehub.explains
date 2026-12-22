@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 420" width="1200" height="420">
+<style>
+.h{font-family:'Segoe Print','Comic Sans MS',cursive;font-weight:700;fill:#222}
+.draw{stroke-dasharray:1400;stroke-dashoffset:1400;animation:draw 6s ease infinite}
+@keyframes draw{0%{stroke-dashoffset:1400}35%,90%{stroke-dashoffset:0}100%{stroke-dashoffset:-1400}}
+.hl{transform-origin:left center;transform-box:fill-box;animation:hl 6s ease infinite}
+@keyframes hl{0%,10%{transform:scaleX(0)}30%,100%{transform:scaleX(1)}}
+.w{animation:wob .45s steps(2) infinite}
+@keyframes wob{0%{transform:translate(0,0)}50%{transform:translate(1.5px,-1.5px)}100%{transform:translate(0,0)}}
+.laser{animation:scan 2.2s ease-in-out infinite alternate}
+@keyframes scan{from{transform:translateX(0)}to{transform:translateX(196px)}}
+.pop{transform-box:fill-box;transform-origin:center;animation:pop 2s ease-in-out infinite}
+@keyframes pop{0%,100%{transform:scale(1) rotate(-6deg)}50%{transform:scale(1.18) rotate(6deg)}}
+.ring{transform-box:fill-box;transform-origin:center;animation:ring 2s linear infinite}
+@keyframes ring{from{transform:scale(.4);opacity:1}to{transform:scale(1.7);opacity:0}}
+.blink{animation:bl 4s infinite}
+@keyframes bl{0%,92%,100%{transform:scaleY(1)}96%{transform:scaleY(.08)}}
+.eye{transform-box:fill-box;transform-origin:center}
+</style>
+<defs><pattern id="dots" width="28" height="28" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.6" fill="#ddd5bd"/></pattern></defs>
+<rect width="1200" height="420" rx="18" fill="#fbf6e9"/><rect width="1200" height="420" rx="18" fill="url(#dots)"/>
+<g class="w">
+<rect class="hl" x="96" y="186" width="640" height="100" fill="#ffe45c"/>
+<text class="h" x="104" y="140" font-size="70">Tech You Can</text>
+<text class="h" x="104" y="262" font-size="96" style="fill:#e8453c">Actually See</text>
+<path class="draw" d="M108 300 C260 282 420 322 560 296 S700 292 728 300" fill="none" stroke="#222" stroke-width="7" stroke-linecap="round"/>
+<text class="h" x="104" y="368" font-size="28" style="fill:#2f7de1">everyday tech, drawn so you can see it · Hinglish · 9:16</text>
+<g transform="translate(852,70)">
+<rect width="240" height="150" rx="8" fill="#fff" stroke="#222" stroke-width="6"/>
+<g fill="#222"><path d="M22 20h8v100h-8zM36 20h4v100h-4zM48 20h14v100H48zM70 20h5v100h-5zM84 20h9v100h-9zM102 20h4v100h-4zM114 20h16v100h-16zM140 20h6v100h-6zM154 20h11v100h-11zM174 20h4v100h-4zM186 20h9v100h-9zM204 20h13v100h-13z"/></g>
+<rect class="laser" x="20" y="8" width="5" height="134" fill="#e8453c"/>
+</g>
+<g transform="translate(900,310)">
+<circle class="ring" r="55" fill="none" stroke="#2f7de1" stroke-width="5"/>
+<circle class="ring" r="55" fill="none" stroke="#2f7de1" stroke-width="5" style="animation-delay:1s"/>
+<g class="blink eye"><path d="M-70 0Q0 -55 70 0Q0 55 -70 0Z" fill="#fff" stroke="#222" stroke-width="6"/><circle r="22" fill="#28aa64" stroke="#222" stroke-width="5"/><circle r="8" fill="#222"/></g>
+</g>
+<text class="h pop" x="1070" y="330" font-size="90" style="fill:#2f7de1">?</text>
+<text class="h pop" x="780" y="100" font-size="64" style="fill:#28aa64;animation-delay:.7s">?</text>
+</g>
+</svg>

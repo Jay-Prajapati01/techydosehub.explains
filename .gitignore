@@ -1,0 +1,5 @@
+.env
+*.rar
+*.zip
+__pycache__/
+_scratch/
