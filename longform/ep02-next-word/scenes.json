@@ -1,0 +1,104 @@
+[
+ {
+  "id": 1,
+  "name": "HOOK",
+  "text": "Chai ke saath mujhe pasand hai... Aap kya bharoge? Aur AI kya bharega?",
+  "tts": "चाय के साथ मुझे पसंद है... आप क्या भरोगे? और एआई क्या भरेगा?"
+ },
+ {
+  "id": 2,
+  "name": "BIG IDEA",
+  "text": "Asal mein yeh ek zabardast agla-word andaaza machine hai.",
+  "tts": "असल में ये एक ज़बरदस्त अगला-वर्ड अंदाज़ा मशीन है।"
+ },
+ {
+  "id": 3,
+  "name": "ONE BY ONE",
+  "text": "AI poora jawab ek saath nahi likhta. Ek tukda, phir agla.",
+  "tts": "एआई पूरा जवाब एक साथ नहीं लिखता। एक टुकड़ा, फिर अगला।"
+ },
+ {
+  "id": 4,
+  "name": "TOKENS",
+  "text": "Pehle sentence kat-ta hai chhote tukdon mein. Inhe tokens kehte hain.",
+  "tts": "पहले सेंटेंस कटता है छोटे टुकड़ों में। इन्हें टोकन्स कहते हैं।"
+ },
+ {
+  "id": 5,
+  "name": "NUMBERS",
+  "text": "Phir har tukda ban jaata hai numbers. Computer ko yahi samajh aata hai.",
+  "tts": "फिर हर टुकड़ा बन जाता है नंबर्स। कंप्यूटर को यही समझ आता है।"
+ },
+ {
+  "id": 6,
+  "name": "WORD MAP",
+  "text": "Milte-julte shabd paas rehte hain: chai aur coffee padosi! Cricket door, kyunki matlab alag.",
+  "tts": "मिलते-जुलते शब्द पास रहते हैं: चाय और कॉफ़ी पड़ोसी! क्रिकेट दूर, क्योंकि मतलब अलग।"
+ },
+ {
+  "id": 7,
+  "name": "ATTENTION",
+  "text": "Ab attention: kaunsa word sabse zaroori? Yahan, chai! Jitni moti line, utna zyada dhyan.",
+  "tts": "अब अटेंशन: कौनसा वर्ड सबसे ज़रूरी? यहाँ, चाय! जितनी मोटी लाइन, उतना ज़्यादा ध्यान।"
+ },
+ {
+  "id": 8,
+  "name": "SUBSCRIBE",
+  "text": "Ruko! Aisi tech aasaan bhasha mein chahiye? Techydosehub ko subscribe karo!",
+  "tts": "रुको! ऐसी टेक आसान भाषा में चाहिए? टेकीडोज़हब को सब्सक्राइब करो!"
+ },
+ {
+  "id": 9,
+  "name": "LAYERS",
+  "text": "Yeh signal dher saari layers se guzarta hai. Har floor par samajh behtar.",
+  "tts": "ये सिग्नल ढेर सारी लेयर्स से गुज़रता है। हर फ़्लोर पर समझ बेहतर।"
+ },
+ {
+  "id": 10,
+  "name": "THE RACE",
+  "text": "Phir har word ko chance milta hai. Biscuit aage, cement bahar!",
+  "tts": "फिर हर वर्ड को चांस मिलता है। बिस्किट आगे, सीमेंट बाहर!"
+ },
+ {
+  "id": 11,
+  "name": "LUCKY SPIN",
+  "text": "Har baar number one nahi jeetta. Thoda luck, isliye jawab badalta hai.",
+  "tts": "हर बार नंबर वन नहीं जीतता। थोड़ा लक, इसलिए जवाब बदलता है।"
+ },
+ {
+  "id": 12,
+  "name": "TRAINING",
+  "text": "Yeh seekha kahan se? Bahut saara text padhkar, andaaza sudhaarte hue.",
+  "tts": "ये सीखा कहाँ से? बहुत सारा टेक्स्ट पढ़कर, अंदाज़ा सुधारते हुए।"
+ },
+ {
+  "id": 13,
+  "name": "HUMAN HELP",
+  "text": "Phir insaano ke feedback se sikhaya gaya ki achha jawab kaisa hota hai.",
+  "tts": "फिर इंसानों के फ़ीडबैक से सिखाया गया कि अच्छा जवाब कैसा होता है।"
+ },
+ {
+  "id": 14,
+  "name": "THE LOOP",
+  "text": "Chuna hua word jud gaya, aur sab kuch phir se. Jawab taiyaar!",
+  "tts": "चुना हुआ वर्ड जुड़ गया, और सब कुछ फिर से। जवाब तैयार!"
+ },
+ {
+  "id": 15,
+  "name": "SPEED",
+  "text": "Itna saara kaam har tukde ke liye, aur ek second mein kai tukde!",
+  "tts": "इतना सारा काम हर टुकड़े के लिए, और एक सेकंड में कई टुकड़े!"
+ },
+ {
+  "id": 16,
+  "name": "TWIST",
+  "text": "Par yaad rakho: confident lagna, sahi hona nahi. Zaroori baat check karo.",
+  "tts": "पर याद रखो: कॉन्फ़िडेंट लगना, सही होना नहीं। ज़रूरी बात चेक करो।"
+ },
+ {
+  "id": 17,
+  "name": "TAGLINE",
+  "text": "Stay tuned for one tech dose which makes you smarter every day!",
+  "tts": "Stay tuned for one tech dose which makes you smarter every day!"
+ }
+]

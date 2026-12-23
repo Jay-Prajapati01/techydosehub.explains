@@ -1,0 +1,116 @@
+[
+ {
+  "id": 1,
+  "ch": 0,
+  "text": "Ek saal mein phone mehenge. Feature wahi, price tag naya!",
+  "tts": "एक साल में फ़ोन महंगे। फ़ीचर वही, प्राइस टैग नया!"
+ },
+ {
+  "id": 2,
+  "ch": 0,
+  "text": "Techarc report: India mein smartphone lagbhag 17 percent mehenge. Budget phones toh 22 percent!",
+  "tts": "टेकआर्क रिपोर्ट: इंडिया में स्मार्टफ़ोन लगभग सत्रह परसेंट महंगे। बजट फ़ोन तो बाईस परसेंट!"
+ },
+ {
+  "id": 3,
+  "ch": 0,
+  "text": "Badi wajah? Ek chhoti si chip: memory.",
+  "tts": "बड़ी वजह? एक छोटी सी चिप: मेमोरी।"
+ },
+ {
+  "id": 4,
+  "ch": 0,
+  "text": "Sasta phone zyada kyun pisa? Uski keemat mein memory ka hissa bada hai.",
+  "tts": "सस्ता फ़ोन ज़्यादा क्यों पिसा? उसकी कीमत में मेमोरी का हिस्सा बड़ा है।"
+ },
+ {
+  "id": 5,
+  "ch": 1,
+  "text": "RAM aapke phone ki study table hai. Jo app khula, woh table par.",
+  "tts": "रैम आपके फ़ोन की स्टडी टेबल है। जो ऐप खुला, वो टेबल पर।"
+ },
+ {
+  "id": 6,
+  "ch": 1,
+  "text": "Table chhoti, toh purana app hatao, aur dobara load karo.",
+  "tts": "टेबल छोटी, तो पुराना ऐप हटाओ, और दोबारा लोड करो।"
+ },
+ {
+  "id": 7,
+  "ch": 1,
+  "text": "Storage almari hai: badi, par dheemi. RAM tez hai, par phone band toh saaf.",
+  "tts": "स्टोरेज अलमारी है: बड़ी, पर धीमी। रैम तेज़ है, पर फ़ोन बंद तो साफ़।"
+ },
+ {
+  "id": 8,
+  "ch": 2,
+  "text": "Yeh chips badi factories mein silicon wafer par banti hain.",
+  "tts": "ये चिप्स बड़ी फ़ैक्ट्रियों में सिलिकॉन वेफ़र पर बनती हैं।"
+ },
+ {
+  "id": 9,
+  "ch": 2,
+  "text": "Ek wafer se sainkdon chips kat-ti hain. Jitne wafer, utni memory.",
+  "tts": "एक वेफ़र से सैंकड़ों चिप्स कटती हैं। जितने वेफ़र, उतनी मेमोरी।"
+ },
+ {
+  "id": 10,
+  "ch": 2,
+  "text": "Capacity limited hai. Ab do grahak line mein hain: aapka phone, aur AI server.",
+  "tts": "कैपेसिटी लिमिटेड है। अब दो ग्राहक लाइन में हैं: आपका फ़ोन, और एआई सर्वर।"
+ },
+ {
+  "id": 11,
+  "ch": 3,
+  "text": "AI ko chahiye HBM: memory ki multi-storey building.",
+  "tts": "एआई को चाहिए एचबीएम: मेमोरी की मल्टी-स्टोरी बिल्डिंग।"
+ },
+ {
+  "id": 12,
+  "ch": 3,
+  "text": "Ek HBM bit, normal RAM se lagbhag teen guna wafer kha sakta hai.",
+  "tts": "एक एचबीएम बिट, नॉर्मल रैम से लगभग तीन गुना वेफ़र खा सकता है।"
+ },
+ {
+  "id": 13,
+  "ch": 3,
+  "text": "AI companies zyada paisa deti hain, toh factories ka rukh udhar.",
+  "tts": "एआई कंपनियाँ ज़्यादा पैसा देती हैं, तो फ़ैक्ट्रियों का रुख़ उधर।"
+ },
+ {
+  "id": 14,
+  "ch": 3,
+  "text": "Asar sirf phone par nahi: laptop aur gaadiyon tak pahunch raha hai.",
+  "tts": "असर सिर्फ़ फ़ोन पर नहीं: लैपटॉप और गाड़ियों तक पहुँच रहा है।"
+ },
+ {
+  "id": 15,
+  "ch": 4,
+  "text": "Nayi factory banne mein saalon lagte hain.",
+  "tts": "नई फ़ैक्ट्री बनने में सालों लगते हैं।"
+ },
+ {
+  "id": 16,
+  "ch": 4,
+  "text": "Counterpoint ka andaaza: phone 2027 tak, shayad 2028 ki shuruaat tak mehenge.",
+  "tts": "काउंटरपॉइंट का अंदाज़ा: फ़ोन दो-हज़ार-सत्ताईस तक, शायद अट्ठाईस की शुरुआत तक महंगे।"
+ },
+ {
+  "id": 17,
+  "ch": 5,
+  "text": "Toh karein kya? Phone theek hai, toh chalate raho. Zaroorat hai, toh offers compare karke lo.",
+  "tts": "तो करें क्या? फ़ोन ठीक है, तो चलाते रहो। ज़रूरत है, तो ऑफ़र्स कम्पेयर करके लो।"
+ },
+ {
+  "id": 18,
+  "ch": 5,
+  "text": "Aur sirf bada number dekh ke RAM par paisa mat udao.",
+  "tts": "और सिर्फ़ बड़ा नंबर देख के रैम पर पैसा मत उड़ाओ।"
+ },
+ {
+  "id": 19,
+  "ch": 5,
+  "text": "Aapne phone kab badla tha? Comment karo, aur subscribe!",
+  "tts": "आपने फ़ोन कब बदला था? कमेंट करो, और सब्सक्राइब!"
+ }
+]
