@@ -1,0 +1,212 @@
+{
+  "schema_version": 1,
+  "series": "Tech You Can Actually See",
+  "days": {
+    "day01": {
+      "topic": "Barcode scanner",
+      "metadata": "reel-data/day01.json"
+    },
+    "day02": {
+      "topic": "Phone step counter",
+      "metadata": "reel-data/day02.json"
+    },
+    "day03": {
+      "topic": "Auto-brightness",
+      "metadata": "reel-data/day03.json"
+    },
+    "day04": {
+      "topic": "Fingerprint unlock",
+      "metadata": "reel-data/day04.json"
+    },
+    "day05": {
+      "topic": "Face unlock",
+      "metadata": "reel-data/day05.json"
+    },
+    "day06": {
+      "topic": "Live order tracking",
+      "metadata": "reel-data/day06.json"
+    },
+    "day07": {
+      "topic": "Spam calls",
+      "metadata": "reel-data/day07.json"
+    },
+    "day08": {
+      "topic": "Autocorrect",
+      "metadata": "reel-data/day08.json"
+    },
+    "day09": {
+      "topic": "Shazam",
+      "metadata": "reel-data/day09.json"
+    },
+    "day10": {
+      "topic": "Traffic signals",
+      "metadata": "reel-data/day10.json"
+    },
+    "day11": {
+      "topic": "Tap to pay",
+      "metadata": "reel-data/day11.json"
+    },
+    "day12": {
+      "topic": "Torn QR code",
+      "metadata": "reel-data/day12.json"
+    },
+    "day13": {
+      "topic": "UPI soundbox",
+      "metadata": "reel-data/day13.json"
+    },
+    "day14": {
+      "topic": "FASTag",
+      "metadata": "reel-data/day14.json"
+    },
+    "day15": {
+      "topic": "ATM note counting",
+      "metadata": "reel-data/day15.json"
+    },
+    "day16": {
+      "topic": "OTP",
+      "metadata": "reel-data/day16.json"
+    },
+    "day17": {
+      "topic": "Chip cards",
+      "metadata": "reel-data/day17.json"
+    },
+    "day18": {
+      "topic": "Proximity sensor",
+      "metadata": "reel-data/day18.json"
+    },
+    "day19": {
+      "topic": "Auto-rotate",
+      "metadata": "reel-data/day19.json"
+    },
+    "day20": {
+      "topic": "Phone compass",
+      "metadata": "reel-data/day20.json"
+    },
+    "day21": {
+      "topic": "Battery percentage",
+      "metadata": "reel-data/day21.json"
+    },
+    "day22": {
+      "topic": "Fast charging",
+      "metadata": "reel-data/day22.json"
+    },
+    "day23": {
+      "topic": "Wireless charging",
+      "metadata": "reel-data/day23.json"
+    },
+    "day24": {
+      "topic": "Deleted photos",
+      "metadata": "reel-data/day24.json"
+    },
+    "day25": {
+      "topic": "Airplane mode",
+      "metadata": "reel-data/day25.json"
+    },
+    "day26": {
+      "topic": "Portrait mode",
+      "metadata": "reel-data/day26.json"
+    },
+    "day27": {
+      "topic": "Night mode",
+      "metadata": "reel-data/day27.json"
+    },
+    "day28": {
+      "topic": "Video background blur",
+      "metadata": "reel-data/day28.json"
+    },
+    "day29": {
+      "topic": "Video compression",
+      "metadata": "reel-data/day29.json"
+    },
+    "day30": {
+      "topic": "Face filters",
+      "metadata": "reel-data/day30.json"
+    },
+    "day31": {
+      "topic": "Adaptive streaming",
+      "metadata": "reel-data/day31.json"
+    },
+    "day32": {
+      "topic": "Incognito mode",
+      "metadata": "reel-data/day32.json"
+    },
+    "day33": {
+      "topic": "Ads that follow you",
+      "metadata": "reel-data/day33.json"
+    },
+    "day34": {
+      "topic": "Reels ranking",
+      "metadata": "reel-data/day34.json"
+    }
+  },
+  "aliases": {
+    "day01_barcode_scanner.mp4": "day01",
+    "day01.png": "day01",
+    "day02_phone_step_counter.mp4": "day02",
+    "day02.png": "day02",
+    "day03_auto_brightness.mp4": "day03",
+    "day03.png": "day03",
+    "day04_fingerprint.mp4": "day04",
+    "day04.png": "day04",
+    "day05_face_unlock.mp4": "day05",
+    "day05.png": "day05",
+    "day06_live_tracking.mp4": "day06",
+    "day06.png": "day06",
+    "day07_spam_calls.mp4": "day07",
+    "day07.png": "day07",
+    "day08_autocorrect.mp4": "day08",
+    "day08.png": "day08",
+    "day09_shazam.mp4": "day09",
+    "day09.png": "day09",
+    "day10_traffic_signal.mp4": "day10",
+    "day10.png": "day10",
+    "day11_tap_to_pay.mp4": "day11",
+    "day11.png": "day11",
+    "day12_torn_qr.mp4": "day12",
+    "day12.png": "day12",
+    "day13_upi_soundbox.mp4": "day13",
+    "day13.png": "day13",
+    "day14_fastag.mp4": "day14",
+    "day14.png": "day14",
+    "day15_atm_notes.mp4": "day15",
+    "day15.png": "day15",
+    "day16_otp.mp4": "day16",
+    "day16.png": "day16",
+    "day17_chip_card.mp4": "day17",
+    "day17.png": "day17",
+    "day18_proximity.mp4": "day18",
+    "day18.png": "day18",
+    "day19_auto_rotate.mp4": "day19",
+    "day19.png": "day19",
+    "day20_compass.mp4": "day20",
+    "day20.png": "day20",
+    "day21_battery_percent.mp4": "day21",
+    "day21.png": "day21",
+    "day22_fast_charging.mp4": "day22",
+    "day22.png": "day22",
+    "day23_wireless_charging.mp4": "day23",
+    "day23.png": "day23",
+    "day24_deleted_photos.mp4": "day24",
+    "day24.png": "day24",
+    "day25_airplane_mode.mp4": "day25",
+    "day25.png": "day25",
+    "day26_portrait_mode.mp4": "day26",
+    "day26.png": "day26",
+    "day27_night_mode.mp4": "day27",
+    "day27.png": "day27",
+    "day28_video_background.mp4": "day28",
+    "day28.png": "day28",
+    "day29_video_compression.mp4": "day29",
+    "day29.png": "day29",
+    "day30_face_filters.mp4": "day30",
+    "day30.png": "day30",
+    "day31_adaptive_streaming.mp4": "day31",
+    "day31.png": "day31",
+    "day32_incognito.mp4": "day32",
+    "day32.png": "day32",
+    "day33_ads_follow.mp4": "day33",
+    "day33.png": "day33",
+    "day34_reels_ranking.mp4": "day34",
+    "day34.png": "day34"
+  }
+}

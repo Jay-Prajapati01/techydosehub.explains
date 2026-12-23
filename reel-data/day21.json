@@ -1,0 +1,17 @@
+{
+  "day": 21,
+  "topic": "Battery percentage",
+  "video": "final outputs/day21_battery_percent.mp4",
+  "thumbnail": "reel thumbnails/day21.png",
+  "caption": "Battery ka 40% sach mein exact 40% hai? 🔋\n\nBattery management system voltage aur current jaise signals se charge ka estimate banata hai.\n\nBattery 1% pe kitni der chalti hai tumhari? 👇\n\nTech You Can Actually See\nFollow @techydosehub.explains for more Hinglish tech explainers. ⚡\n\n#BatteryHealth #BatteryPercentage #BatteryTechnology #SmartphoneTips #LithiumIon",
+  "hashtags": [
+    "#BatteryHealth",
+    "#BatteryPercentage",
+    "#BatteryTechnology",
+    "#SmartphoneTips",
+    "#LithiumIon"
+  ],
+  "series": "Tech You Can Actually See",
+  "video_url": "https://raw.githubusercontent.com/Jay-Prajapati01/techydosehub.explains/main/final%20outputs/day21_battery_percent.mp4",
+  "thumbnail_url": "https://raw.githubusercontent.com/Jay-Prajapati01/techydosehub.explains/main/reel%20thumbnails/day21.png"
+}

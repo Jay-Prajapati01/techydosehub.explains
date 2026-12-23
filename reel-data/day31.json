@@ -1,0 +1,17 @@
+{
+  "day": 31,
+  "topic": "Adaptive streaming",
+  "video": "final outputs/day31_adaptive_streaming.mp4",
+  "thumbnail": "reel thumbnails/day31.png",
+  "caption": "Video pehle blurry, phir HD kaise ho gaya? 📶\n\nAdaptive streaming network aur buffer ke hisaab se available video quality choose karti hai.\n\nSlow internet pe quality auto rakhte ho? 👇\n\nTech You Can Actually See\nFollow @techydosehub.explains for more Hinglish tech explainers. ⚡\n\n#AdaptiveStreaming #VideoStreaming #VideoQuality #StreamingTechnology #Buffering",
+  "hashtags": [
+    "#AdaptiveStreaming",
+    "#VideoStreaming",
+    "#VideoQuality",
+    "#StreamingTechnology",
+    "#Buffering"
+  ],
+  "series": "Tech You Can Actually See",
+  "video_url": "https://raw.githubusercontent.com/Jay-Prajapati01/techydosehub.explains/main/final%20outputs/day31_adaptive_streaming.mp4",
+  "thumbnail_url": "https://raw.githubusercontent.com/Jay-Prajapati01/techydosehub.explains/main/reel%20thumbnails/day31.png"
+}

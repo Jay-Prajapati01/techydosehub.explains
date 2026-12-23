@@ -1,0 +1,17 @@
+{
+  "day": 26,
+  "topic": "Portrait mode",
+  "video": "final outputs/day26_portrait_mode.mp4",
+  "thumbnail": "reel thumbnails/day26.png",
+  "caption": "Portrait photo mein background blur kaise hota hai? 📸\n\nPhone depth estimate karke subject aur background ko alag karta hai, phir blur apply karta hai.\n\nPortrait mode ya normal camera? 👇\n\nTech You Can Actually See\nFollow @techydosehub.explains for more Hinglish tech explainers. ⚡\n\n#PortraitMode #ComputationalPhotography #DepthEstimation #PhoneCamera #MobilePhotography",
+  "hashtags": [
+    "#PortraitMode",
+    "#ComputationalPhotography",
+    "#DepthEstimation",
+    "#PhoneCamera",
+    "#MobilePhotography"
+  ],
+  "series": "Tech You Can Actually See",
+  "video_url": "https://raw.githubusercontent.com/Jay-Prajapati01/techydosehub.explains/main/final%20outputs/day26_portrait_mode.mp4",
+  "thumbnail_url": "https://raw.githubusercontent.com/Jay-Prajapati01/techydosehub.explains/main/reel%20thumbnails/day26.png"
+}

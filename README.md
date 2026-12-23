@@ -17,6 +17,23 @@
   <img src="assets/showcase.gif" alt="Moving preview of the finished videos" width="100%">
 </p>
 
+## Fast Reel lookup for AI agents
+
+Each day has one small JSON file containing the exact video and thumbnail paths, direct download URLs, caption and five hashtags.
+
+| Need | Location |
+|---|---|
+| Find a day or filename | [reel-index.json](reel-index.json) |
+| Fetch Day 3 directly | [reel-data/day03.json](reel-data/day03.json) |
+| Look up locally | `python get_reel.py 3` |
+| Copy caption locally | `python get_reel.py 3 --caption` |
+
+For remote agents, fetch `https://raw.githubusercontent.com/Jay-Prajapati01/techydosehub.explains/main/reel-data/day03.json` and replace `03` with the two-digit day. Use `video_url` and `thumbnail_url` to download the media, and `caption` for the complete post text. The caption already includes all five hashtags. The separate `hashtags` array is available when needed.
+
+If the day is unknown, read `reel-index.json`. Its `days` map gives the metadata path and its `aliases` map resolves exact video or thumbnail filenames to a day. All file paths are relative to the repository root.
+
+Edit `reel-catalog.json` as the source of truth. After changes, run `python build_reel_index.py` and `python build_reel_index.py --check` to regenerate and verify the lookup files.
+
 ## 🎬 Episodes
 
 | Day | Topic | Signature visual | Cover | Video |
