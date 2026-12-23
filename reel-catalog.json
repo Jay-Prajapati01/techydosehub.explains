@@ -1,0 +1,492 @@
+{
+  "schema_version": 1,
+  "series": "Tech You Can Actually See",
+  "path_base": "repository root",
+  "episodes": [
+    {
+      "day": 1,
+      "topic": "Barcode scanner",
+      "video": "final outputs/day01_barcode_scanner.mp4",
+      "thumbnail": "reel thumbnails/day01.png",
+      "caption": "Barcode mein price hota hi nahi? 👀\n\nScanner barcode ka product number padhta hai aur billing system usse price lookup karta hai.\n\nBarcode ka raaz pata tha? 👇\n\nTech You Can Actually See\nFollow @techydosehub.explains for more Hinglish tech explainers. ⚡\n\n#Barcode #BarcodeScanner #RetailTechnology #HowItWorks #TechExplained",
+      "hashtags": [
+        "#Barcode",
+        "#BarcodeScanner",
+        "#RetailTechnology",
+        "#HowItWorks",
+        "#TechExplained"
+      ]
+    },
+    {
+      "day": 2,
+      "topic": "Phone step counter",
+      "video": "final outputs/day02_phone_step_counter.mp4",
+      "thumbnail": "reel thumbnails/day02.png",
+      "caption": "Phone hila ke 10,000 steps bana sakte ho? 😂\n\nAccelerometer movement ke patterns detect karta hai. Isi se step counting mein madad milti hai.\n\nKabhi steps badhane ke liye phone hilaya? 👇\n\nTech You Can Actually See\nFollow @techydosehub.explains for more Hinglish tech explainers. ⚡\n\n#StepCounter #Accelerometer #PhoneSensors #SmartphoneTech #TechExplained",
+      "hashtags": [
+        "#StepCounter",
+        "#Accelerometer",
+        "#PhoneSensors",
+        "#SmartphoneTech",
+        "#TechExplained"
+      ]
+    },
+    {
+      "day": 3,
+      "topic": "Auto-brightness",
+      "video": "final outputs/day03_auto_brightness.mp4",
+      "thumbnail": "reel thumbnails/day03.png",
+      "caption": "Dhoop mein screen khud bright kaise ho gayi? ☀️\n\nAmbient light sensor aas-paas ki roshni naapta hai aur phone brightness adjust karta hai.\n\nAuto brightness on rakhte ho ya manual? 👇\n\nTech You Can Actually See\nFollow @techydosehub.explains for more Hinglish tech explainers. ⚡\n\n#AutoBrightness #AmbientLightSensor #PhoneSensors #SmartphoneTips #TechExplained",
+      "hashtags": [
+        "#AutoBrightness",
+        "#AmbientLightSensor",
+        "#PhoneSensors",
+        "#SmartphoneTips",
+        "#TechExplained"
+      ]
+    },
+    {
+      "day": 4,
+      "topic": "Fingerprint unlock",
+      "video": "final outputs/day04_fingerprint.mp4",
+      "thumbnail": "reel thumbnails/day04.png",
+      "caption": "Ungli lagate hi phone tumhe kaise pehchanta hai? 👆\n\nSensor fingerprint ke features ko saved biometric template se compare karta hai.\n\nFingerprint ya PIN, tumhari choice? 👇\n\nTech You Can Actually See\nFollow @techydosehub.explains for more Hinglish tech explainers. ⚡\n\n#FingerprintScanner #BiometricSecurity #FingerprintUnlock #SmartphoneTech #TechExplained",
+      "hashtags": [
+        "#FingerprintScanner",
+        "#BiometricSecurity",
+        "#FingerprintUnlock",
+        "#SmartphoneTech",
+        "#TechExplained"
+      ]
+    },
+    {
+      "day": 5,
+      "topic": "Face unlock",
+      "video": "final outputs/day05_face_unlock.mp4",
+      "thumbnail": "reel thumbnails/day05.png",
+      "caption": "Andhere mein face unlock kaise chal jaata hai? 🌙\n\nKuch secure face unlock systems infrared light aur depth sensing se chehra map karte hain.\n\nTum face unlock use karte ho? 👇\n\nTech You Can Actually See\nFollow @techydosehub.explains for more Hinglish tech explainers. ⚡\n\n#FaceUnlock #FacialRecognition #InfraredTechnology #BiometricSecurity #TechExplained",
+      "hashtags": [
+        "#FaceUnlock",
+        "#FacialRecognition",
+        "#InfraredTechnology",
+        "#BiometricSecurity",
+        "#TechExplained"
+      ]
+    },
+    {
+      "day": 6,
+      "topic": "Live order tracking",
+      "video": "final outputs/day06_live_tracking.mp4",
+      "thumbnail": "reel thumbnails/day06.png",
+      "caption": "Delivery wala map pe move kaise karta hai? 🛵\n\nRider ki location updates server se hote hue tumhare tracking map tak pahunchti hain.\n\nOrder aate waqt map kitni baar check karte ho? 👇\n\nTech You Can Actually See\nFollow @techydosehub.explains for more Hinglish tech explainers. ⚡\n\n#LiveTracking #GPS #DeliveryTechnology #LocationTracking #HowItWorks",
+      "hashtags": [
+        "#LiveTracking",
+        "#GPS",
+        "#DeliveryTechnology",
+        "#LocationTracking",
+        "#HowItWorks"
+      ]
+    },
+    {
+      "day": 7,
+      "topic": "Spam calls",
+      "video": "final outputs/day07_spam_calls.mp4",
+      "thumbnail": "reel thumbnails/day07.png",
+      "caption": "Unknown caller ko tumhara naam kaise pata? 📞\n\nNumber databases aur caller reports spam identification mein madad karte hain. Data leaks bhi numbers expose kar sakte hain.\n\nRoz kitni spam calls aati hain? 👇\n\nTech You Can Actually See\nFollow @techydosehub.explains for more Hinglish tech explainers. ⚡\n\n#SpamCalls #CallerID #PhonePrivacy #ScamAwareness #DigitalSafety",
+      "hashtags": [
+        "#SpamCalls",
+        "#CallerID",
+        "#PhonePrivacy",
+        "#ScamAwareness",
+        "#DigitalSafety"
+      ]
+    },
+    {
+      "day": 8,
+      "topic": "Autocorrect",
+      "video": "final outputs/day08_autocorrect.mp4",
+      "thumbnail": "reel thumbnails/day08.png",
+      "caption": "Keyboard tumhara typo pehle hi kaise pakad leta hai? ⌨️\n\nLanguage patterns aur surrounding words keyboard ko likely corrections aur next words suggest karne mein help karte hain.\n\nAutocorrect ne kab embarrassing message bheja? 👇\n\nTech You Can Actually See\nFollow @techydosehub.explains for more Hinglish tech explainers. ⚡\n\n#Autocorrect #PredictiveText #SmartKeyboard #LanguageTechnology #SmartphoneTech",
+      "hashtags": [
+        "#Autocorrect",
+        "#PredictiveText",
+        "#SmartKeyboard",
+        "#LanguageTechnology",
+        "#SmartphoneTech"
+      ]
+    },
+    {
+      "day": 9,
+      "topic": "Shazam",
+      "video": "final outputs/day09_shazam.mp4",
+      "thumbnail": "reel thumbnails/day09.png",
+      "caption": "Shor mein bhi Shazam gaana kaise dhoondhta hai? 🎵\n\nAudio fingerprint ke distinctive patterns database se match hote hain.\n\nTumne Shazam se kaunsa gaana discover kiya? 👇\n\nTech You Can Actually See\nFollow @techydosehub.explains for more Hinglish tech explainers. ⚡\n\n#Shazam #AudioFingerprinting #MusicDiscovery #AudioTechnology #HowItWorks",
+      "hashtags": [
+        "#Shazam",
+        "#AudioFingerprinting",
+        "#MusicDiscovery",
+        "#AudioTechnology",
+        "#HowItWorks"
+      ]
+    },
+    {
+      "day": 10,
+      "topic": "Traffic signals",
+      "video": "final outputs/day10_traffic_signal.mp4",
+      "thumbnail": "reel thumbnails/day10.png",
+      "caption": "Khaali road pe bhi red light kyun? 🚦\n\nKuch signals timers use karte hain, aur smart signals road sensors ya cameras se traffic detect karte hain.\n\nTumhare city mein smart signals hain? 👇\n\nTech You Can Actually See\nFollow @techydosehub.explains for more Hinglish tech explainers. ⚡\n\n#TrafficSignals #SmartCities #TrafficEngineering #UrbanTechnology #HowItWorks",
+      "hashtags": [
+        "#TrafficSignals",
+        "#SmartCities",
+        "#TrafficEngineering",
+        "#UrbanTechnology",
+        "#HowItWorks"
+      ]
+    },
+    {
+      "day": 11,
+      "topic": "Tap to pay",
+      "video": "final outputs/day11_tap_to_pay.mp4",
+      "thumbnail": "reel thumbnails/day11.png",
+      "caption": "Card mein battery nahi, phir payment kaise hoti hai? 💳\n\nPayment terminal ka NFC field card ki chip ko power deta hai aur data exchange hota hai.\n\nTap karte ho ya card insert? 👇\n\nTech You Can Actually See\nFollow @techydosehub.explains for more Hinglish tech explainers. ⚡\n\n#TapToPay #NFC #ContactlessPayments #PaymentTechnology #FinTech",
+      "hashtags": [
+        "#TapToPay",
+        "#NFC",
+        "#ContactlessPayments",
+        "#PaymentTechnology",
+        "#FinTech"
+      ]
+    },
+    {
+      "day": 12,
+      "topic": "Torn QR code",
+      "video": "final outputs/day12_torn_qr.mp4",
+      "thumbnail": "reel thumbnails/day12.png",
+      "caption": "QR code phat gaya, phir bhi scan ho gaya! 🔳\n\nError correction ki wajah se QR code kuch missing data recover kar sakta hai.\n\nKya tumne damaged QR scan kiya hai? 👇\n\nTech You Can Actually See\nFollow @techydosehub.explains for more Hinglish tech explainers. ⚡\n\n#QRCode #QRScanner #ErrorCorrection #DigitalPayments #HowItWorks",
+      "hashtags": [
+        "#QRCode",
+        "#QRScanner",
+        "#ErrorCorrection",
+        "#DigitalPayments",
+        "#HowItWorks"
+      ]
+    },
+    {
+      "day": 13,
+      "topic": "UPI soundbox",
+      "video": "final outputs/day13_upi_soundbox.mp4",
+      "thumbnail": "reel thumbnails/day13.png",
+      "caption": "Paanch sau rupaye praapt hue! Soundbox ko kaise pata chala? 🔊\n\nPayment confirmation milne par soundbox amount announce karta hai.\n\nSabse pehle kis dukaan pe soundbox suna tha? 👇\n\nTech You Can Actually See\nFollow @techydosehub.explains for more Hinglish tech explainers. ⚡\n\n#UPI #UPISoundbox #DigitalPayments #FinTech #IndiaTech",
+      "hashtags": [
+        "#UPI",
+        "#UPISoundbox",
+        "#DigitalPayments",
+        "#FinTech",
+        "#IndiaTech"
+      ]
+    },
+    {
+      "day": 14,
+      "topic": "FASTag",
+      "video": "final outputs/day14_fastag.mp4",
+      "thumbnail": "reel thumbnails/day14.png",
+      "caption": "Toll pe bina cash diye gate khul gaya? 🚗\n\nRoadside reader RFID tag ko read karta hai aur toll payment system se link hota hai.\n\nFASTag ki speed se khush ho? 👇\n\nTech You Can Actually See\nFollow @techydosehub.explains for more Hinglish tech explainers. ⚡\n\n#FASTag #RFID #TollTechnology #DigitalPayments #IndiaTech",
+      "hashtags": [
+        "#FASTag",
+        "#RFID",
+        "#TollTechnology",
+        "#DigitalPayments",
+        "#IndiaTech"
+      ]
+    },
+    {
+      "day": 15,
+      "topic": "ATM note counting",
+      "video": "final outputs/day15_atm_notes.mp4",
+      "thumbnail": "reel thumbnails/day15.png",
+      "caption": "ATM ek-ek note kaise ginta hai? 🏧\n\nRollers notes ko alag karte hain aur sensors unhe count karne aur double notes detect karne mein help karte hain.\n\nATM ke andar ka mechanism dekha tha kabhi? 👇\n\nTech You Can Actually See\nFollow @techydosehub.explains for more Hinglish tech explainers. ⚡\n\n#ATMTechnology #ATM #BankingTechnology #MechanicalEngineering #HowItWorks",
+      "hashtags": [
+        "#ATMTechnology",
+        "#ATM",
+        "#BankingTechnology",
+        "#MechanicalEngineering",
+        "#HowItWorks"
+      ]
+    },
+    {
+      "day": 16,
+      "topic": "OTP",
+      "video": "final outputs/day16_otp.mp4",
+      "thumbnail": "reel thumbnails/day16.png",
+      "caption": "Chhe digits se app ko bharosa kaise hota hai? 🔐\n\nTime-limited OTP account ya transaction verification mein use hota hai. Apna OTP kisi ke saath share mat karo.\n\nOTP ka mechanism pehle se pata tha? 👇\n\nTech You Can Actually See\nFollow @techydosehub.explains for more Hinglish tech explainers. ⚡\n\n#OTP #TwoFactorAuthentication #CyberSecurity #DigitalSafety #AccountSecurity",
+      "hashtags": [
+        "#OTP",
+        "#TwoFactorAuthentication",
+        "#CyberSecurity",
+        "#DigitalSafety",
+        "#AccountSecurity"
+      ]
+    },
+    {
+      "day": 17,
+      "topic": "Chip cards",
+      "video": "final outputs/day17_chip_card.mp4",
+      "thumbnail": "reel thumbnails/day17.png",
+      "caption": "Card ki chip aur magnetic stripe mein kaun powerful hai? 💳\n\nChip cards transaction-specific cryptographic data bana sakte hain, jo simple copying ko mushkil banata hai.\n\nTum chip use karte ho ya tap? 👇\n\nTech You Can Actually See\nFollow @techydosehub.explains for more Hinglish tech explainers. ⚡\n\n#EMV #ChipCard #CardSecurity #PaymentTechnology #FinTech",
+      "hashtags": [
+        "#EMV",
+        "#ChipCard",
+        "#CardSecurity",
+        "#PaymentTechnology",
+        "#FinTech"
+      ]
+    },
+    {
+      "day": 18,
+      "topic": "Proximity sensor",
+      "video": "final outputs/day18_proximity.mp4",
+      "thumbnail": "reel thumbnails/day18.png",
+      "caption": "Call pe kaan lagate hi screen off kyun? 📱\n\nProximity sensor paas ki cheez detect karke screen ko accidental touches se bachane mein help karta hai.\n\nAgli call pe sensor test karoge? 👇\n\nTech You Can Actually See\nFollow @techydosehub.explains for more Hinglish tech explainers. ⚡\n\n#ProximitySensor #PhoneSensors #SmartphoneFeatures #MobileTechnology #TechExplained",
+      "hashtags": [
+        "#ProximitySensor",
+        "#PhoneSensors",
+        "#SmartphoneFeatures",
+        "#MobileTechnology",
+        "#TechExplained"
+      ]
+    },
+    {
+      "day": 19,
+      "topic": "Auto-rotate",
+      "video": "final outputs/day19_auto_rotate.mp4",
+      "thumbnail": "reel thumbnails/day19.png",
+      "caption": "Phone ghumaya aur video bhi ghoom gaya! 🔄\n\nMotion sensors gravity ki direction ka andaaza lagakar screen orientation set karne mein help karte hain.\n\nAuto rotate on hai ya off? 👇\n\nTech You Can Actually See\nFollow @techydosehub.explains for more Hinglish tech explainers. ⚡\n\n#AutoRotate #Accelerometer #PhoneSensors #SmartphoneFeatures #TechExplained",
+      "hashtags": [
+        "#AutoRotate",
+        "#Accelerometer",
+        "#PhoneSensors",
+        "#SmartphoneFeatures",
+        "#TechExplained"
+      ]
+    },
+    {
+      "day": 20,
+      "topic": "Phone compass",
+      "video": "final outputs/day20_compass.mp4",
+      "thumbnail": "reel thumbnails/day20.png",
+      "caption": "Internet ke bina phone north kaise dhoondhta hai? 🧭\n\nMagnetometer Earth's magnetic field ko sense karke direction estimate karta hai.\n\nCompass kabhi use kiya hai? 👇\n\nTech You Can Actually See\nFollow @techydosehub.explains for more Hinglish tech explainers. ⚡\n\n#PhoneCompass #Magnetometer #NavigationTech #PhoneSensors #HowItWorks",
+      "hashtags": [
+        "#PhoneCompass",
+        "#Magnetometer",
+        "#NavigationTech",
+        "#PhoneSensors",
+        "#HowItWorks"
+      ]
+    },
+    {
+      "day": 21,
+      "topic": "Battery percentage",
+      "video": "final outputs/day21_battery_percent.mp4",
+      "thumbnail": "reel thumbnails/day21.png",
+      "caption": "Battery ka 40% sach mein exact 40% hai? 🔋\n\nBattery management system voltage aur current jaise signals se charge ka estimate banata hai.\n\nBattery 1% pe kitni der chalti hai tumhari? 👇\n\nTech You Can Actually See\nFollow @techydosehub.explains for more Hinglish tech explainers. ⚡\n\n#BatteryHealth #BatteryPercentage #BatteryTechnology #SmartphoneTips #LithiumIon",
+      "hashtags": [
+        "#BatteryHealth",
+        "#BatteryPercentage",
+        "#BatteryTechnology",
+        "#SmartphoneTips",
+        "#LithiumIon"
+      ]
+    },
+    {
+      "day": 22,
+      "topic": "Fast charging",
+      "video": "final outputs/day22_fast_charging.mp4",
+      "thumbnail": "reel thumbnails/day22.png",
+      "caption": "Fast charging mein battery garam kyun hoti hai? ⚡\n\nPhone aur charger supported power negotiate karte hain. Temperature aur charge level ke hisaab se speed badalti hai.\n\nTum fast charger use karte ho? 👇\n\nTech You Can Actually See\nFollow @techydosehub.explains for more Hinglish tech explainers. ⚡\n\n#FastCharging #PhoneCharging #BatteryHealth #ChargingTechnology #SmartphoneTips",
+      "hashtags": [
+        "#FastCharging",
+        "#PhoneCharging",
+        "#BatteryHealth",
+        "#ChargingTechnology",
+        "#SmartphoneTips"
+      ]
+    },
+    {
+      "day": 23,
+      "topic": "Wireless charging",
+      "video": "final outputs/day23_wireless_charging.mp4",
+      "thumbnail": "reel thumbnails/day23.png",
+      "caption": "Taar ke bina phone charge kaise hua? 🧲\n\nCharging pad aur phone ki coils magnetic induction se energy transfer karti hain.\n\nWireless charging convenient lagti hai? 👇\n\nTech You Can Actually See\nFollow @techydosehub.explains for more Hinglish tech explainers. ⚡\n\n#WirelessCharging #InductiveCharging #WirelessPower #SmartphoneTech #HowItWorks",
+      "hashtags": [
+        "#WirelessCharging",
+        "#InductiveCharging",
+        "#WirelessPower",
+        "#SmartphoneTech",
+        "#HowItWorks"
+      ]
+    },
+    {
+      "day": 24,
+      "topic": "Deleted photos",
+      "video": "final outputs/day24_deleted_photos.mp4",
+      "thumbnail": "reel thumbnails/day24.png",
+      "caption": "Delete ki hui photo wapas kaise milti hai? 🗑️\n\nGallery apps aksar photos ko kuch waqt recycle bin mein rakhti hain. Recovery storage aur backup par depend karti hai.\n\nRecently Deleted folder kabhi check kiya? 👇\n\nTech You Can Actually See\nFollow @techydosehub.explains for more Hinglish tech explainers. ⚡\n\n#PhotoRecovery #DeletedPhotos #PhoneStorage #DigitalBackup #SmartphoneTips",
+      "hashtags": [
+        "#PhotoRecovery",
+        "#DeletedPhotos",
+        "#PhoneStorage",
+        "#DigitalBackup",
+        "#SmartphoneTips"
+      ]
+    },
+    {
+      "day": 25,
+      "topic": "Airplane mode",
+      "video": "final outputs/day25_airplane_mode.mp4",
+      "thumbnail": "reel thumbnails/day25.png",
+      "caption": "Airplane mode dabane se kya kya band hota hai? ✈️\n\nCellular radios aam taur par off ho jaate hain. Wi-Fi aur Bluetooth ko device par dobara on kiya ja sakta hai.\n\nAirplane mode mein Wi-Fi use karte ho? 👇\n\nTech You Can Actually See\nFollow @techydosehub.explains for more Hinglish tech explainers. ⚡\n\n#AirplaneMode #PhoneConnectivity #MobileTechnology #WirelessTech #SmartphoneTips",
+      "hashtags": [
+        "#AirplaneMode",
+        "#PhoneConnectivity",
+        "#MobileTechnology",
+        "#WirelessTech",
+        "#SmartphoneTips"
+      ]
+    },
+    {
+      "day": 26,
+      "topic": "Portrait mode",
+      "video": "final outputs/day26_portrait_mode.mp4",
+      "thumbnail": "reel thumbnails/day26.png",
+      "caption": "Portrait photo mein background blur kaise hota hai? 📸\n\nPhone depth estimate karke subject aur background ko alag karta hai, phir blur apply karta hai.\n\nPortrait mode ya normal camera? 👇\n\nTech You Can Actually See\nFollow @techydosehub.explains for more Hinglish tech explainers. ⚡\n\n#PortraitMode #ComputationalPhotography #DepthEstimation #PhoneCamera #MobilePhotography",
+      "hashtags": [
+        "#PortraitMode",
+        "#ComputationalPhotography",
+        "#DepthEstimation",
+        "#PhoneCamera",
+        "#MobilePhotography"
+      ]
+    },
+    {
+      "day": 27,
+      "topic": "Night mode",
+      "video": "final outputs/day27_night_mode.mp4",
+      "thumbnail": "reel thumbnails/day27.png",
+      "caption": "Aankhon se dark scene phone bright kaise bana deta hai? 🌙\n\nNight mode multiple exposures ko align aur combine karke detail improve kar sakta hai.\n\nNight photography ka favourite shot kya hai? 👇\n\nTech You Can Actually See\nFollow @techydosehub.explains for more Hinglish tech explainers. ⚡\n\n#NightMode #LowLightPhotography #ComputationalPhotography #PhoneCamera #MobilePhotography",
+      "hashtags": [
+        "#NightMode",
+        "#LowLightPhotography",
+        "#ComputationalPhotography",
+        "#PhoneCamera",
+        "#MobilePhotography"
+      ]
+    },
+    {
+      "day": 28,
+      "topic": "Video background blur",
+      "video": "final outputs/day28_video_background.mp4",
+      "thumbnail": "reel thumbnails/day28.png",
+      "caption": "Video call pe kamra gayab kaise ho gaya? 🏖️\n\nSoftware person ko background se segment karke peeche blur ya replacement lagata hai.\n\nCalls pe blur use karte ho ya virtual background? 👇\n\nTech You Can Actually See\nFollow @techydosehub.explains for more Hinglish tech explainers. ⚡\n\n#BackgroundBlur #VideoCalls #ImageSegmentation #ComputerVision #VideoConferencing",
+      "hashtags": [
+        "#BackgroundBlur",
+        "#VideoCalls",
+        "#ImageSegmentation",
+        "#ComputerVision",
+        "#VideoConferencing"
+      ]
+    },
+    {
+      "day": 29,
+      "topic": "Video compression",
+      "video": "final outputs/day29_video_compression.mp4",
+      "thumbnail": "reel thumbnails/day29.png",
+      "caption": "1 GB video chhoti file kaise ban jaati hai? 🗜️\n\nVideo codecs repeated information aur frames ke differences ko efficiently encode karte hain.\n\nVideo size kam karne ke liye kya use karte ho? 👇\n\nTech You Can Actually See\nFollow @techydosehub.explains for more Hinglish tech explainers. ⚡\n\n#VideoCompression #VideoCodec #DigitalVideo #VideoEditing #CompressionTech",
+      "hashtags": [
+        "#VideoCompression",
+        "#VideoCodec",
+        "#DigitalVideo",
+        "#VideoEditing",
+        "#CompressionTech"
+      ]
+    },
+    {
+      "day": 30,
+      "topic": "Face filters",
+      "video": "final outputs/day30_face_filters.mp4",
+      "thumbnail": "reel thumbnails/day30.png",
+      "caption": "Filter ka chashma face se girta kyun nahi? 🐶\n\nFace tracking facial landmarks ko follow karke effects ko movement ke saath align karti hai.\n\nSabse funny filter kaunsa try kiya? 👇\n\nTech You Can Actually See\nFollow @techydosehub.explains for more Hinglish tech explainers. ⚡\n\n#FaceFilters #FaceTracking #AugmentedReality #ComputerVision #ARFilters",
+      "hashtags": [
+        "#FaceFilters",
+        "#FaceTracking",
+        "#AugmentedReality",
+        "#ComputerVision",
+        "#ARFilters"
+      ]
+    },
+    {
+      "day": 31,
+      "topic": "Adaptive streaming",
+      "video": "final outputs/day31_adaptive_streaming.mp4",
+      "thumbnail": "reel thumbnails/day31.png",
+      "caption": "Video pehle blurry, phir HD kaise ho gaya? 📶\n\nAdaptive streaming network aur buffer ke hisaab se available video quality choose karti hai.\n\nSlow internet pe quality auto rakhte ho? 👇\n\nTech You Can Actually See\nFollow @techydosehub.explains for more Hinglish tech explainers. ⚡\n\n#AdaptiveStreaming #VideoStreaming #VideoQuality #StreamingTechnology #Buffering",
+      "hashtags": [
+        "#AdaptiveStreaming",
+        "#VideoStreaming",
+        "#VideoQuality",
+        "#StreamingTechnology",
+        "#Buffering"
+      ]
+    },
+    {
+      "day": 32,
+      "topic": "Incognito mode",
+      "video": "final outputs/day32_incognito.mp4",
+      "thumbnail": "reel thumbnails/day32.png",
+      "caption": "Incognito on hai, phir bhi kaun dekh sakta hai? 🕶️\n\nPrivate browsing local history ko session ke baad save karne se bachata hai. Websites aur network operators activity dekh sakte hain.\n\nIncognito ke baare mein ye fact pata tha? 👇\n\nTech You Can Actually See\nFollow @techydosehub.explains for more Hinglish tech explainers. ⚡\n\n#IncognitoMode #PrivateBrowsing #OnlinePrivacy #BrowserPrivacy #DigitalSafety",
+      "hashtags": [
+        "#IncognitoMode",
+        "#PrivateBrowsing",
+        "#OnlinePrivacy",
+        "#BrowserPrivacy",
+        "#DigitalSafety"
+      ]
+    },
+    {
+      "day": 33,
+      "topic": "Ads that follow you",
+      "video": "final outputs/day33_ads_follow.mp4",
+      "thumbnail": "reel thumbnails/day33.png",
+      "caption": "Ek baar shoes dekhe aur har jagah wahi ad! 👟\n\nAd systems available activity signals aur audience data se relevant ads choose kar sakte hain.\n\nTumhare feed mein kaunsa ad repeat hota hai? 👇\n\nTech You Can Actually See\nFollow @techydosehub.explains for more Hinglish tech explainers. ⚡\n\n#AdTargeting #Retargeting #DigitalAdvertising #OnlinePrivacy #AdTechnology",
+      "hashtags": [
+        "#AdTargeting",
+        "#Retargeting",
+        "#DigitalAdvertising",
+        "#OnlinePrivacy",
+        "#AdTechnology"
+      ]
+    },
+    {
+      "day": 34,
+      "topic": "Reels ranking",
+      "video": "final outputs/day34_reels_ranking.mp4",
+      "thumbnail": "reel thumbnails/day34.png",
+      "caption": "Agli Reel tumhe pasand aayegi, algorithm ko kaise pata? 🎬\n\nWatch time, interactions aur doosre signals recommendations rank karne mein madad karte hain.\n\nKaunsi Reel tum dobara dekhte ho? 👇\n\nTech You Can Actually See\nFollow @techydosehub.explains for more Hinglish tech explainers. ⚡\n\n#InstagramReels #RecommendationAlgorithm #ReelsAlgorithm #SocialMediaTech #ContentDiscovery",
+      "hashtags": [
+        "#InstagramReels",
+        "#RecommendationAlgorithm",
+        "#ReelsAlgorithm",
+        "#SocialMediaTech",
+        "#ContentDiscovery"
+      ]
+    }
+  ],
+  "longform": [
+    {
+      "id": "chatgpt-next-word",
+      "topic": "How ChatGPT predicts the next word",
+      "video": "final outputs/yt_long_chatgpt_next_word_cream_60fps.mp4",
+      "source": "longform/ep02-next-word/",
+      "platform": "youtube"
+    }
+  ]
+}
